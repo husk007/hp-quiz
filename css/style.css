@@ -2,11 +2,12 @@
 @font-face{font-family:Almendra;font-weight:700;src:url(../fonts/almendra-latin-700-normal.woff2);font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:Alegreya;src:url(../fonts/alegreya-latin-ext-wght-normal.woff2);font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F}
 @font-face{font-family:Alegreya;src:url(../fonts/alegreya-latin-wght-normal.woff2);font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
-:root{--night:#11122a;--fir:#2b2350;--fir2:#3b3170;--snow:#f7ecd2;--ink:#2a1c12;--gold:#e9b949;--red:#8c1c24;--mist:#c3bfe0;
-  --a:#96202a;--b:#23508f;--c:#e9b949;--d:#1f6b43}
+:root{--night:#140b08;--fir:#17402c;--snow:#f3e3bd;--ink:#2a1a10;--gold:#e0b04a;--red:#740c12;--mist:#d2bd95;
+  /* domy: tło i ozdobna barwa */
+  --gryf:#8a0f16;--gryf2:#eeba30;--rav:#1f3a7a;--rav2:#c79a63;--huf:#f0c02f;--huf2:#2a1f10;--sly:#1a5e3a;--sly2:#cfd4d6}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
-body{background:radial-gradient(90% 60% at 80% 105%,#5a2f5e 0,transparent 70%),radial-gradient(120% 90% at 30% -10%,#2f3f86,transparent 65%),var(--night);color:var(--snow);font:500 1.12rem/1.4 Alegreya,Georgia,serif;font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+body{background:radial-gradient(100% 34% at 50% 0,rgba(214,132,44,.42),transparent 75%),radial-gradient(110% 55% at 50% 110%,#5e1015 0,transparent 72%),linear-gradient(#2a1710,var(--night) 60%) fixed,var(--night);color:var(--snow);font:500 1.12rem/1.4 Alegreya,Georgia,serif;font-variant-numeric:lining-nums;overflow-wrap:anywhere}
 h1,h2{font-family:Almendra,Georgia,serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
 button,input,select{font:inherit}
 button{cursor:pointer;touch-action:manipulation}
@@ -22,7 +23,7 @@ button{cursor:pointer;touch-action:manipulation}
 .lights i{position:relative;width:6px;height:15px;margin-top:11px;border-radius:2px 2px 1px 1px;background:linear-gradient(#fff3cf,#d9c08a);animation:float 5s ease-in-out infinite alternate}
 .lights i:nth-child(3n+2){margin-top:17px;height:12px;animation-delay:-2s}.lights i:nth-child(3n){margin-top:9px;height:18px;animation-delay:-3.5s}
 .lights i::before{content:"";position:absolute;left:0;bottom:calc(100% + 1px);width:6px;height:9px;border-radius:50% 50% 50% 50%/70% 70% 30% 30%;background:radial-gradient(circle at 50% 75%,#fff 15%,#ffd873 50%,#f08a24);box-shadow:0 0 12px 4px rgba(255,190,80,.55);transition:opacity .4s,transform .4s;transform-origin:50% 100%}
-.lights i.off{background:#8b8199}.lights i.off::before{opacity:0;transform:scale(.2)}
+.lights i.off{background:#7d6c58}.lights i.off::before{opacity:0;transform:scale(.2)}
 @keyframes float{from{transform:translateY(-1.5px)}to{transform:translateY(2.5px)}}
 
 .btn{border:0;border-radius:14px;padding:.7em 1.2em;font-weight:800;background:var(--red);color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.28)}
@@ -89,8 +90,12 @@ body:is([data-screen=read],[data-screen=question],[data-screen=reveal]) #app{hei
 .opts li,.pick button{display:flex;align-items:center;gap:.7rem;border-radius:14px;padding:.55rem .8rem;color:#fff;font-weight:800;text-align:left}
 .opts b,.pick b{flex:none;width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.22);font-weight:900}
 .opts span{flex:1}.opts em{font-style:normal;font-weight:900;background:rgba(0,0,0,.25);border-radius:99px;padding:.05rem .7rem}
-.o0{background:var(--a)}.o1{background:var(--b)}.o2{background:var(--c);color:#2b1c00!important}.o3{background:#1f6b43}
-.tf .o0{background:#1f6b43}.tf .o1{background:var(--a)}
+/* A Gryffindor, B Ravenclaw, C Hufflepuff, D Slytherin; prawda Gryffindor, fałsz Slytherin */
+.o0{--dom:var(--gryf);--ozdoba:var(--gryf2);--litera:#5d070c}.o1{--dom:var(--rav);--ozdoba:var(--rav2);--litera:#14244f}
+.o2{--dom:var(--huf);--ozdoba:var(--huf2);--litera:#f0c02f}.o3,.tf .o1{--dom:var(--sly);--ozdoba:var(--sly2);--litera:#0f3d25}
+.opts li,.pick button{background:var(--dom);box-shadow:inset 0 0 0 2px var(--ozdoba)}
+.opts .o2,.pick .o2{color:#2a1f10}
+.opts b,.pick b{background:var(--ozdoba);color:var(--litera)}
 .opts .no{opacity:.35}.opts .ok{outline:4px solid var(--snow);outline-offset:-1px}
 .note{margin:0;font-size:1rem;color:#efe6d2}
 aside{min-height:0;display:flex;flex-direction:column;background:rgba(0,0,0,.24);border-radius:18px;padding:.6rem .8rem}
@@ -99,7 +104,7 @@ aside h2{font-size:1.25rem;color:var(--gold)}
 .board li{display:flex;gap:.45rem;padding:.16rem 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:1rem}
 .board span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .board i{font-style:normal;color:#8fe3b4}.board strong{font-variant-numeric:tabular-nums lining-nums;color:var(--gold)}
-dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--ink);background:var(--snow)}dialog::backdrop{background:rgba(6,6,20,.84)}
+dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--ink);background:var(--snow)}dialog::backdrop{background:rgba(12,6,4,.86)}
 
 @media (orientation:landscape){
   .lobby{grid-template-columns:auto minmax(0,1fr)}
@@ -129,7 +134,7 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 .wait{flex:1;display:grid;align-content:center;justify-items:center;text-align:center;gap:.6rem}
 .wait .icon{font-size:5rem}.wait h1{font-size:clamp(2rem,9vw,3.2rem);color:var(--gold)}.wait p{font-size:1.25rem;margin:0;max-width:26rem}
 .pick{flex:1;display:grid;gap:.7rem;grid-auto-rows:1fr;min-height:0}
-.pick button{border:0;font-size:clamp(1.15rem,5vw,1.7rem);border-radius:20px;padding:.8rem 1rem;box-shadow:0 5px 0 rgba(0,0,0,.28)}
+.pick button{border:0;font-size:clamp(1.15rem,5vw,1.7rem);border-radius:20px;padding:.8rem 1rem;box-shadow:inset 0 0 0 2px var(--ozdoba),0 5px 0 rgba(0,0,0,.35)}
 .pick span{flex:1;min-width:0}
 .pick .mine{outline:5px solid var(--snow);outline-offset:-2px}.pick .dim{opacity:.3}.pick button:disabled{cursor:default}
 .status{text-align:center;margin:.8rem 0 .2rem;font-size:1.1rem}
@@ -166,7 +171,7 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 .result{flex:1;display:flex;flex-direction:column;gap:.8rem;justify-content:center;width:100%;max-width:44rem;margin:0 auto;padding-bottom:1rem}
 .result h2{font-size:clamp(1.7rem,7vw,2.6rem);color:var(--gold);text-align:center}
 .result p{margin:0}.result small{display:block;font-size:.85rem;font-weight:700;opacity:.85}
-.right{background:#1f6b43;border-radius:18px;padding:.8rem 1.1rem;font-size:1.35rem;font-weight:800}
+.right{background:var(--gold);color:#2b1c00;border-radius:18px;padding:.8rem 1.1rem;font-size:1.35rem;font-weight:800}
 .fact{background:var(--snow);color:var(--ink);border-radius:18px;padding:.8rem 1.1rem;font-size:1.1rem}
 .yours{text-align:center;color:var(--mist)}
 @media (max-width:340px) and (orientation:portrait){.pick button{padding:.2rem .7rem}.nr{font-size:.85rem}}
