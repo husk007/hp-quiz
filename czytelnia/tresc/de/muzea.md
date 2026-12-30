@@ -15,7 +15,7 @@ Zwei praktische Tipps. Buch die Karte im Voraus, denn am Eingang bekommst du kei
 
 ## Die Bibliothek, die einen Grabstein ausstellte
 
-2017 zeigte die British Library die Ausstellung „A History of Magic“. Neben Rowlings Manuskripten lagen echte alte Bücher über Kräuter, Sterne und Drachen. Es zeigte sich, dass die Leute seit Jahrhunderten in vollem Ernst aufgeschrieben haben, was man in Hogwarts unterrichtet.
+Im Jahr 2017 zeigte die British Library die Ausstellung „A History of Magic“. Neben Rowlings Manuskripten lagen echte alte Bücher über Kräuter, Sterne und Drachen. Es zeigte sich, dass die Leute seit Jahrhunderten in vollem Ernst aufgeschrieben haben, was man in Hogwarts unterrichtet.
 
 Dort war auch der Grabstein von Nicolas Flamel, dem mit dem Stein der Weisen. Der Grabstein war jahrelang verschwunden und tauchte in einem Pariser Laden wieder auf, wo man Gemüse darauf schnitt. Der Mann, der ewig leben sollte, endete als Schneidebrett für Spinat.
 
