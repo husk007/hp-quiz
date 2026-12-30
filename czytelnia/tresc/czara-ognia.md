@@ -20,7 +20,7 @@ O smoku można poczytać w bibliotece. O zapraszaniu na bal nie. Harry poszedł 
 
 Hermiona przyszła z Wiktorem Krumem. Zapraszał ją długo, bo najpierw całymi dniami przesiadywał w bibliotece i nie wiedział, jak zacząć. Ron dostrzegł wtedy, że Hermiona jest dziewczyną. Zajęło mu to trzy i pół roku, co skwitowała na schodach dość głośno.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Kto właściwie wygrał finał mistrzostw świata w tym tomie? Irlandia. Krum złapał znicz dla Bułgarii, a i tak przegrał. Na mecz Weasleyowie dostali się za pomocą starego buta.
 
 ## Prasa i związki zawodowe
@@ -35,7 +35,7 @@ Labirynt. Harry i Cedrik docierają do Pucharu jednocześnie i żaden nie chce g
 
 Tu kończą się żarty. Cedrik ginie w jednej linijce, a Voldemort wraca do ciała. Od tej strony seria jest dla starszych. Harry wraca z ciałem kolegi, bo go o to poprosił.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Cały rok lekcji prowadził śmierciożerca przebrany za najbardziej nieufnego człowieka w kraju. Powtarzał „stała czujność” i co godzinę pił z własnej butelki eliksir. Nikt nie pomyślał, że to podejrzane, bo był przecież podejrzliwy.
 
 Wygraną, tysiąc galeonów, Harry oddał bliźniakom. Poprosił, żeby otworzyli sklep z żartami, bo niedługo wszystkim będą bardzo potrzebne.

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Podręcznik z dopiskami na marginesie | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Podręcznik z dopiskami na marginesie</h1>
 <p class="lead">Szósty tom: szczęście w butelce, meble, które okazują się profesorem, i wieża, z której nie wraca się tym samym.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#fotel-z-charakterem">Fotel z charakterem</a></li><li><a href="#lekcje-historii-prywatnej">Lekcje historii prywatnej</a></li><li><a href="#tymczasem-wsrod-zywych">Tymczasem wśród żywych</a></li><li><a href="#szczescie-w-butelce">Szczęście w butelce</a></li><li><a href="#draco-tez-ma-lekcje">Draco też ma lekcje</a></li><li><a href="#wieza">Wieża</a></li></ol></details>
 <article>
@@ -37,7 +37,7 @@
 <h2 id="lekcje-historii-prywatnej">Lekcje historii prywatnej</h2>
 <p>W gabinecie dyrektora Harry ogląda wspomnienia o Voldemorcie. Merope Gaunt, biedna i zaniedbana, zakochała się w bogatym mugolu i najpewniej podała mu eliksir miłosny. Kiedy przestała, odszedł. Syn, który się z tego urodził, nigdy nie zrozumiał, czym jest miłość.</p>
 <p>Za to dobrze liczył. Uznał, że siedem to najbardziej magiczna liczba, i postanowił podzielić na tyle duszę: sześć horkruksów, a siódma część w nim. Jeden z nich, pierścień Marvola, Dumbledore już zniszczył. Zapłacił za to czarną, martwą dłonią.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Skąd nazwa Książę Półkrwi? Matka Snape’a nazywała się z domu Prince, czyli książę, a ojciec był mugolem. Nastolatek wymyślił sobie pseudonim i zapisał go w zeszycie. Kto nie robił tego samego, niech pierwszy rzuci piórnikiem.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Skąd nazwa Książę Półkrwi? Matka Snape’a nazywała się z domu Prince, czyli książę, a ojciec był mugolem. Nastolatek wymyślił sobie pseudonim i zapisał go w zeszycie. Kto nie robił tego samego, niech pierwszy rzuci piórnikiem.</p></aside>
 <h2 id="tymczasem-wsrod-zywych">Tymczasem wśród żywych</h2>
 <p>Ron zostaje chłopakiem Lavender Brown i chodzą po szkole sklejeni. Na święta dostaje wisiorek z napisem „Mój ukochany”. Chowa go szybciej niż śmierciożerca maskę. Hermiona wysyła w jego stronę stadko kanarków. Agresywnych.</p>
 <p>W swoje siedemnaste urodziny, 1 marca, Ron zjada czekoladki z eliksirem miłosnym, które nie były dla niego, a potem popija miodem, który nie był dla nikogo dobry. Był zatruty. Harry wciska mu do gardła bezoar. Z łóżka szpitalnego Ron wymawia czyjeś imię i nie jest to imię Lavender. Reszta układa się sama.</p>
@@ -49,12 +49,13 @@
 <p>Harry trafia go zaklęciem z marginesu podręcznika. Sectumsempra, dopisek „na wrogów”. Nie wie, co robi, aż jest za późno. Snape zjawia się i zamyka rany. Zna to zaklęcie bardzo dobrze. Sam je wymyślił.</p>
 <h2 id="wieza">Wieża</h2>
 <p>Jaskinia, jezioro pełne inferiusów, fałszywy medalion z kartką od R.A.B. Dumbledore wraca osłabiony i ginie na Wieży Astronomicznej z ręki człowieka, któremu ufał najbardziej. Dopiero tom później dowiemy się, że to była prośba.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Fenrir Greyback pogryzł w tej bitwie twarz Billa Weasleya. Pani Weasley martwi się o ślub, a Fleur pyta, czy ktoś naprawdę sądzi, że ją to zniechęci, skoro ona jest wystarczająco ładna za dwoje. W ten sposób zdobywa się teściową.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Fenrir Greyback pogryzł w tej bitwie twarz Billa Weasleya. Pani Weasley martwi się o ślub, a Fleur pyta, czy ktoś naprawdę sądzi, że ją to zniechęci, skoro ona jest wystarczająco ładna za dwoje. W ten sposób zdobywa się teściową.</p></aside>
 </article>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="filmy.html"><small>Poprzedni</small>Osiem filmów, czterech reżyserów, zero Oscarów</a><a class="next" rel="next" href="zamek.html"><small>Następny</small>Sto czterdzieści dwa sposoby na spóźnienie</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/ksiaze-polkrwi.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/ksiaze-polkrwi.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/ksiaze-polkrwi.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/ksiaze-polkrwi.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/ksiaze-polkrwi.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

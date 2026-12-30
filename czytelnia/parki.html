@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Śnieg przy trzydziestu pięciu stopniach | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Śnieg przy trzydziestu pięciu stopniach</h1>
 <p class="lead">Hogwart w Orlando, Osace i Pekinie, smok na banku i proces, którego oskarżona nie zamierza wysiedzieć.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#jak-zamek-trafil-pod-palmy">Jak zamek trafił pod palmy</a></li><li><a href="#dwa-parki-i-jeden-pociag">Dwa parki i jeden pociąg</a></li><li><a href="#ruszajace-sie-lawki">Ruszające się ławki</a></li><li><a href="#rozdzki-ktore-dzialaja">Różdżki, które działają</a></li><li><a href="#nowosc-proces-winda-i-paryz">Nowość: proces, winda i Paryż</a></li><li><a href="#dla-porzadku">Dla porządku</a></li></ol></details>
 <article>
@@ -38,7 +38,7 @@
 <p>W 2014 roku w sąsiednim parku otwarto Pokątną. Wejście jest schowane za londyńskimi fasadami i zupełnie nieoznaczone. Ludzie przechodzą obok, tak jak w książce. Obsługa patrzy na to z cichą radością.</p>
 <p>Na dachu Banku Gringotta siedzi smok i co kilkanaście minut zieje prawdziwym ogniem. Ciepło czuć na twarzy, jakby na Florydzie go brakowało.</p>
 <p>Oba parki łączy Ekspres Hogwart. Widok za oknem jest inny w jedną i w drugą stronę, więc trzeba przejechać się dwa razy. Potrzebny jest też bilet do obu parków. Czarodzieje może nie znają się na elektronice, ale na sprzedaży owszem.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Która kolejka w Orlando jest najbardziej oblegana przez fanów? Motocykl Hagrida. Siada się na siodełku albo w przyczepie, Hagrid gada z głośnika, po drodze czeka Puszek, a potem jest fragment, w którym jedzie się do tyłu. Hagrid twierdzi, że tak miało być.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Która kolejka w Orlando jest najbardziej oblegana przez fanów? Motocykl Hagrida. Siada się na siodełku albo w przyczepie, Hagrid gada z głośnika, po drodze czeka Puszek, a potem jest fragment, w którym jedzie się do tyłu. Hagrid twierdzi, że tak miało być.</p></aside>
 <h2 id="ruszajace-sie-lawki">Ruszające się ławki</h2>
 <p>W zamku jest Harry Potter and the Forbidden Journey. Czekasz w kolejce, mijasz gadające portrety i gabinet Dumbledore’a, a potem siadasz na zaczarowanej ławce. Trzyma ją ramię robota, podobne do tych, które montują samochody. Lecisz za Harrym, uciekasz przed smokiem i wierzbą. Rada praktyczna: kremowe piwo dopiero po.</p>
 <h2 id="rozdzki-ktore-dzialaja">Różdżki, które działają</h2>
@@ -47,7 +47,7 @@
 <h2 id="nowosc-proces-winda-i-paryz">Nowość: proces, winda i Paryż</h2>
 <p>22 maja 2025 roku otwarto w Orlando park Epic Universe. Jest w nim magiczny Paryż z lat dwudziestych, a Metro-Fiuu przenosi stamtąd do londyńskiego Ministerstwa Magii z lat dziewięćdziesiątych. Trwa proces Dolores Umbridge. Oskarżona postanawia nie czekać na wyrok, a ty siedzisz akurat w windzie, która za nią rusza.</p>
 <p>Kilka milionów ludzi rocznie płaci za to, żeby zobaczyć, jak Umbridge ma kłopoty. Trudno o czystszą ludzką radość.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>W całym parku jest upał, a sprzedaje się grube szaliki w barwach domów. Schodzą świetnie. Magia ma swoje granice, zdrowy rozsądek również.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>W całym parku jest upał, a sprzedaje się grube szaliki w barwach domów. Schodzą świetnie. Magia ma swoje granice, zdrowy rozsądek również.</p></aside>
 <h2 id="dla-porzadku">Dla porządku</h2>
 <p>Studio pod Londynem to co innego. Tam stoją prawdziwe filmowe plany i nikt nie wystrzeli cię w powietrze. W parkach jest odwrotnie. W obu miejscach wychodzi się przez sklep i w obu przysięga się, że kupi się tylko magnes.</p>
 </article>
@@ -55,6 +55,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="voldemort.html"><small>Poprzedni</small>Człowiek, który miał wszystko oprócz nosa</a><a class="next" rel="next" href="wiezien-azkabanu.html"><small>Następny</small>Trzy obroty powinny wystarczyć</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/parki.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/parki.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/parki.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/parki.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/parki.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

@@ -10,7 +10,7 @@ Dam pracę na dziesięć lat. Wymagania: jedenaście lat, okulary mile widziane,
 
 Tom Felton próbował sił jako Harry i jako Ron. Na przesłuchaniu zapytano dzieci o ulubiony fragment książki. Nie czytał, więc powtórzył to samo co chłopak obok. Reżyser zobaczył go na wylot i dał mu Dracona.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Ile lat miała aktorka, która zagrała nastoletnią Jęczącą Martę? Shirley Henderson była po trzydziestce piątce. Najstarsza uczennica w Hogwarcie i jedyna, której nikt nie poprosił o legitymację.
 
 ## Człowiek, który wiedział
@@ -35,5 +35,5 @@ Cedrik Diggory, czyli **Robert Pattinson**, został później wampirem i Batmane
 
 Evanna Lynch pisała listy do Rowling jako dziecko, w bardzo trudnym dla siebie czasie. Kilka lat później stanęła w kolejce z piętnastoma tysiącami dziewcząt i dostała rolę Luny. Kolczyki rzodkiewki zrobiła sama. Producent powiedział, że inne potrafiły Lunę zagrać, a ona nią była.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Robin Williams bardzo chciał wystąpić w tych filmach. Nie mógł, bo w obsadzie mieli być Brytyjczycy i Irlandczycy. James i Oliver Phelpsowie, z natury ciemnowłosi, dostali za to role rudzielców. Kolor włosów da się zmienić. Akcent też, ale nikt nie chciał ryzykować.

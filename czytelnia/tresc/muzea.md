@@ -10,7 +10,7 @@ Na końcu trasy jest makieta Hogwartu. Światło zmienia się wokół niej z dni
 
 Dwie rady praktyczne. Zarezerwuj bilet z wyprzedzeniem, bo przy wejściu go nie kupisz. I zarezerwuj czas: przeciętna wizyta trwa około trzech i pół godziny, nie licząc sklepu. Sklep trzeba liczyć.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Gdzie jest drugie takie studio? W Tokio, od 2023 roku, na miejscu dawnego lunaparku Toshimaen. Trzecie zapowiedziano na 2027 rok w Szanghaju.
 
 ## Biblioteka, w której wystawiono nagrobek
@@ -31,7 +31,7 @@ Na Leicester Square w Londynie stoi pomnik Harry’ego na miotle, na placu, gdzi
 
 W Nowym Jorku od 2021 roku działa ogromny sklep, w którym wita gości feniks Fawkes wielkości małego samochodu. Technicznie to nie jest muzeum. Technicznie można tam też spędzić pół dnia.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W połowie zwiedzania Leavesden sprzedają kremowe piwo. Setki osób wychodzą z wąsami z piany, robią sobie zdjęcie i nikt nikomu nic nie mówi. Dlatego na fotografiach z Hogwartu połowa rodzin wygląda jak Hagrid.
 
 ## Czego nie znajdziesz

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Pięć krzyżyków, czyli nie głaskać | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Pięć krzyżyków, czyli nie głaskać</h1>
 <p class="lead">Ranking stworzeń, które zjedzą cię bez soli. Hagrid uważa, że są po prostu niezrozumiane.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#bazyliszek-xxxxx">Bazyliszek: XXXXX</a></li><li><a href="#akromantula-xxxxx">Akromantula: XXXXX</a></li><li><a href="#smierciotula-xxxxx">Śmierciotula: XXXXX</a></li><li><a href="#mantykora-i-chimera-xxxxx">Mantykora i chimera: XXXXX</a></li><li><a href="#kwintoped-xxxxx">Kwintoped: XXXXX</a></li><li><a href="#mniej-krzyzykow-tez-nie-glaskac">Mniej krzyżyków, też nie głaskać</a></li><li><a href="#jak-przetrwac">Jak przetrwać</a></li></ol></details>
 <article>
@@ -37,7 +37,7 @@
 <h2 id="akromantula-xxxxx">Akromantula: XXXXX</h2>
 <p>Pająk wielkości konia, umie mówić. Aragoga wychował Hagrid jeszcze jako uczeń, w szkolnej szafie, i przyjaźnili się do końca. Aragog obiecał, że Hagrida nigdy nie skrzywdzi. O gościach Hagrida nic nie obiecywał. Kiedy Harry i Ron wpadli z wizytą, wyjaśnił uprzejmie, że nie może odmówić dzieciom świeżego mięsa, które samo przyszło.</p>
 <p>Uratował ich dziki ford anglia. Ron do tej pory nie pije herbaty, jeśli coś chodzi po suficie.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Jakie zwierzę uchodzi za najgroźniejsze na świecie? Wielu specjalistów wskazuje nundu, wschodnioafrykańskiego lamparta gigantycznych rozmiarów. Porusza się bez szelestu, oddechem roznosi zarazę i nigdy nie pokonało go mniej niż stu czarodziejów naraz.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Jakie zwierzę uchodzi za najgroźniejsze na świecie? Wielu specjalistów wskazuje nundu, wschodnioafrykańskiego lamparta gigantycznych rozmiarów. Porusza się bez szelestu, oddechem roznosi zarazę i nigdy nie pokonało go mniej niż stu czarodziejów naraz.</p></aside>
 <h2 id="smierciotula-xxxxx">Śmierciotula: XXXXX</h2>
 <p>Czarna płachta, mniej więcej jak koc. Sunie po podłodze, otula śpiącego i zjada. Rano zostaje tylko pościel, zresztą porządnie ułożona. Odgania ją Patronus. Jedyny znany świadek opowiadał, że obudził się, bo pomyślał, że kołdra jest jakaś ciężka. Dobranoc.</p>
 <h2 id="mantykora-i-chimera-xxxxx">Mantykora i chimera: XXXXX</h2>
@@ -49,7 +49,7 @@
 <p><b>Buchorożec</b> ma róg pełen wybuchowego płynu. Pan Lovegood kupił taki do salonu jako róg chrapaka krętorogiego. Od tamtej pory nie ma salonu.</p>
 <p><b>Kelpia</b> udaje konia i zaprasza na przejażdżkę na dno. Trzeba zarzucić jej uzdę, wtedy łagodnieje. Zdaniem Skamandera największa żyje w Loch Ness i uwielbia turystów z aparatami.</p>
 <p><b>Czerwone kapturki</b> siedzą tam, gdzie przelano krew, i mają pałki. <b>Hipogryf</b> jest w porządku, pod warunkiem że się ukłonisz i nie będziesz go obrażał. Malfoy wiedział to od trzech minut i nie wytrzymał.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Sklątki tylnowybuchowe nie mają żadnej oceny Ministerstwa, bo wcześniej nie istniały. Hagrid skrzyżował mantykorę z ognistym krabem i dał je czternastolatkom na lekcję. Nikt nie wiedział, co jedzą ani którym końcem.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Sklątki tylnowybuchowe nie mają żadnej oceny Ministerstwa, bo wcześniej nie istniały. Hagrid skrzyżował mantykorę z ognistym krabem i dał je czternastolatkom na lekcję. Nikt nie wiedział, co jedzą ani którym końcem.</p></aside>
 <h2 id="jak-przetrwac">Jak przetrwać</h2>
 <p>Nie patrz w oczy. Kłaniaj się. Noś koguta. Gdy Hagrid mówi, że ma dla klasy coś ciekawego, stań za Hermioną, bo ona czytała podręcznik. A jeżeli powie, że to coś jest „maleńkie i urocze”, stań za drzewem.</p>
 </article>
@@ -57,6 +57,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="ministerstwo.html"><small>Poprzedni</small>Proszę pobrać numerek i spuścić wodę</a><a class="next" rel="next" href="filmy.html"><small>Następny</small>Osiem filmów, czterech reżyserów, zero Oscarów</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/niebezpieczne.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/niebezpieczne.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/niebezpieczne.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/niebezpieczne.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/niebezpieczne.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

@@ -12,7 +12,7 @@ W zoo Harry porozmawiał sobie z wężem boa. Wąż był uprzejmy, szyba zniknę
 
 W końcu przesyłkę doręczono osobiście. Kurier miał ponad dwa metry, wyjął drzwi z zawiasami i wręczył Harry’emu lekko przysiadnięty tort. Dudley dostał od niego świński ogon. Hagrid tłumaczył, że planował całą świnię, ale chłopak był już tak podobny, że niewiele zostało do zrobienia.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Kto w pierwszym tomie jest prawdziwą postacią historyczną? Nicolas Flamel. Był paryskim skrybą i zmarł w 1418 roku. Przynajmniej oficjalnie.
 
 ## Regulamin szkoły, wersja skrócona
@@ -29,7 +29,7 @@ Psa Puszka usypia byle melodyjka. Hagrid wygadał to nieznajomemu przy kartach. 
 
 Na końcu czekał profesor Quirrell. Pod turbanem miał twarz Voldemorta, z tyłu głowy. To wiele tłumaczy, na przykład zapach czosnku i to, że nigdy nie odwracał się do klasy plecami.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Zwierciadło Ain Eingarp pokazuje najgłębsze pragnienie. Harry widzi rodziców. Dumbledore, najpotężniejszy czarodziej epoki, twierdzi, że widzi siebie z parą ciepłych skarpetek.
 
 ## Ostatnie dziesięć punktów

@@ -1,4 +1,5 @@
 // „Sprawdź się”: jedna osoba, 15 losowych pytań po 20 sekund i wspólny ranking 10 najlepszych wyników
+import { przelozPytanie, t, tr, wyborJezyka } from './i18n.js';
 import { QUESTIONS } from './questions.js';
 import { grade, LETTERS, miejsceWRankingu, pickQuestions, points, prepare, RANKING } from './logic.js';
 import { doPoczytania, rozdzial, wczytajMape, zapamietaj, zapamietane } from './czytelnia.js';
@@ -81,39 +82,42 @@ function tick() {
   if (left <= 0) { odpowiedz(null); return; }
   setLights(left / CZAS_MS);
   const el = $('#zegar');
-  if (el) el.textContent = `Zostało ${Math.ceil(left / 1000)} s`;
+  if (el) el.textContent = t`Zostało ${Math.ceil(left / 1000)} s`;
 }
 
-/** Pytanie z odpowiedziami w wylosowanej kolejności. */
-const pytanie = () => ({ ...BY_ID.get(S.order[S.qi].id), ...S.order[S.qi] });
+/** Pytanie w języku urządzenia, z odpowiedziami w wylosowanej kolejności. */
+const pytanie = () => {
+  const q = S.order[S.qi], p = przelozPytanie({ ...BY_ID.get(q.id), options: q.options });
+  return { q: p.q, options: p.options, note: p.note, correct: q.correct, po: BY_ID.get(q.id).q };
+};
 
 function ekran() {
-  if (!S) return `<main class="card home"><h1>Sprawdź się</h1>
-    <p>15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.</p>
+  if (!S) return `<main class="card home">${wyborJezyka()}<h1>${t`Sprawdź się`}</h1>
+    <p>${t`15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.`}</p>
     <div id="cel"></div>
-    <button class="btn gold big" id="start">Start!</button>
+    <button class="btn gold big" id="start">${t`Start!`}</button>
     <section id="ranking"></section>
-    <button class="btn ghost big" id="home">Strona główna</button>${credit}</main>`;
+    <button class="btn ghost big" id="home">${t`Strona główna`}</button>${credit}</main>`;
   if (S.faza === 'end') {
     const { icon, title } = grade(dobre(), S.order.length);
-    return `<main class="card end solo"><div class="icon" aria-hidden="true">${icon}</div><h1>${title}</h1>
-      <p class="big">${dobre()} z ${S.order.length}</p><p>dobrych odpowiedzi</p><p class="pts">${suma()} pkt</p>
+    return `<main class="card end solo"><div class="icon" aria-hidden="true">${icon}</div><h1>${tr(title)}</h1>
+      <p class="big">${t`${dobre()} z ${S.order.length}`}</p><p>${t`dobrych odpowiedzi`}</p><p class="pts">${t`${suma()} pkt`}</p>
       <section id="zapis" role="status"></section><section id="ranking"></section>
-      <div class="actions"><button class="btn gold" id="start">Zagraj jeszcze raz</button><button class="btn ghost" id="home">Strona główna</button></div></main>
+      <div class="actions"><button class="btn gold" id="start">${t`Zagraj jeszcze raz`}</button><button class="btn ghost" id="home">${t`Strona główna`}</button></div></main>
       ${doPoczytania(zapamietane(S.gid))}${credit}`;
   }
   const p = pytanie(), tf = p.options.length === 2, odp = S.odp[S.qi];
-  const top = `<header class="me"><b>Sprawdź się</b><span>${suma()} pkt<span id="prowadzi"></span></span></header>
-    <div class="rzad"><p class="nr">Pytanie ${S.qi + 1} z ${S.order.length}</p>${przyciski()}</div>${uwagaGlosu()}<h1 class="q" tabindex="-1">${esc(p.q)}</h1>`;
+  const top = `<header class="me"><b>${t`Sprawdź się`}</b><span>${t`${suma()} pkt`}<span id="prowadzi"></span></span></header>
+    <div class="rzad"><p class="nr">${t`Pytanie ${S.qi + 1} z ${S.order.length}`}</p>${przyciski()}</div>${uwagaGlosu()}<h1 class="q" tabindex="-1">${esc(p.q)}</h1>`;
   if (S.faza === 'question') return `${top}<main class="pick ${tf ? 'tf' : 'abcd'}">${p.options.map((o, i) => `<button class="o${i}" data-c="${i}"><b ${tf ? 'aria-hidden="true"' : ''}>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
     <p class="status" id="zegar"></p>`;
   const dobrze = odp.pkt > 0, brak = odp.c === null;
   return `${top}<main class="result">
-    <h2><span aria-hidden="true">${dobrze ? '🪄' : brak ? '⏳' : '🧪'}</span> ${dobrze ? `Dobrze! +${odp.pkt} pkt` : brak ? 'Czas minął!' : 'Tym razem nie'}</h2>
-    <p class="right"><small>Poprawna odpowiedź</small>${esc(p.options[p.correct])}</p>
-    ${dobrze || brak ? '' : `<p class="yours">Twoja odpowiedź: ${esc(p.options[odp.c])}</p>`}
-    <p class="fact"><small>Ciekawostka</small>${esc(p.note)}</p>${rozdzial(p.q)}</main>
-    <div class="bar"><div class="actions"><button class="btn gold big" id="dalej">${S.qi + 1 < S.order.length ? 'Następne pytanie' : 'Pokaż wyniki'}</button></div></div>`;
+    <h2><span aria-hidden="true">${dobrze ? '🪄' : brak ? '⏳' : '🧪'}</span> ${dobrze ? t`Dobrze! +${odp.pkt} pkt` : brak ? t`Czas minął!` : t`Tym razem nie`}</h2>
+    <p class="right"><small>${t`Poprawna odpowiedź`}</small>${esc(p.options[p.correct])}</p>
+    ${dobrze || brak ? '' : `<p class="yours">${t`Twoja odpowiedź: ${esc(p.options[odp.c])}`}</p>`}
+    <p class="fact"><small>${t`Ciekawostka`}</small>${esc(p.note)}</p>${rozdzial(p.po)}</main>
+    <div class="bar"><div class="actions"><button class="btn gold big" id="dalej">${S.qi + 1 < S.order.length ? t`Następne pytanie` : t`Pokaż wyniki`}</button></div></div>`;
 }
 
 let widok = '';
@@ -135,21 +139,21 @@ function rysuj() {
 }
 
 function czytaj() {
-  if (S.faza === 'end') { czytajGre({ gid: S.gid, qi: S.qi, phase: 'end' }, `Koniec gry. Punkty: ${suma()}.`); return; }
+  if (S.faza === 'end') { czytajGre({ gid: S.gid, qi: S.qi, phase: 'end' }, `${t`Koniec gry`}. ${t`Punkty: ${suma()}.`}`); return; }
   const p = pytanie(), odp = S.odp[S.qi];
   czytajGre({ gid: S.gid, qi: S.qi, qn: S.order.length, phase: S.faza, question: p.q, options: p.options, correct: p.correct, note: p.note },
-    S.faza !== 'reveal' ? '' : odp.pkt ? `Dobrze! Plus ${odp.pkt} punktów.` : odp.c === null ? 'Bez odpowiedzi.' : 'Tym razem nie.');
+    S.faza !== 'reveal' ? '' : odp.pkt ? t`Dobrze! Plus ${odp.pkt} punktów.` : odp.c === null ? t`Bez odpowiedzi.` : t`Tym razem nie.`);
 }
 
 // Ranking zmienia się w trakcie, więc odświeżamy tylko jego części: wpisywane imię zostaje nietknięte.
 const wstaw = (el, html) => { if (el && el.dataset.html !== html) { el.dataset.html = html; el.innerHTML = html; return true; } return false; };
 function odswiezRanking() {
   const rows = ranking(), stan = stanRankingu();
-  wstaw($('#cel'), rows.length ? `<p class="record">🏆 Do pobicia: ${rows[0].score} pkt (${esc(rows[0].name)})${rows.length < RANKING.miejsc ? '' : `<small>Do pierwszej dziesiątki wystarczy ${rows.at(-1).score + 10} pkt.</small>`}</p>` : '');
-  wstaw($('#prowadzi'), rows.length ? ` / 🏆 ${rows[0].score} pkt` : '');
-  wstaw($('#ranking'), `<h2>10 najlepszych wyników</h2>
-    ${rows.length ? finalTable(rows.map((w, i) => ({ ...w, pid: w.id, place: i + 1 })), RANKING.pytan, S?.gid) : stan === 'ok' ? `<p class="hint">Nie ma jeszcze żadnego wyniku. Pierwsze miejsce czeka!</p>` : ''}
-    ${stan === 'czekaj' ? `<p class="hint">Łączymy z rankingiem…</p>` : stan === 'brak' ? `<p class="hint">Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.</p>` : ''}`);
+  wstaw($('#cel'), rows.length ? `<p class="record">🏆 ${t`Do pobicia: ${rows[0].score} pkt (${esc(rows[0].name)})`}${rows.length < RANKING.miejsc ? '' : `<small>${t`Do pierwszej dziesiątki wystarczy ${rows.at(-1).score + 10} pkt.`}</small>`}</p>` : '');
+  wstaw($('#prowadzi'), rows.length ? ` / 🏆 ${t`${rows[0].score} pkt`}` : '');
+  wstaw($('#ranking'), `<h2>${t`10 najlepszych wyników`}</h2>
+    ${rows.length ? finalTable(rows.map((w, i) => ({ ...w, pid: w.id, place: i + 1 })), RANKING.pytan, S?.gid) : stan === 'ok' ? `<p class="hint">${t`Nie ma jeszcze żadnego wyniku. Pierwsze miejsce czeka!`}</p>` : ''}
+    ${stan === 'czekaj' ? `<p class="hint">${t`Łączymy z rankingiem…`}</p>` : stan === 'brak' ? `<p class="hint">${t`Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.`}</p>` : ''}`);
   if (S?.faza !== 'end') return;
   const nowy = wstaw($('#zapis'), zapis(rows, stan));
   const f = $('#wpis');
@@ -162,19 +166,19 @@ function odswiezRanking() {
     zapisz();
     store('hp-name', name);
     dodajWynik({ id: S.gid, name, score: suma(), right: dobre(), at: Date.now() });
-    komunikat('Zapisujemy wynik. Gdyby zabrakło internetu, wyślemy go przy następnej wizycie.');
+    komunikat(t`Zapisujemy wynik. Gdyby zabrakło internetu, wyślemy go przy następnej wizycie.`);
   };
 }
 function zapis(rows, stan) {
   if (S.wyslany) {
     if (!rows.some((w) => w.id === S.gid)) return '';
-    return `<p class="record">${wRankingu(S.gid) ? '🎉 ' + 'Twój wynik jest w rankingu!' : 'Zapisujemy wynik. Gdyby zabrakło internetu, wyślemy go przy następnej wizycie.'}</p>`;
+    return `<p class="record">${wRankingu(S.gid) ? '🎉 ' + t`Twój wynik jest w rankingu!` : t`Zapisujemy wynik. Gdyby zabrakło internetu, wyślemy go przy następnej wizycie.`}</p>`;
   }
   if (stan === 'czekaj' || !suma()) return '';
   const miejsce = miejsceWRankingu(rows, { id: S.gid, score: suma(), right: dobre(), at: Date.now() });
-  if (miejsce > RANKING.miejsc) return `<p class="record">Do pierwszej dziesiątki zabrakło ${rows.at(-1).score - suma() + 10} pkt.</p>`;
-  return `<form id="wpis" class="record"><p>🎉 Ten wynik daje ${miejsce}. miejsce w rankingu!</p>
-    <label for="imie">Imię lub pseudonim</label><input id="imie" maxlength="16" autocomplete="off" required value="${esc($('#imie')?.value ?? store('hp-name') ?? '')}">
-    <p class="hint">Zobaczą je wszyscy, którzy otworzą ranking.</p>
-    <button class="btn">Zapisz w rankingu</button></form>`;
+  if (miejsce > RANKING.miejsc) return `<p class="record">${t`Do pierwszej dziesiątki zabrakło ${rows.at(-1).score - suma() + 10} pkt.`}</p>`;
+  return `<form id="wpis" class="record"><p>🎉 ${t`Ten wynik daje ${miejsce}. miejsce w rankingu!`}</p>
+    <label for="imie">${t`Imię lub pseudonim`}</label><input id="imie" maxlength="16" autocomplete="off" required value="${esc($('#imie')?.value ?? store('hp-name') ?? '')}">
+    <p class="hint">${t`Zobaczą je wszyscy, którzy otworzą ranking.`}</p>
+    <button class="btn">${t`Zapisz w rankingu`}</button></form>`;
 }

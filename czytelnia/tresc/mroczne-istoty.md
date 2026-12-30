@@ -14,7 +14,7 @@ Mugole nie widzą dementorów, ale czują je tak samo. Dudley stwierdził potem,
 
 Autorka przyznała, że opisała w ten sposób własną depresję. Nie smutek, tylko brak jakiegokolwiek uczucia i pewność, że tak już zostanie. Dlatego tak dobrze to działa. I dlatego ważne jest, co pomaga: światło, dobre wspomnienie, ktoś obok i kawałek czekolady na początek.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Zapytaj, kto z obecnych widziałby testrale, i od razu zmień temat. Widzą je tylko ci, którzy widzieli śmierć. Harry zauważył je dopiero po Cedriku.
 
 ## Testral: niesłuszna opinia
@@ -39,7 +39,7 @@ Wilkołak nie wybiera swojego losu. Wywar tojadowy pozwala zachować rozum podcz
 
 Na rozluźnienie wampir Sanguini. Przyszedł na przyjęcie do Slughorna, patrzył wygłodniale na uczennice, a jego opiekun dał mu pasztecik i kazał być grzecznym. Zadziałało.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Syriusz uciekł z najlepiej strzeżonego więzienia świata, bo schudł i zamienił się w psa. Straż wyczuła, że więzień jest jakiś mniej skomplikowany, i uznała, że po prostu zwariował jak wszyscy.
 
 ## Co spakować

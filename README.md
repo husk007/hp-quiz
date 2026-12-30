@@ -38,6 +38,17 @@ W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są n
 
 Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/pytania/*.js`; format opisuje `js/questions.js`. Informacje o serialu, spektaklach i parkach są z grudnia 2026.
 
+## Języki
+
+Gra działa po polsku, angielsku, hiszpańsku, niemiecku, ukraińsku i francusku. Każdy telefon i telewizor ma własny język: gra bierze go z ustawień przeglądarki, a zmienić go można na stronie głównej, przy wpisywaniu imienia, w ustawieniach gry i w poczekalni. W jednej grze każdy może więc czytać to samo pytanie po swojemu, a czytanie na głos przechodzi na wybrany język. Czytelnia też ma wszystkie sześć języków.
+
+Tłumaczenia poprawia się w katalogu `js/lang`, a przy każdej zmianie trzeba podbić `v=` w `index.html`:
+
+- `de.txt` (i podobnie pozostałe) to pytania, po jednym w wierszu: `numer|pytanie|odpowiedź|odpowiedź|odpowiedź|odpowiedź|ciekawostka`. Odpowiedzi stoją w tej samej kolejności co po polsku. Jeden znak `=` zamiast czterech odpowiedzi oznacza „takie same jak po polsku”. Prawda/fałsz: `numer|pytanie|ciekawostka`.
+- `de.js` to przyciski i komunikaty: po lewej tekst polski, po prawej tłumaczenie. `{0}` i `{1}` to miejsca na liczby i imiona.
+
+Gdy dojdzie nowe pytanie albo napis, `npm test` wskaże, czego brakuje w którym języku.
+
 ## Sprawdź się
 
 Gra dla jednej osoby: 15 losowych pytań, 20 sekund na każde, punkty jak we wspólnej grze, ale z pełnym 1000 za odpowiedź w ciągu 2 sekund. Po odpowiedzi widać ciekawostkę, a następne pytanie rusza dopiero po kliknięciu. Odświeżenie strony nie przerywa gry ani nie zatrzymuje zegara.
@@ -55,7 +66,8 @@ Wynik z pierwszej dziesiątki można wpisać do **rankingu 10 najlepszych wynik�
 - `czytelnia/dane.js`: daty, tytuły, zajawki i słowa do wyszukiwarki. Każdy blok 20 pytań w `js/pytania/` ma w pierwszym polu nazwę swojego artykułu.
 - `czytelnia/tresc/<slug>.md`: teksty. Działają akapity, `## śródtytuł`, `**mocno**`, `*kursywa*` i ramka: `> **Tytuł**`, a w następnym wierszu `> treść`.
 - `npm run czytelnia` składa z tego gotowe strony. Artykuł bez pliku z tekstem nie pojawia się ani w spisie, ani w quizie.
-
+- `czytelnia/tresc/<język>/<slug>.md`: tłumaczenia tekstów, z tą samą liczbą śródtytułów, akapitów i ramek co po polsku.
+- `czytelnia/lang/<język>.js`: napisy na stronach Czytelni, nazwy tematów oraz tytuły, zajawki i słowa do wyszukiwarki. Język pojawia się na stronie dopiero wtedy, gdy ma komplet artykułów.
 - `czytelnia/sluchaj.js`: przycisk „Posłuchaj”. Czyta głosem wbudowanym w urządzenie, bez dodatkowych usług.
 
 Pytania mają numery według kolejności w bloku, więc nowe dopisuje się na jego końcu. Liczby pytań pilnuje `npm test`.
@@ -75,12 +87,13 @@ Pytania mają numery według kolejności w bloku, więc nowe dopisuje się na je
 ```
 npm install
 npm start      # http://localhost:8080
-npm test       # baza pytań, logika i Czytelnia
+npm test       # baza pytań, logika, Czytelnia i tłumaczenia
 npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
 npm run e2e:powrot  # pauza z kodem QR i powrót gracza
 npm run e2e:sprawdz  # „Sprawdź się” i wspólny ranking na dwóch urządzeniach
 npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
+npm run e2e:jezyki  # jedna gra w sześciu językach
 npm run e2e:czytelnia  # spis, artykuły, „Posłuchaj” i odnośniki po grze
 npm run czytelnia  # składa strony Czytelni
 ```

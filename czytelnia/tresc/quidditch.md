@@ -12,7 +12,7 @@ Uważny czytelnik zapyta w tym miejscu, po co w takim razie reszta drużyny. Res
 
 Finał mistrzostw świata z 1994 roku. Bułgaria przegrywa z Irlandią o 160 punktów. Wiktor Krum widzi znicz, łapie go i kończy mecz. Wynik: 170 do 160 dla Irlandii. Krum miał znicz w ręce, krew na twarzy i przegrany finał. Uznał, że lepiej skończyć po swojemu, niż czekać, aż będzie gorzej. Fred i George postawili dokładnie na taki wynik. Zapłacono im złotem, które rano zniknęło.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czy w quidditchu jest coś polskiego? Jest. Zmylające nurkowanie Kruma nazywa się Zwód Wrońskiego, po Józefie Wrońskim z drużyny Gobliny z Grodziska. Kibice z Grodziska powinni o tym mówić częściej.
 
 ## Historia: od ptaka do piłki
@@ -31,7 +31,7 @@ Kapitan Oliver Wood budził zawodników przed świtem i rysował im strzałki, a
 
 Ron kibicuje Armatom z Chudley. Ostatnie mistrzostwo zdobyły w 1892 roku. Motto klubu z „Zwyciężymy” zmieniono na „Trzymajmy kciuki i miejmy nadzieję”. Kibice reprezentacji Polski kiwają teraz głowami ze zrozumieniem.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W prawdziwym życiu też się w to gra. Biega się z kijem między nogami, znicza przypina się do spodenek neutralnej osobie, która ucieka. Sport nazywa się od 2022 roku quadball, ma mistrzostwa świata i zupełnie poważnych sędziów.
 
 ## Końcowy gwizdek

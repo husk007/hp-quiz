@@ -20,7 +20,7 @@ W filmach grały ją głównie samce, bo są bielsze i lżejsze. Zginęła w si�
 
 **Koty pani Figg.** Jest ich dużo. Sąsiadka Dursleyów pokazywała Harry’emu ich zdjęcia, a on uważał to za karę. Okazało się, że pilnowała go na prośbę Dumbledore’a, a koty razem z nią.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Które zwierzę w tej historii nie było zwierzęciem? Parszywek. Dwanaście lat mieszkał u Weasleyów, najpierw u Percy’ego, potem u Rona. Zwykły szczur żyje trzy lata. Nikt nie policzył.
 
 ## Dział pozostałych
@@ -37,7 +37,7 @@ W filmach grały ją głównie samce, bo są bielsze i lżejsze. Zginęła w si�
 
 Feniks Fawkes mieszka w gabinecie. Kiedy się starzeje, wygląda okropnie, po czym staje w płomieniach i zaczyna od pisklęcia. Harry trafił akurat na ten moment i przez kilka sekund był pewien, że przypadkiem spalił dyrektorowi zwierzę. Gdy Dumbledore umarł, Fawkes zaśpiewał nad zamkiem i odleciał. Już nie wrócił.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Regulamin zabrania psów, za to w sklepie na Pokątnej sprzedaje się jedenastolatkom drapieżne ptaki ze szponami. Do sypialni.
 
 ## Kogo wybrać

@@ -18,7 +18,7 @@ Remus Lupin ma połatane szaty i w pociągu przegania dementora, a potem rozdaje
 
 Potem godzinami uczy go Patronusa. Raz w miesiącu choruje. Snape zadaje wtedy klasie wypracowanie o wilkołakach, z czystej uprzejmości. Hermiona napisała je porządnie i od razu wszystko wiedziała. Nikomu nie powiedziała.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jak otwiera się „Potworną księgę potworów”? Trzeba pogłaskać ją po grzbiecie. Cała klasa związała swoje egzemplarze paskiem, sznurem i taśmą. Hagrid był naprawdę zdziwiony, że nikt nie pomyślał o głaskaniu.
 
 ## Hipogryf przed sądem
@@ -39,5 +39,5 @@ Hermiona przez cały rok cofała czas, żeby chodzić na trzy lekcje jednocześn
 
 Mówi potem, że wiedział, iż da radę, bo już raz to zrobił. Najbardziej pokręcone i najładniejsze zdanie o wierze w siebie w literaturze dziecięcej.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Ministerstwo wydało urządzenie do podróży w czasie trzynastolatce, bo bardzo chciała chodzić na numerologię. Dostała je po wielu listach pani profesor. Na podpis pod wycieczką do wioski nie znalazł się nikt.

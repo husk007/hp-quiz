@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Tom Elvis i świńska wesz | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Tom Elvis i świńska wesz</h1>
 <p class="lead">Co się dzieje, gdy siedem tomów trafia do tłumaczy z osiemdziesięciu krajów. I do pana Polkowskiego.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#jak-poznac-skarb">Jak poznać skarb</a></li><li><a href="#pan-od-wszystkich-slow">Pan od wszystkich słów</a></li><li><a href="#wycieczka-po-slownikach">Wycieczka po słownikach</a></li><li><a href="#dla-uszu">Dla uszu</a></li><li><a href="#noc-w-kolejce">Noc w kolejce</a></li></ol></details>
 <article>
@@ -37,7 +37,7 @@
 <h2 id="pan-od-wszystkich-slow">Pan od wszystkich słów</h2>
 <p>Po polsku książka ukazała się w 2000 roku w poznańskiej Media Rodzinie. Przełożył ją Andrzej Polkowski i przełożył też sześć następnych. To dzięki niemu mamy Zgredka, tłuczki, Żonglera i sklątki tylnowybuchowe.</p>
 <p>Tłumacz takiej serii ma trudno. Pisze o rzeczy z pierwszego tomu, nie wiedząc, że w szóstym okaże się ona kluczowa. Autorka nie zdradza, terminy gonią, a pod oknem czekają czytelnicy w pelerynach. Na końcu tomów Polkowski dołączał słowniczek i wyjaśniał, skąd co się wzięło. Wielu z nas nauczyło się z niego więcej angielskiego niż w szkole.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Jak ma na drugie imię Voldemort we Francji? Elvis. Tom Elvis Jedusor układa się w „Je suis Voldemort”. Najgroźniejszy czarnoksiężnik stulecia nosi imię króla rock and rolla.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Jak ma na drugie imię Voldemort we Francji? Elvis. Tom Elvis Jedusor układa się w „Je suis Voldemort”. Najgroźniejszy czarnoksiężnik stulecia nosi imię króla rock and rolla.</p></aside>
 <h2 id="wycieczka-po-slownikach">Wycieczka po słownikach</h2>
 <p>Francuski Hogwart to Poudlard, czyli mniej więcej „świńska wesz”. Brzmi okropnie, dopóki nie przypomnisz sobie, że angielskie „hogwarts” to z grubsza „świńskie brodawki”. Tłumacz był więc uprzejmy.</p>
 <p>Po czesku szkoła nazywa się Bradavice, a więc brodawki zostały, świnia uciekła. W Holandii pojedziesz do Zweinstein, co wygląda jak kuzyn Einsteina.</p>
@@ -49,12 +49,13 @@
 <h2 id="noc-w-kolejce">Noc w kolejce</h2>
 <p>Ostatni tom sprzedał się w pierwszą dobę w około 11 milionach egzemplarzy, licząc tylko USA i Wielką Brytanię. Ludzie czekali pod księgarniami o północy, przebrani, z termosami. Potem wracali do domu i czytali do rana, a w poniedziałek w pracy udawali grypę.</p>
 <p>Cała seria przekroczyła 600 milionów. Najchudszy jest pierwszy tom, siedemnaście rozdziałów. Najgrubszy piąty, którym można podeprzeć szafę.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Jim Kay zilustrował pięć tomów i na każdy potrzebował coraz więcej czasu. Trudno się dziwić. Proszę spróbować namalować każdą cegłę Pokątnej i nie zwariować.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Jim Kay zilustrował pięć tomów i na każdy potrzebował coraz więcej czasu. Trudno się dziwić. Proszę spróbować namalować każdą cegłę Pokątnej i nie zwariować.</p></aside>
 </article>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="mroczne-istoty.html"><small>Poprzedni</small>Kto siedzi w szafie</a><a class="next" rel="next" href="eliksiry.html"><small>Następny</small>Książka kucharska dla ludzi bez instynktu samozachowawczego</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/ksiazki-i-przeklady.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/ksiazki-i-przeklady.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/ksiazki-i-przeklady.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/ksiazki-i-przeklady.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/ksiazki-i-przeklady.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

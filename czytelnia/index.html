@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,10 +11,10 @@
 <meta property="og:locale" content="pl_PL">
 <title>Zakazana Czytelnia | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -22,11 +22,12 @@
 <nav class="gora"><a href="../">← Quiz o Harrym Potterze</a></nav>
 <main class="spis-tresci" id="tresc" tabindex="-1">
 <header><h1>Zakazana Czytelnia</h1><p>Historie ze świata magii, opowiedziane tak, jak się je opowiada przy stole. Ułożone według roku w Hogwarcie: od urodzin Harry’ego, przez bal i bitwę, po pociąg do domu. Uwaga, zdradzają zakończenia książek i filmów.</p></header>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/">Français</a></nav>
 <search class="filtry" hidden>
 <label for="szukaj">Szukaj</label><input id="szukaj" type="search" placeholder="np. smok, Snape, Orlando" autocomplete="off">
 <div class="kat" role="group" aria-label="Temat"><button type="button" data-kat="" aria-pressed="true">Wszystkie</button><button type="button" data-kat="Książki" aria-pressed="false">Książki</button><button type="button" data-kat="Postacie" aria-pressed="false">Postacie</button><button type="button" data-kat="Hogwart" aria-pressed="false">Hogwart</button><button type="button" data-kat="Magia" aria-pressed="false">Magia</button><button type="button" data-kat="Stworzenia" aria-pressed="false">Stworzenia</button><button type="button" data-kat="Świat czarodziejów" aria-pressed="false">Świat czarodziejów</button><button type="button" data-kat="Filmy" aria-pressed="false">Filmy</button><button type="button" data-kat="Autorka i wydania" aria-pressed="false">Autorka i wydania</button><button type="button" data-kat="Nowe historie" aria-pressed="false">Nowe historie</button><button type="button" data-kat="Parki i muzea" aria-pressed="false">Parki i muzea</button></div>
 </search>
-<p class="ile" id="ile" role="status">40 artykułów</p>
+<p class="ile" id="ile" role="status" data-formy="artykuł|artykuły|artykułów">40 artykułów</p>
 <ul class="karty">
 <li data-kat="Autorka i wydania" data-szukaj="pociag spozniony o cztery godziny jak z awarii na trasie manchester londyn zrobilo sie siedem tomow i dlaczego warto sluchac osmiolatek j k rowling pisarka edynburg porto kawiarnia bloomsbury galbraith strike lumos biografia autorka i wydania urodziny harry ego i jego autorki nie miala dlugopisu porto edynburg kawiarnia dwanascie razy nie skad ona to brala a po potterze"><a href="rowling.html"><span class="pora"><b>31 VII</b> Urodziny Harry’ego i jego autorki</span><h2>Pociąg spóźniony o cztery godziny</h2><p>Jak z awarii na trasie Manchester–Londyn zrobiło się siedem tomów. I dlaczego warto słuchać ośmiolatek.</p><span class="meta">Autorka i wydania · 3 min czytania</span></a></li>
 <li data-kat="Świat czarodziejów" data-szukaj="pokatna lista zakupow i lista ostrzezen przewodnik po najlepszej ulicy handlowej w londynie ktorej nie znajdzie zadna nawigacja gringott sklepy galeon sykl knut ollivander hogsmeade nokturn dziurawy kociol swiat czarodziejow zakupy przed szkola wejscie przez bar najpierw pieniadze co trzeba kupic gdzie nie skrecac a jesli ciagle malo"><a href="pokatna.html"><span class="pora"><b>19 VIII</b> Zakupy przed szkołą</span><h2>Pokątna: lista zakupów i lista ostrzeżeń</h2><p>Przewodnik po najlepszej ulicy handlowej w Londynie, której nie znajdzie żadna nawigacja.</p><span class="meta">Świat czarodziejów · 3 min czytania</span></a></li>

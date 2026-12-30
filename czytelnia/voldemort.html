@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Człowiek, który miał wszystko oprócz nosa | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Człowiek, który miał wszystko oprócz nosa</h1>
 <p class="lead">Jak zdolny uczeń z sierocińca wymyślił najgorszy plan emerytalny w dziejach.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#chlopiec-z-sierocinca">Chłopiec z sierocińca</a></li><li><a href="#nowy-podpis">Nowy podpis</a></li><li><a href="#plan-emerytalny">Plan emerytalny</a></li><li><a href="#ludzie-w-maskach">Ludzie w maskach</a></li><li><a href="#czego-nie-wzial-pod-uwage">Czego nie wziął pod uwagę</a></li></ol></details>
 <article>
@@ -36,7 +36,7 @@
 <p>Dumbledore odwiedził go, gdy Tom miał jedenaście lat. Chłopiec umiał już robić krzywdę dzieciom, które go zdenerwowały, i trzymał w szafie pudełko z ich rzeczami. Dumbledore na chwilę podpalił mu szafę. Niczego nie spalił, chodziło o wrażenie. Zrobiło.</p>
 <h2 id="nowy-podpis">Nowy podpis</h2>
 <p>Z liter „Tom Marvolo Riddle” da się ułożyć „I am Lord Voldemort”. Musiał nad tym długo siedzieć z ołówkiem. Większość ludzi boi się nawet wymówić to imię i mówi „Sam-Wiesz-Kto”. Mało który nastolatek wymyślił sobie ksywkę, która działała na kogoś dłużej niż do matury.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Czego Voldemort bał się najbardziej? Śmierci. Nie Dumbledore’a i nie Harry’ego. Wszystko inne w siedmiu tomach jest skutkiem tego jednego lęku.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Czego Voldemort bał się najbardziej? Śmierci. Nie Dumbledore’a i nie Harry’ego. Wszystko inne w siedmiu tomach jest skutkiem tego jednego lęku.</p></aside>
 <h2 id="plan-emerytalny">Plan emerytalny</h2>
 <p>Po szkole mógł zostać, kim chciał. Zatrudnił się w sklepie Borgina i Burkesa. Wyciągał od starszych pań cenne pamiątki, a od jednej wziął także życie. Dwa razy starał się w Hogwarcie o posadę nauczyciela obrony przed czarną magią. Po odmowie nikt nie wytrzymał na tym stanowisku dłużej niż rok.</p>
 <p>Duszę podzielił na części i ukrył w przedmiotach: w dzienniku, pierścieniu, medalionie, pucharze i diademie. Potem w wężu. Każdy horkruks kosztował czyjeś życie i odrobinę jego własnej twarzy. Zaczynał jako przystojny brunet, skończył bez nosa. Reklamy kremów przeciw starzeniu pomijają ten przypadek.</p>
@@ -48,12 +48,13 @@
 <h2 id="czego-nie-wzial-pod-uwage">Czego nie wziął pod uwagę</h2>
 <p>Lily Potter mogła uciec, a stanęła między nim a dzieckiem. Zaklęcie odbiło się i trafiło jego. Ma to nawet nazwę, prastara magia, ale każdy, kto ma mamę, wie, o co chodzi.</p>
 <p>Voldemort uznał to za wypadek przy pracy. Przez kolejne lata lekceważył to samo w różnych postaciach: skrzata, matkę Dracona, człowieka, który kochał Lily od dziecka. Dumbledore powtarzał, że nie rozumie miłości i dlatego jej nie widzi. A co gorsza dla niego, nie zapisał sobie tego w notatkach.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Najgroźniejszy czarnoksiężnik świata przez siedemnaście lat próbował pokonać jednego chłopca. Miał armię, węża, dementorów i niezwyciężoną różdżkę. Chłopiec miał zaklęcie rozbrajające i dwoje przyjaciół.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Najgroźniejszy czarnoksiężnik świata przez siedemnaście lat próbował pokonać jednego chłopca. Miał armię, węża, dementorów i niezwyciężoną różdżkę. Chłopiec miał zaklęcie rozbrajające i dwoje przyjaciół.</p></aside>
 </article>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="skrzaty-i-gobliny.html"><small>Poprzedni</small>Związek zawodowy w poszewce</a><a class="next" rel="next" href="parki.html"><small>Następny</small>Śnieg przy trzydziestu pięciu stopniach</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/voldemort.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/voldemort.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/voldemort.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/voldemort.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/voldemort.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

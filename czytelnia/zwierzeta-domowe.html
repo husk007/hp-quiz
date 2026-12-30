@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Sowa, kot albo ropucha | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Sowa, kot albo ropucha</h1>
 <p class="lead">Regulamin pozwala na jedno zwierzę. O szczurze z paszportem na cudze nazwisko nie wspomina.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#dzial-sow">Dział sów</a></li><li><a href="#dzial-kotow">Dział kotów</a></li><li><a href="#dzial-pozostalych">Dział pozostałych</a></li><li><a href="#dyrektor-tez-ma-ptaka">Dyrektor też ma ptaka</a></li><li><a href="#kogo-wybrac">Kogo wybrać</a></li></ol></details>
 <article>
@@ -41,7 +41,7 @@
 <p><b>Krzywołap.</b> Rudy, krzywe nogi, twarz jak po spotkaniu ze ścianą. Hermiona kupiła go, bo nikt go nie chciał. Ma w rodzinie kuguchary, więc wyczuwa ludzi, którzy kłamią. Od pierwszego dnia próbował zjeść szczura Rona. Wszyscy uważali to za kłopot wychowawczy, a to było śledztwo.</p>
 <p><b>Pani Norris.</b> Kotka woźnego Filcha. Widzi uczniów na korytarzu i donosi. Imię pochodzi od wścibskiej ciotki z powieści Jane Austen.</p>
 <p><b>Koty pani Figg.</b> Jest ich dużo. Sąsiadka Dursleyów pokazywała Harry’emu ich zdjęcia, a on uważał to za karę. Okazało się, że pilnowała go na prośbę Dumbledore’a, a koty razem z nią.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Które zwierzę w tej historii nie było zwierzęciem? Parszywek. Dwanaście lat mieszkał u Weasleyów, najpierw u Percy’ego, potem u Rona. Zwykły szczur żyje trzy lata. Nikt nie policzył.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Które zwierzę w tej historii nie było zwierzęciem? Parszywek. Dwanaście lat mieszkał u Weasleyów, najpierw u Percy’ego, potem u Rona. Zwykły szczur żyje trzy lata. Nikt nie policzył.</p></aside>
 <h2 id="dzial-pozostalych">Dział pozostałych</h2>
 <p><b>Teodora.</b> Ropucha Neville’a. Jej hobby to nieobecność. Ucieka w pociągu, na korytarzu, w pokoju wspólnym. W oryginale jest samcem o imieniu Trevor, co jeszcze bardziej komplikuje poszukiwania.</p>
 <p><b>Arnold.</b> Puszek pigmejski Ginny, fioletowa kulka ze sklepu Freda i George’a. Robi niewiele i robi to uroczo.</p>
@@ -49,7 +49,7 @@
 <p><b>Hardodziob.</b> Hipogryf z wyrokiem. Po ucieczce wrócił do Hagrida pod nazwiskiem Kłębolot. Ministerstwo nie zauważyło, że to ten sam półkoń, półorzeł, w tym samym ogrodzie, u tego samego gajowego.</p>
 <h2 id="dyrektor-tez-ma-ptaka">Dyrektor też ma ptaka</h2>
 <p>Feniks Fawkes mieszka w gabinecie. Kiedy się starzeje, wygląda okropnie, po czym staje w płomieniach i zaczyna od pisklęcia. Harry trafił akurat na ten moment i przez kilka sekund był pewien, że przypadkiem spalił dyrektorowi zwierzę. Gdy Dumbledore umarł, Fawkes zaśpiewał nad zamkiem i odleciał. Już nie wrócił.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Regulamin zabrania psów, za to w sklepie na Pokątnej sprzedaje się jedenastolatkom drapieżne ptaki ze szponami. Do sypialni.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Regulamin zabrania psów, za to w sklepie na Pokątnej sprzedaje się jedenastolatkom drapieżne ptaki ze szponami. Do sypialni.</p></aside>
 <h2 id="kogo-wybrac">Kogo wybrać</h2>
 <p>Sowa przyniesie list. Kot pozna się na ludziach. Ropucha nauczy cierpliwości, głównie przy szukaniu. A szczura, który żyje dłużej niż wasz samochód, warto kiedyś zapytać o nazwisko.</p>
 </article>
@@ -57,6 +57,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="kulisy.html"><small>Poprzedni</small>Świece kapały, dzieci miały wszy, a różdżki służyły za pałeczki</a><a class="next" rel="next" href="jedzenie.html"><small>Następny</small>Menu bez alergenów, ale z niespodzianką</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/zwierzeta-domowe.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/zwierzeta-domowe.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/zwierzeta-domowe.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/zwierzeta-domowe.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/zwierzeta-domowe.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

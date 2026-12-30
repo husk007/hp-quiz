@@ -10,7 +10,7 @@ Wybrano **Chrisa Columbusa**, twórcę „Kevina samego w domu”. Umiał pracow
 
 **Mike Newell** nakręcił „Czarę Ognia” i był pierwszym Brytyjczykiem na tym krześle. **David Yates** przejął „Zakon Feniksa” i już nie oddał. Cztery filmy, a potem trzy kolejne o zwierzętach Newta.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czy w którymś z filmów za kamerą stał Polak? Stał. „Zakon Feniksa” sfotografował Sławomir Idziak, ten od „Helikoptera w ogniu” i „Podwójnego życia Weroniki”.
 
 ## Osiem nutek
@@ -31,7 +31,7 @@ Irytka. Nakręcono go nawet, grał komik Rik Mayall. Podobno był tak śmieszny,
 
 J.K. Rowling zaproponowano, żeby zagrała Lily Potter, mamę Harry’ego. Odmówiła, bo uznała, że nie jest aktorką. Scenariusze do siedmiu z ośmiu filmów napisał Steve Kloves. Na pierwszym spotkaniu wyznał jej, że jego ulubioną postacią jest Hermiona. Podobno właśnie wtedy mu zaufała.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W Ameryce pierwszy film nazywa się inaczej, więc każdą scenę, w której ktoś mówi „Kamień Filozoficzny”, kręcono podwójnie. Aktorzy powtarzali to samo zdanie z innym słowem, żeby nikt za oceanem nie przestraszył się filozofii.
 
 ## Który najlepszy

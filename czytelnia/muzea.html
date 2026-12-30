@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Proszę nie dotykać różdżek | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Proszę nie dotykać różdżek</h1>
 <p class="lead">Studio pod Londynem, biblioteka z nagrobkiem alchemika i srebrne kopuły pod Krakowem.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#leavesden-hala-w-ktorej-stoi-wszystko">Leavesden: hala, w której stoi wszystko</a></li><li><a href="#biblioteka-w-ktorej-wystawiono-nagrobek">Biblioteka, w której wystawiono nagrobek</a></li><li><a href="#krakow-czyli-srebrne-kule-w-polu">Kraków, czyli srebrne kule w polu</a></li><li><a href="#za-darmo-i-na-swiezym-powietrzu">Za darmo i na świeżym powietrzu</a></li><li><a href="#czego-nie-znajdziesz">Czego nie znajdziesz</a></li></ol></details>
 <article>
@@ -36,7 +36,7 @@
 <p>Dla zwiedzających otwarto je w 2012 roku. Chodzi się po prawdziwych planach: Wielka Sala, Pokątna, chatka Hagrida. W 2019 doszedł Bank Gringotta z marmurowymi kolumnami i smokiem, który co jakiś czas przypomina, po co tam jest. Stoi też lokomotywa z filmu i peron 9¾.</p>
 <p>Na końcu trasy jest makieta Hogwartu. Światło zmienia się wokół niej z dnia w noc, w oknach zapalają się lampki. Dorośli ludzie milkną. Niektórzy szukają potem chusteczek i mówią, że to klimatyzacja.</p>
 <p>Dwie rady praktyczne. Zarezerwuj bilet z wyprzedzeniem, bo przy wejściu go nie kupisz. I zarezerwuj czas: przeciętna wizyta trwa około trzech i pół godziny, nie licząc sklepu. Sklep trzeba liczyć.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Gdzie jest drugie takie studio? W Tokio, od 2023 roku, na miejscu dawnego lunaparku Toshimaen. Trzecie zapowiedziano na 2027 rok w Szanghaju.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Gdzie jest drugie takie studio? W Tokio, od 2023 roku, na miejscu dawnego lunaparku Toshimaen. Trzecie zapowiedziano na 2027 rok w Szanghaju.</p></aside>
 <h2 id="biblioteka-w-ktorej-wystawiono-nagrobek">Biblioteka, w której wystawiono nagrobek</h2>
 <p>W 2017 roku Biblioteka Brytyjska pokazała wystawę „A History of Magic”. Obok rękopisów Rowling leżały prawdziwe stare księgi o ziołach, gwiazdach i smokach. Okazało się, że ludzie od wieków z pełną powagą spisywali rzeczy, których uczą w Hogwarcie.</p>
 <p>Był tam także nagrobek Nicolasa Flamela, tego od Kamienia Filozoficznego. Kamień nagrobny zaginął na lata i odnalazł się w paryskim sklepie, gdzie krojono na nim warzywa. Człowiek, który miał żyć wiecznie, skończył jako deska do szpinaku.</p>
@@ -46,7 +46,7 @@
 <h2 id="za-darmo-i-na-swiezym-powietrzu">Za darmo i na świeżym powietrzu</h2>
 <p>Na Leicester Square w Londynie stoi pomnik Harry’ego na miotle, na placu, gdzie odbywały się premiery. Na King’s Cross czeka wózek w ścianie. W House of MinaLima, galerii grafików filmu, można z bliska obejrzeć „Proroka Codziennego” i listy gończe za Syriuszem. Drobny druk naprawdę da się przeczytać, bo ktoś go naprawdę napisał.</p>
 <p>W Nowym Jorku od 2021 roku działa ogromny sklep, w którym wita gości feniks Fawkes wielkości małego samochodu. Technicznie to nie jest muzeum. Technicznie można tam też spędzić pół dnia.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>W połowie zwiedzania Leavesden sprzedają kremowe piwo. Setki osób wychodzą z wąsami z piany, robią sobie zdjęcie i nikt nikomu nic nie mówi. Dlatego na fotografiach z Hogwartu połowa rodzin wygląda jak Hagrid.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>W połowie zwiedzania Leavesden sprzedają kremowe piwo. Setki osób wychodzą z wąsami z piany, robią sobie zdjęcie i nikt nikomu nic nie mówi. Dlatego na fotografiach z Hogwartu połowa rodzin wygląda jak Hagrid.</p></aside>
 <h2 id="czego-nie-znajdziesz">Czego nie znajdziesz</h2>
 <p>Prawdziwej różdżki. Kustosze mówią, że wszystkie są z żywicy i drewna. Tak by właśnie powiedzieli.</p>
 </article>
@@ -54,6 +54,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="obsada.html"><small>Poprzedni</small>Ogłoszenie: poszukiwany chłopiec z blizną</a><a class="next" rel="next" href="weasleyowie.html"><small>Następny</small>Dziewięć swetrów i jeden zegar</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/muzea.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/muzea.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/muzea.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/muzea.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/muzea.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

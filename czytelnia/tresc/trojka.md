@@ -24,7 +24,7 @@ Bilius to po wuju, który podobno zobaczył ponuraka i umarł następnego dnia. 
 
 Ron jest szósty z siedmiorga i wszystko dostaje po kimś. Ma różdżkę po Charliem, szczura po Percym i kompleks po całej reszcie. Mimo to wchodzi na szachownicę i daje się zbić, bo tak trzeba. Na szóstym roku broni bramek Gryffindoru, a Slytherin śpiewa o nim piosenkę. Do końca sezonu śpiewa ją już Gryffindor.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jak ma na drugie imię Hermiona? Jean. Wiadomo to z testamentu Dumbledore’a. Dawniej autorka mówiła, że Jane, ale Jane to także drugie imię Dolores Umbridge.
 
 ## Hermiona Jean Granger
@@ -45,7 +45,7 @@ Osobno każde z nich miałoby kłopoty. Razem mają je co roku, zwykle do czerwc
 
 Podział pracy jest prosty. Hermiona wie, co robić. Harry to robi. Ron mówi w tym czasie coś, dzięki czemu pozostała dwójka nie zwariuje, i dopiero kiedy go zabraknie, widać, jak to było ważne. Po jego odejściu w siódmym tomie w namiocie robi się tak cicho, że słychać deszcz.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Na początku pierwszego roku znali się dwa miesiące, a Hermiona skłamała dla nich nauczycielce, że sama poszła szukać trolla. Najporządniejsza uczennica w szkole, pierwsze kłamstwo i od razu takie.
 
 ## Uwaga końcowa komisji

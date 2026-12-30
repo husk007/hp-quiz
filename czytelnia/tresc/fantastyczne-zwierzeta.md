@@ -8,7 +8,7 @@ Jacob jest niemagiem. Tak w Ameryce mówi się na mugoli. Weteran, robotnik z fa
 
 Siostra Queenie, Tina, pracowała jako aurorka w MACUSA, amerykańskim odpowiedniku Ministerstwa. Próbuje Newta aresztować. Potem za niego wychodzi. Każdy związek zaczyna się inaczej.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jedyny Oscar dla filmów ze świata Harry’ego Pottera. Za co? Za kostiumy do „Fantastycznych zwierząt”. Dostała go Colleen Atwood. Osiem filmów z Harrym nie zdobyło żadnego.
 
 ## Drugi film: Paryż
@@ -37,7 +37,7 @@ Zaplanowano pięć części. Po trzeciej prace stanęły i pojedynek stulecia z 
 
 Pamiętajmy, że książka, od której wszystko się wzięło, jest cienkim podręcznikiem z opisami zwierząt. Bez fabuły. To tak, jakby ktoś zrobił trzy filmy z atlasu grzybów. Newt pewnie by je obejrzał.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Wnuk Newta, Rolf, ożenił się z Luną Lovegood. Wyobraźcie sobie rodzinne wakacje: dwa pokolenia przyrodników, bliźniaki i nikt nie wie, co jest w walizce.
 
 ## Lekcja na wakacje

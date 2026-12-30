@@ -18,7 +18,7 @@ Miesiące deszczu, grzybów na obiad i medalionu, który sączy do głowy najgor
 
 Drogę do miecza pokazała srebrna łania. Czyja, tego Harry dowie się dopiero, kiedy będzie za późno na podziękowania.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Co Harry robi z Czarną Różdżką? W filmie łamie ją i wyrzuca. W książce naprawia nią najpierw swoją starą różdżkę, a potem oddaje ją do grobu Dumbledore’a. Rozsądniej, tylko gorzej wygląda na dużym ekranie.
 
 ## Włamanie z plusami
@@ -37,7 +37,7 @@ Potem jest biały dworzec, Dumbledore i rozmowa. Harry mógłby wsiąść w poci
 
 Neville wyciąga miecz z płonącej Tiary i zabija Nagini. Molly Weasley staje naprzeciw Bellatriks w obronie córki i wygrywa.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > O wszystkim decyduje prawo własności. Czarna Różdżka należała do Dracona, bo rozbroił dyrektora, a potem do Harry’ego, bo wyrwał Draconowi zupełnie inną. Najpotężniejszy czarnoksiężnik świata przegrał, bo nie sprawdził księgi wieczystej.
 
 ## Dziewiętnaście lat później

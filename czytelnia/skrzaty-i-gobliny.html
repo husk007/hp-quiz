@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Związek zawodowy w poszewce | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Związek zawodowy w poszewce</h1>
 <p class="lead">Skrzaty, gobliny, olbrzymy i centaury mają o czarodziejach swoje zdanie. Nie jest wysokie.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#skrzaty-domowe-praca-bez-umowy">Skrzaty domowe: praca bez umowy</a></li><li><a href="#dobre-checi-hermiony">Dobre chęci Hermiony</a></li><li><a href="#gobliny-inna-ksiegowosc">Gobliny: inna księgowość</a></li><li><a href="#duze-gabaryty">Duże gabaryty</a></li><li><a href="#ci-ktorzy-patrza-w-gore-i-spod-wody">Ci, którzy patrzą w górę i spod wody</a></li></ol></details>
 <article>
@@ -38,7 +38,7 @@
 <h2 id="dobre-checi-hermiony">Dobre chęci Hermiony</h2>
 <p>Hermiona założyła stowarzyszenie i zaczęła zostawiać w salonie czapki, żeby skrzaty przypadkiem się uwolniły. Skrzaty się obraziły i przestały tam sprzątać. Wszystkie czapki brał Zgredek i nosił je naraz, jedna na drugiej.</p>
 <p>Miała słuszność i nikogo nie zapytała. Zdarza się to najlepszym. Czarodzieje jednak naprawdę nie doceniali skrzatów: nie zauważyli nawet, że umieją się teleportować tam, gdzie człowiek nie może. Voldemort też tego nie zauważył i kosztowało go to horkruks.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Ile skrzatów pracuje w Hogwarcie? Ponad sto, najwięcej w całym kraju. Uczniowie przez lata myśleli, że kolacja robi się sama. Podobno to przekonanie utrzymuje się także w niektórych domach mugoli.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Ile skrzatów pracuje w Hogwarcie? Ponad sto, najwięcej w całym kraju. Uczniowie przez lata myśleli, że kolacja robi się sama. Podobno to przekonanie utrzymuje się także w niektórych domach mugoli.</p></aside>
 <h2 id="gobliny-inna-ksiegowosc">Gobliny: inna księgowość</h2>
 <p>Gobliny prowadzą bank i wykuwają najlepsze srebro. Nie wolno im mieć różdżek, co uważają za powód do buntu, i to nie jednego. Profesor Binns opowiada o tych buntach w sposób, od którego usypia nawet bunt.</p>
 <p>Według goblinów rzecz należy na zawsze do tego, kto ją zrobił. Kupujący tylko wypożycza ją do śmierci. <b>Gryfek</b> pomógł włamać się do banku w zamian za miecz Gryffindora i w jego oczach nie była to zapłata, lecz zwrot. Zniknął z nim przy pierwszej okazji. Miecz i tak wrócił do kapelusza. Nikt nie wie, kto płaci za przesyłkę.</p>
@@ -50,12 +50,13 @@
 <p><b>Trytony</b> mieszkają w jeziorze i na powierzchni brzmią jak zgrzyt, a pod wodą pięknie śpiewają. Dumbledore mówi ich językiem. <b>Wile</b> tańczą tak, że mężczyźni skaczą z trybun. Babcia Fleur była wilą i jej włos siedzi w różdżce wnuczki.</p>
 <p><b>Leprokonusy</b> rozrzucają złoto. Znika po paru godzinach. Ludo Bagman spłacił nim zakład bliźniakom i do końca turnieju chodził innymi korytarzami.</p>
 <p><b>Duchy</b> to ludzie, którzy bali się pójść dalej. Prawie Bezgłowy Nick mówił o tym Harry’emu ze wstydem.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>W holu Ministerstwa stała złota fontanna: czarodziej, a wokół niego goblin, centaur i skrzat, wszyscy wpatrzeni w niego z zachwytem. Centaur wpatrzony z zachwytem w człowieka. Rzeźbiarz nigdy żadnego nie spotkał.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>W holu Ministerstwa stała złota fontanna: czarodziej, a wokół niego goblin, centaur i skrzat, wszyscy wpatrzeni w niego z zachwytem. Centaur wpatrzony z zachwytem w człowieka. Rzeźbiarz nigdy żadnego nie spotkał.</p></aside>
 </article>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="insygnia-smierci.html"><small>Poprzedni</small>Namiot, medalion i ostatnie śniadanie</a><a class="next" rel="next" href="voldemort.html"><small>Następny</small>Człowiek, który miał wszystko oprócz nosa</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/skrzaty-i-gobliny.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/skrzaty-i-gobliny.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/skrzaty-i-gobliny.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/skrzaty-i-gobliny.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/skrzaty-i-gobliny.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

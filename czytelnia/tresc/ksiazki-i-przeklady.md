@@ -12,7 +12,7 @@ Po polsku książka ukazała się w 2000 roku w poznańskiej Media Rodzinie. Prz
 
 Tłumacz takiej serii ma trudno. Pisze o rzeczy z pierwszego tomu, nie wiedząc, że w szóstym okaże się ona kluczowa. Autorka nie zdradza, terminy gonią, a pod oknem czekają czytelnicy w pelerynach. Na końcu tomów Polkowski dołączał słowniczek i wyjaśniał, skąd co się wzięło. Wielu z nas nauczyło się z niego więcej angielskiego niż w szkole.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jak ma na drugie imię Voldemort we Francji? Elvis. Tom Elvis Jedusor układa się w „Je suis Voldemort”. Najgroźniejszy czarnoksiężnik stulecia nosi imię króla rock and rolla.
 
 ## Wycieczka po słownikach
@@ -37,5 +37,5 @@ Ostatni tom sprzedał się w pierwszą dobę w około 11 milionach egzemplarzy, 
 
 Cała seria przekroczyła 600 milionów. Najchudszy jest pierwszy tom, siedemnaście rozdziałów. Najgrubszy piąty, którym można podeprzeć szafę.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Jim Kay zilustrował pięć tomów i na każdy potrzebował coraz więcej czasu. Trudno się dziwić. Proszę spróbować namalować każdą cegłę Pokątnej i nie zwariować.

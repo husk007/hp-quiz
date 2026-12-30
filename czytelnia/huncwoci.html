@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Panowie Lunatyk, Glizdogon, Łapa i Rogacz mają zaszczyt | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Panowie Lunatyk, Glizdogon, Łapa i Rogacz mają zaszczyt</h1>
 <p class="lead">Czterech kolegów, jedna mapa i zdrada, o której dwanaście lat nikt nie wiedział. Prawie nikt.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#podpisani-nizej">Podpisani niżej</a></li><li><a href="#projekt-szkolny-nieobowiazkowy">Projekt szkolny, nieobowiązkowy</a></li><li><a href="#ten-piaty">Ten piąty</a></li><li><a href="#zamiana-w-ostatniej-chwili">Zamiana w ostatniej chwili</a></li><li><a href="#koniec-psot">Koniec psot</a></li></ol></details>
 <article>
@@ -39,7 +39,7 @@
 <h2 id="projekt-szkolny-nieobowiazkowy">Projekt szkolny, nieobowiązkowy</h2>
 <p>Wilkołak rzuca się na ludzi, ale zwierząt nie zaczepia. Trójka przyjaciół wyciągnęła z tego wniosek, na który żaden dorosły by nie wpadł: trzeba zostać zwierzętami. Nauka animagii zajęła im prawie trzy lata, była nielegalna i śmiertelnie niebezpieczna. Zrobili to, żeby kolega nie siedział sam.</p>
 <p>Co miesiąc szli tunelem pod wierzbą bijącą do Wrzeszczącej Chaty. Mieszkańcy Hogsmeade słyszeli wycie i uznali, że w domu straszy. Dumbledore nie zaprzeczał. Plotka wychodzi taniej niż ogrodzenie.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Czy James Potter był prefektem? Nie, prefektem był Lupin, choć i tak nikogo nie upilnował. James został za to prefektem naczelnym. Nikt w to nie wierzył, a najmniej sam James.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Czy James Potter był prefektem? Nie, prefektem był Lupin, choć i tak nikogo nie upilnował. James został za to prefektem naczelnym. Nikt w to nie wierzył, a najmniej sam James.</p></aside>
 <h2 id="ten-piaty">Ten piąty</h2>
 <p>Byłoby miło skończyć w tym miejscu, ale obok chodził jeszcze Severus Snape. Mieszkał niedaleko Lily Evans i to on powiedział jej, że jest czarownicą. Huncwoci wołali na niego Smarkerus. James potrafił powiesić go głową w dół dla zabawy, i Harry, oglądając to po latach we wspomnieniu, po raz pierwszy wstydził się za ojca.</p>
 <p>To jedna z najlepszych scen cyklu. Bohater dowiaduje się, że jego wróg miał rację i że tata był w wieku piętnastu lat zwykłym łobuzem.</p>
@@ -47,7 +47,7 @@
 <h2 id="zamiana-w-ostatniej-chwili">Zamiana w ostatniej chwili</h2>
 <p>Ukrywający się Potterowie potrzebowali Strażnika Tajemnicy, kogoś, kto jako jedyny zna ich adres. Wszyscy myśleli, że będzie nim Syriusz. On sam zaproponował, by wziąć Petera, bo na niego nikt nie zwróci uwagi. Miał rację. Nie zwrócił uwagi także Syriusz.</p>
 <p>Peter wydał przyjaciół Voldemortowi, upozorował własną śmierć i zniknął w kanale jako szczur. Syriusz spędził w Azkabanie dwanaście lat za nie swoją winę. Nie oszalał, bo wiedział, że jest niewinny, a dementorzy nie umieją zabrać myśli, która nie jest radosna.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Najbardziej poszukiwany zdrajca kraju ukrywał się w sypialni Rona i żywił się okruchami. Fred i George mieli mapę, na której widać było jego nazwisko, i ani razu nie zapytali brata, z kim śpi.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Najbardziej poszukiwany zdrajca kraju ukrywał się w sypialni Rona i żywił się okruchami. Fred i George mieli mapę, na której widać było jego nazwisko, i ani razu nie zapytali brata, z kim śpi.</p></aside>
 <h2 id="koniec-psot">Koniec psot</h2>
 <p>James zginął w obronie żony i syna. Syriusz wpadł za zasłonę w Ministerstwie. Petera udusiła srebrna ręka od Voldemorta, kiedy na sekundę zawahał się z litości. Lupin ożenił się z Tonks, został ojcem i zginął razem z nią w bitwie o Hogwart. Ich syn Teddy zmienia kolor włosów, jak chce, a jego ojcem chrzestnym jest Harry.</p>
 <p>Mapa działa nadal. Pokazuje każdego, gdziekolwiek jest, i nie da się jej oszukać. Czterech autorów na niej nie znajdziesz, ale to oni pierwsi się z tobą witają.</p>
@@ -56,6 +56,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="plenery.html"><small>Poprzedni</small>Hogwart w dwunastu kawałkach</a><a class="next" rel="next" href="komnata-tajemnic.html"><small>Następny</small>Awaria hydrauliki z wężem w roli głównej</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/huncwoci.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/huncwoci.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/huncwoci.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/huncwoci.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/huncwoci.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

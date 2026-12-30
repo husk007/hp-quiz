@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Hogwart od nowa | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Hogwart od nowa</h1>
 <p class="lead">Nowy serial, nowe twarze i jeden aktor, który wrócił do szkoły na tę samą posadę. Bez zdradzania, co wydarzy się dalej.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#po-co-drugi-raz">Po co drugi raz</a></li><li><a href="#kto-teraz-mieszka-pod-schodami">Kto teraz mieszka pod schodami</a></li><li><a href="#pokoj-nauczycielski-po-remoncie">Pokój nauczycielski po remoncie</a></li><li><a href="#znajomy-adres">Znajomy adres</a></li><li><a href="#co-wiadomo-o-przyszlosci">Co wiadomo o przyszłości</a></li><li><a href="#umowa-stolowa">Umowa stołowa</a></li></ol></details>
 <article>
@@ -37,7 +37,7 @@
 <h2 id="kto-teraz-mieszka-pod-schodami">Kto teraz mieszka pod schodami</h2>
 <p>Do głównych ról zgłosiło się około czterdziestu tysięcy dzieci. Harry’ego gra Dominic McLaughlin, Hermionę Arabella Stanton, a Rona Alastair Stout. Arabella występowała wcześniej w musicalu „Matylda”. Trudno o lepszą szkołę dla dziewczynki, która dużo czyta i nie daje sobie w kaszę dmuchać.</p>
 <p>Daniel Radcliffe napisał do swojego następcy list. Życzył mu, żeby bawił się jeszcze lepiej niż on. Mało kto na świecie może wysłać taki list i wiedzieć, o czym pisze.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Który aktor z filmów wrócił do dawnej roli? Warwick Davis. Znów jest profesorem Flitwickiem. Dwadzieścia pięć lat na jednym etacie, w dzisiejszych czasach niespotykane.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Który aktor z filmów wrócił do dawnej roli? Warwick Davis. Znów jest profesorem Flitwickiem. Dwadzieścia pięć lat na jednym etacie, w dzisiejszych czasach niespotykane.</p></aside>
 <h2 id="pokoj-nauczycielski-po-remoncie">Pokój nauczycielski po remoncie</h2>
 <p><b>Dumbledore:</b> John Lithgow, Amerykanin wśród samych Brytyjczyków. <b>McGonagall:</b> Janet McTeer. <b>Snape:</b> Paapa Essiedu. <b>Hagrid:</b> Nick Frost, znany z tego, że w „Wysypie żywych trupów” przeczekiwał apokalipsę w pubie. Doświadczenie bliskie zawodowi gajowego.</p>
 <p>Każdy z nich gra w cieniu kogoś, kogo kochamy. To jak zaśpiewać kolędę po babci. Nie będzie tak samo i nie musi.</p>
@@ -47,7 +47,7 @@
 <h2 id="co-wiadomo-o-przyszlosci">Co wiadomo o przyszłości</h2>
 <p>Drugi sezon zamówiono jeszcze przed premierą pierwszego i ma opowiedzieć „Komnatę Tajemnic”. Ginny zagra w nim nowa aktorka, Bonnie Hill. Ostatni odcinek pierwszej serii zaplanowano na początek lutego 2027 roku, a całość ma zająć mniej więcej dekadę.</p>
 <p>Oznacza to, że dzieci, które dziś oglądają Privet Drive na kolanach rodziców, na bitwę o Hogwart pójdą już na własną kanapę. Mniej więcej tak samo było z nami.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Sową w serialu bywa robot. Zrobiono ich dziesięć, każdy ma około trzydziestu sześciu tysięcy piór. Ktoś je przyklejał. Jeżeli masz gorszy dzień w pracy, pomyśl o kimś, kto właśnie zaczyna dziewiątą sowę.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Sową w serialu bywa robot. Zrobiono ich dziesięć, każdy ma około trzydziestu sześciu tysięcy piór. Ktoś je przyklejał. Jeżeli masz gorszy dzień w pracy, pomyśl o kimś, kto właśnie zaczyna dziewiątą sowę.</p></aside>
 <h2 id="umowa-stolowa">Umowa stołowa</h2>
 <p>Tu nie zdradzamy, jak twórcy rozwiązali poszczególne sceny. Zwłaszcza że część rodziny dopiero ogląda. Kto przy stole zacznie zdanie od „a w książce było”, ten zmywa. Kto zacznie je trzeci raz, zmywa do lutego.</p>
 </article>
@@ -55,6 +55,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="czara-ognia.html"><small>Poprzedni</small>Turniej, na który nikt się nie zapisał</a><a class="next" rel="next" href="przedmioty.html"><small>Następny</small>Biuro rzeczy znalezionych</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/serial.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/serial.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/serial.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/serial.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/serial.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

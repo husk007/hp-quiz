@@ -1,0 +1,801 @@
+# id|Frage|Antworten in der Reihenfolge der polnischen Basis ("=" wie auf Polnisch)|Wusstest du?
+kamien-filozoficzny-01|Wo schlief Harry bei den Dursleys, bevor der Brief aus Hogwarts kam?|Im Schrank unter der Treppe|Auf dem Dachboden|In der Garage|Im Keller|Der erste Brief aus Hogwarts war genau an diesen Schrank adressiert.
+kamien-filozoficzny-02|Unter welcher Adresse in Little Whinging wohnen die Dursleys?|Ligusterweg 4|Baker Street 221B|Grimmauldplatz 12|Magnolienring 7|Die Hausnummer ist ganz normal, so wie es die Dursleys mögen.
+kamien-filozoficzny-03|Was stellt Grunnings her, die Firma, in der Onkel Vernon arbeitet?|Bohrmaschinen|Regenschirme|Rasenmäher|Anzüge|Vernon ist dort Direktor und kann stundenlang über Bohrer reden.
+kamien-filozoficzny-04|Wie viele Geburtstagsgeschenke zählte Dudley, bevor er einen Wutanfall bekam?|=|Im Jahr davor waren es 38, also war das ein echtes Drama.
+kamien-filozoficzny-05|Mit welchem Tier unterhielt sich Harry im Zoo, ohne zu ahnen, dass das Magie ist?|Mit einer Boa constrictor|Mit einem Papagei|Mit einem Gorilla|Mit einer Schildkröte|Gleich darauf verschwand die Scheibe und Dudley fiel hinein.
+kamien-filozoficzny-06|Was zauberte Hagrid Dudley beim ersten Treffen an?|Einen Schweineschwanz|Eselsohren|Hasenzähne|Hörner|Hagrid wollte ihn ganz in ein Schwein verwandeln, aber das klappte nicht so recht.
+kamien-filozoficzny-07|Aus welchem Gringotts-Verlies holte Hagrid den Stein der Weisen?|=|Noch am selben Tag wollte es jemand ausrauben, aber es war schon leer.
+kamien-filozoficzny-08|Von welchem Gleis fährt der Zug nach Hogwarts?|=|Man geht durch die Absperrung zwischen den Gleisen 9 und 10.
+kamien-filozoficzny-09|Wie viele Köpfe hat Fluffy, der Hund, der die Falltür bewacht?|Drei|Zwei|Sieben|Einen|Hagrid kaufte ihn einem Griechen ab, den er im Pub kennengelernt hatte.
+kamien-filozoficzny-10|Was ließ Fluffy einschlafen?|Musik|Warme Milch|Kraulen hinter den Ohren|Dunkelheit|Ein paar Töne auf der Flöte genügten.
+kamien-filozoficzny-11|Wen besiegten Hermine, Ron und Harry an Halloween gemeinsam im Mädchenklo?|Einen Bergtroll|Einen Basilisken|Einen Werwolf|Einen Irrwicht|Von da an waren sie Freunde.
+kamien-filozoficzny-12|Was sieht Dumbledore angeblich im Spiegel Nerhegeb?|Sich selbst mit einem Paar Wollsocken|Sich selbst auf einem Thron|Den Stein der Weisen|Einen leeren Raum|Er fügte hinzu, dass die Leute ihm zu Weihnachten immer nur Bücher schenken wollen.
+kamien-filozoficzny-13|Wer erschuf den Stein der Weisen?|=|Flamel gab es wirklich: Er war Schreiber in Paris und starb 1418.
+kamien-filozoficzny-14|Worunter verbarg Professor Quirrell Voldemorts Gesicht?|Unter einem Turban|Unter einer Maske|Unter einer Perücke|Unter einem Schal|Er behauptete, der Turban sei das Geschenk eines afrikanischen Prinzen.
+kamien-filozoficzny-15|Welche Figur war Ron im riesigen Zauberschach?|Ein Springer|Ein Turm|Der König|Ein Bauer|Er opferte sich, damit Harry matt setzen konnte.
+kamien-filozoficzny-16|Wem gab Dumbledore die letzten 10 Punkte, mit denen Gryffindor den Hauspokal gewann?|Neville|Hermine|Ron|Seamus|Für den Mut, sich den eigenen Freunden entgegenzustellen.
+kamien-filozoficzny-17|Den Goldenen Schnatz seines ersten Spiels fing Harry mit dem Mund.|Es sah aus, als müsste er sich gleich übergeben.
+kamien-filozoficzny-18|Der Sprechende Hut steckte Harry sofort und ohne Zögern nach Gryffindor.|Er überlegte lange wegen Slytherin, aber Harry bat ihn, ihn nicht dorthin zu schicken.
+kamien-filozoficzny-19|Im Verbotenen Wald trank Voldemort Einhornblut.|Das Blut rettet das Leben, macht es aber zu einem verfluchten.
+kamien-filozoficzny-20|Seinen ersten Besen bekam Harry von Sirius Black.|Den Nimbus 2000 schickte Professor McGonagall. Von Sirius kam der Feuerblitz.
+komnata-tajemnic-01|Wer warnte Harry davor, für das zweite Schuljahr nach Hogwarts zurückzukehren?|Dobby|Hedwig|Sirius|Firenze|Der Elf fing sogar die Briefe seiner Freunde ab.
+komnata-tajemnic-02|Womit kamen Harry und Ron am Anfang des zweiten Jahres zur Schule?|Mit einem fliegenden Ford Anglia|Mit einem Besen für zwei|Mit Hagrids Motorrad|Mit dem Fahrenden Ritter|Die Absperrung zu Gleis 9¾ hatte sich direkt vor ihrer Nase geschlossen.
+komnata-tajemnic-03|Gegen welchen Baum krachten Harry und Ron bei der Landung in Hogwarts?|Gegen die Peitschende Weide|Gegen die Windende Eiche|Gegen die Schnurrende Kiefer|Gegen eine Eberesche|Der Baum schlug kräftig zurück, und Rons Zauberstab ging auch zu Bruch.
+komnata-tajemnic-04|Was schickte Rons Mutter ihm nach dem Abenteuer mit dem Auto?|Einen Heuler|Einen Kuchen|Einen neuen Umhang|Eine Stinkbombe|Der Heuler brüllte durch die ganze Große Halle.
+komnata-tajemnic-05|Wer unterrichtete im zweiten Jahr Verteidigung gegen die dunklen Künste?|=|Er gewann fünfmal in Folge den Preis für das charmanteste Lächeln.
+komnata-tajemnic-06|Wer wurde nach dem Öffnen der Kammer als Erstes versteinert?|Mrs Norris|Colin Creevey|Hermine|Der Fast Kopflose Nick|Filchs Katze sah das Spiegelbild des Basilisken in einer Pfütze.
+komnata-tajemnic-07|In was verwandelte sich Hermine nach dem Vielsaft-Trank aus Versehen halb?|In eine Katze|In eine Eule|In eine Kröte|In Goyle|Das Haar von Millicent Bulstrodes Umhang war ein Katzenhaar.
+komnata-tajemnic-08|In wen verwandelten sich Harry und Ron, um Malfoy auszufragen?|In Crabbe und Goyle|In Fred und George|In Flint und Zabini|In Percy und Oliver|Ron war Crabbe und Harry war Goyle.
+komnata-tajemnic-09|Wo war der Eingang zur Kammer des Schreckens?|Im Klo der Maulenden Myrte|In der Bibliothek|In Snapes Büro|Unter der Großen Halle|Der Wasserhahn mit der eingeritzten Schlange hatte nie funktioniert.
+komnata-tajemnic-10|Wessen Tagebuch ergriff Besitz von Ginny Weasley?|Das von Tom Riddle|Das von Draco Malfoy|Das von Percy|Das von Lucius Malfoy|Lucius Malfoy schob es ihr in der Buchhandlung unter.
+komnata-tajemnic-11|Welches Ungeheuer lebte in der Kammer des Schreckens?|Ein Basilisk|Ein Drache|Eine Hydra|Eine Acromantula|Es bewegte sich durch die Rohre der Schule.
+komnata-tajemnic-12|Was ist so besonders an Fawkes’ Tränen, dass sie Harry das Leben retteten?|Sie heilen Wunden|Sie halten die Zeit an|Sie machen unsichtbar|Sie blenden Feinde|Die Phönixtränen machten das Basiliskengift unschädlich.
+komnata-tajemnic-13|Woraus zog Harry das Schwert von Gryffindor?|Aus dem Sprechenden Hut|Aus dem See|Aus der Statue von Slytherin|Aus einem Verlies|Dumbledore sagte später, das könne nur ein wahrer Gryffindor.
+komnata-tajemnic-14|Womit zerstörte Harry das Tagebuch?|Mit einem Basiliskenzahn|Mit dem Schwert|Mit Feuer|Mit dem Zauber Reductio|Der erste zerstörte Horkrux, auch wenn das noch niemand wusste.
+komnata-tajemnic-15|Was befreite Dobby aus dem Dienst bei den Malfoys?|Eine Socke|Ein Brief|Ein Handschuh|Eine Galleone|Harry versteckte sie im Tagebuch, das Lucius dem Elfen gab.
+komnata-tajemnic-16|Den wievielten Todestag feierte der Fast Kopflose Nick?|Den 500.|Den 100.|Den 250.|Den 1000.|Auf dem Tisch standen verfaulter Lachs und eine Torte in Form eines Grabsteins.
+komnata-tajemnic-17|Hagrid flog einst von Hogwarts, weil er die Kammer geöffnet haben sollte.|Tom Riddle hatte ihn reingelegt, und Aragog hielt man für das Ungeheuer.
+komnata-tajemnic-18|Lockhart hat wirklich alles getan, was er in seinen Büchern beschreibt.|Er schmückte sich mit fremden Taten und löschte den wahren Helden das Gedächtnis.
+komnata-tajemnic-19|Als der Zauber aus Rons kaputtem Zauberstab nach hinten losging, würgte Ron selbst Schnecken hoch.|Er wollte Malfoy bestrafen, weil der Hermine beleidigt hatte.
+komnata-tajemnic-20|Die meisten Zauberer können Parsel sprechen.|Es ist extrem selten, und deshalb bekam die Schule Angst vor Harry.
+wiezien-azkabanu-01|Was machte Harry aus Versehen mit Tante Magda?|Er blies sie auf wie einen Ballon|Er verwandelte sie in eine Katze|Er machte sie unsichtbar|Er nahm ihr die Stimme|Sie beleidigte Harrys Eltern, also schwebte sie an die Decke.
+wiezien-azkabanu-02|Wie heißt der violette Dreideckerbus für gestrandete Zauberer?|Der Fahrende Ritter|Die Nachteule|Der Edle Minnesänger|Der Irre Drache|Es genügt, am Straßenrand den Zauberstab auszustrecken.
+wiezien-azkabanu-03|Wer floh kurz vor Harrys drittem Schuljahr aus Askaban?|Sirius Black|Lucius Malfoy|Bellatrix Lestrange|Barty Crouch senior|Als magerer Hund zwängte er sich durch die Gitterstäbe.
+wiezien-azkabanu-04|Was gab Lupin Harry im Zug nach der Begegnung mit dem Dementor?|Schokolade|Butterbier|Eine Decke|Aufpäppel-Trank|Das einfachste Mittel nach einem Treffen mit einem Dementor.
+wiezien-azkabanu-05|Von wem bekam Harry die Karte des Rumtreibers?|Von Fred und George|Von Lupin|Von Dumbledore|Von Oliver Wood|Sie hatten sie im ersten Jahr aus Filchs Schublade geklaut.
+wiezien-azkabanu-06|Mit welchen Worten öffnet man die Karte des Rumtreibers?|Ich schwöre feierlich, dass ich ein Tunichtgut bin|Sesam, öffne dich|Zeig mir den Weg nach Hogsmeade|Es leben die Rumtreiber|Geschlossen wird sie mit einem kurzen „Unheil angerichtet“.
+wiezien-azkabanu-07|Warum durfte Harry im dritten Jahr offiziell nicht nach Hogsmeade?|Seine Erlaubnis war nicht unterschrieben|Er hatte kein Geld|Er war zu jung|Er musste bei Snape nachsitzen|Onkel Vernon wollte unterschreiben, aber dann schwebte Tante Magda davon.
+wiezien-azkabanu-08|Wie öffnet man gefahrlos das „Monsterbuch der Monster“?|Man streicht ihm über den Rücken|Man begießt es mit Wasser|Man singt ihm etwas vor|Man schüttelt es|Hagrid war ehrlich erstaunt, dass niemand darauf gekommen war.
+wiezien-azkabanu-09|Wer wurde zum Tode verurteilt, weil er Malfoy verletzt hatte?|Der Hippogreif Seidenschnabel|Der Hund Fang|Die Spinne Aragog|Der Drache Norbert|Malfoy beleidigte Seidenschnabel, und Seidenschnabel hat seinen Stolz.
+wiezien-azkabanu-10|Was zeigt der Irrwicht Harry, im Unterricht und auch später?|Einen Dementor|Voldemort|Eine Spinne|Onkel Vernon|Lupin meinte, Harry fürchte am meisten die Furcht selbst.
+wiezien-azkabanu-11|Welches Todesomen sah Professor Trelawney in Harrys Teeblättern?|Den Grimm|Einen Raben|Einen Totenkopf|Eine schwarze Katze|Der Grimm ist ein riesiger schwarzer Hund, und so einer folgte ihm wirklich.
+wiezien-azkabanu-12|Womit drehte Hermine die Zeit zurück, um alle Stunden zu schaffen?|Mit einem Zeitumkehrer|Mit einem Gedächtnistrank|Mit einem Goldenen Schnatz|Mit Merlins Kalender|McGonagall musste deswegen stapelweise Briefe ans Ministerium schreiben.
+wiezien-azkabanu-13|Wer war die Ratte Krätze in Wirklichkeit?|Peter Pettigrew|Sirius Black|Remus Lupin|Percy Weasley|Er lebte zwölf Jahre bei den Weasleys, ziemlich lange für eine Ratte.
+wiezien-azkabanu-14|Wer bewachte den Gryffindor-Turm, als die Fette Dame Angst hatte?|Sir Cadogan|Peeves|Der Blutige Baron|Phineas Nigellus|Er forderte die Schüler zum Duell und änderte ständig das Passwort.
+wiezien-azkabanu-15|Welche Gestalt hat Harrys Patronus?|Ein Hirsch|Ein Wolf|Ein Phönix|Ein Hund|Dieselbe, in die sich sein Vater verwandelte.
+wiezien-azkabanu-16|Wer war der geheimnisvolle Zauberer, der Harry am See rettete?|Harry selbst|Sein Vater|Dumbledore|Snape|Er reiste in der Zeit zurück und begriff, dass er sich selbst gesehen hatte.
+wiezien-azkabanu-17|In diesem Buch tritt Voldemort kein einziges Mal persönlich auf.|Es ist der einzige Band, in dem Harry ihm in keiner Form begegnet.
+wiezien-azkabanu-18|Hermine schlug Draco Malfoy ins Gesicht.|Im Buch war es eine kräftige Ohrfeige, im Film ein Faustschlag.
+wiezien-azkabanu-19|Sirius Black hat Harrys Eltern verraten.|Das war Peter Pettigrew. Er war ihr Geheimniswahrer.
+wiezien-azkabanu-20|Harry verlor ein Spiel gegen Hufflepuff wegen der Dementoren, und sein Besen landete in der Peitschenden Weide.|So endete der Nimbus 2000.
+czara-ognia-01|Welche Mannschaften spielten im Finale der Quidditch-Weltmeisterschaft?|Irland und Bulgarien|England und Frankreich|Peru und Norwegen|Schottland und Rumänien|Krum fing den Schnatz, aber Irland gewann trotzdem.
+czara-ognia-02|Welcher Gegenstand war der Portschlüssel, mit dem die Weasleys und Harry zur Weltmeisterschaft reisten?|Ein alter Stiefel|Eine Farbdose|Eine kaputte Uhr|Ein Regenschirm|Portschlüssel sollen wie Müll aussehen, damit Muggel sie nicht aufheben.
+czara-ognia-03|Was wählte die Champions für das Trimagische Turnier aus?|Der Feuerkelch|Der Sprechende Hut|Der Spiegel|Eine Abstimmung der Schüler|Man warf einen Zettel mit Namen und Schule hinein.
+czara-ognia-04|Welche Schule sollte offiziell NICHT am Trimagischen Turnier teilnehmen?|Ilvermorny|Hogwarts|Durmstrang|Beauxbatons|Ilvermorny ist die nordamerikanische Zauberschule.
+czara-ognia-05|Wer war neben Harry der zweite Champion von Hogwarts?|Cedric Diggory|Oliver Wood|Percy Weasley|Roger Davies|Die Hufflepuffs waren stolz: So einen Helden hatten sie selten.
+czara-ognia-06|Was geschah mit Fred und George, als sie die Alterslinie überquerten?|Ihnen wuchsen lange Bärte|Sie schrumpften|Sie wurden zu Kröten|Sie schliefen ein|Madam Pomfrey musste sich um sie kümmern. Dumbledore bewunderte das Ergebnis.
+czara-ognia-07|Welchem Drachen stand Harry in der ersten Aufgabe gegenüber?|Einem Ungarischen Hornschwanz|Einem Schwedischen Kurzschnäuzler|Einem Walisischen Grünling|Einem Chinesischen Feuerball|Er zog den gefährlichsten von allen vieren.
+czara-ognia-08|Wie wurde Harry mit dem Drachen fertig?|Er rief seinen Besen herbei|Er schläferte ihn ein|Er verwandelte einen Felsen in einen Hund|Er sang ihm etwas vor|Er übte Accio die ganze Nacht mit Hermine.
+czara-ognia-09|Womit konnte Harry unter Wasser atmen?|Mit Dianthuskraut|Mit dem Kopfblasenzauber|Mit einem Fischtrank|Mit einer Wassermenschen-Schuppe|Im Buch gab Dobby es ihm, im Film war es Neville.
+czara-ognia-10|Wen holte Harry außer Ron noch aus dem See?|Gabrielle Delacour|Hermine|Cho Chang|Padma Patil|Fleurs Schwester, denn Fleur hatte es nicht bis dorthin geschafft.
+czara-ognia-11|Mit wem ging Hermine zum Weihnachtsball?|Mit Viktor Krum|Mit Ron|Mit Neville|Mit Harry|Ron war so eifersüchtig, dass er beiden den Abend verdarb.
+czara-ognia-12|Mit wem tanzte Harry auf dem Ball?|Mit Parvati Patil|Mit Cho Chang|Mit Ginny Weasley|Mit Luna Lovegood|Ihre Zwillingsschwester Padma ging mit Ron.
+czara-ognia-13|In welches Insekt verwandelte sich Rita Kimmkorn, um zu lauschen?|In einen Käfer|In eine Fliege|In eine Wespe|In eine Motte|Sie war ein nicht registrierter Animagus, und Hermine sperrte sie in ein Glas.
+czara-ognia-14|Wer gab sich das ganze Jahr als Mad-Eye Moody aus?|Barty Crouch junior|Peter Pettigrew|Lucius Malfoy|Igor Karkaroff|Dabei half ihm Vielsaft-Trank, den er ständig aus einem Flachmann trank.
+czara-ognia-15|Was geschah, als Harry und Cedric den Pokal gemeinsam packten?|Er brachte sie auf einen Friedhof|Der Pokal zerbrach|Beide schliefen ein|Ein Feuerwerk ging los|Der Pokal war ein Portschlüssel nach Little Hangleton.
+czara-ognia-16|Wem gab Harry die tausend Galleonen Preisgeld?|Fred und George|Cedrics Eltern|Ron|Dem Krankenhaus|So konnten die Zwillinge ihren Scherzartikelladen eröffnen.
+czara-ognia-17|Um am Turnier teilzunehmen, musste man 17 Jahre alt sein.|Dann ist ein Zauberer volljährig.
+czara-ognia-18|Die Zauberstäbe von Harry und Voldemort haben Kerne vom selben Phönix.|Deshalb verband sie beim Duell auf dem Friedhof ein goldener Faden.
+czara-ognia-19|Die dritte Aufgabe des Turniers war ein Besenrennen.|Es war ein Irrgarten aus Hecken, voller Geschöpfe und Zauber.
+czara-ognia-20|Hermine gründete einen Verein für die Rechte der Hauselfen.|B.ELFE.R, den Bund für Elfenrechte.
+zakon-feniksa-01|Wer überfiel Harry und Dudley in Little Whinging?|Dementoren|Todesser|Werwölfe|Inferi|Dolores Umbridge hatte sie geschickt, auch wenn das niemand wusste.
+zakon-feniksa-02|Wo war das Hauptquartier des Phönixordens?|Am Grimmauldplatz Nr. 12|Im Fuchsbau|In der Heulenden Hütte|Im Tropfenden Kessel|Es ist das Elternhaus von Sirius, das er wirklich hasste.
+zakon-feniksa-03|Was machte das Porträt von Sirius’ Mutter im Flur?|Es kreischte und beschimpfte die Gäste|Es sang Weihnachtslieder|Es verriet Passwörter|Es weinte|Wegen eines Dauerklebefluchs ließ es sich nicht abhängen.
+zakon-feniksa-04|Welche Farbe liebte Dolores Umbridge über alles?|Rosa|Grün|Schwarz|Gelb|Dazu Schleifchen und Teller mit Kätzchen.
+zakon-feniksa-05|Was war ungewöhnlich an der Feder, mit der Harry beim Nachsitzen schrieb?|Sie schrieb mit seinem Blut|Sie änderte von selbst die Wörter|Sie schrieb unsichtbar|Sie schrie|Auf der Hand blieb ihm der Satz „Ich soll keine Lügen erzählen“.
+zakon-feniksa-06|Wie hieß die geheime Schülergruppe, die Verteidigung übte?|Dumbledores Armee|Duellierclub|Potters Legion|Phönixbruderschaft|Den Namen dachten sich Cho und Ginny aus, und er war der schlimmste Albtraum des Ministeriums.
+zakon-feniksa-07|Wo traf sich Dumbledores Armee?|Im Raum der Wünsche|Im Verbotenen Wald|In der Küche|Im Badezimmer der Vertrauensschüler|Von dem Raum erzählte Dobby Harry.
+zakon-feniksa-08|Woher kannten die DA-Mitglieder den Termin des nächsten Treffens?|Von falschen Galleonen|Durch die Eulenpost|Von den Porträts|Von der Karte des Rumtreibers|Hermine verzauberte die Münzen so, dass sie heiß wurden.
+zakon-feniksa-09|Was hinterließen Fred und George im Korridor, als sie die Schule verließen?|Einen tragbaren Sumpf|Eine Horde Gnome|Eine Schneewehe|Ein Labyrinth|Flitwick ließ später zur Erinnerung ein kleines Stück unter dem Fenster.
+zakon-feniksa-10|Was sollte Snape Harry in Extrastunden beibringen?|Okklumentik|Apparieren|Ein Animagus zu werden|Ohne Besen zu fliegen|Das ist die Kunst, seinen Geist vor Eindringlingen zu verschließen.
+zakon-feniksa-11|Wer küsste Harry als Erste?|Cho Chang|Ginny Weasley|Luna Lovegood|Hermine Granger|Es war unter dem Mistelzweig im Raum der Wünsche, und Cho weinte.
+zakon-feniksa-12|Welche Zeitschrift druckte das ehrliche Interview mit Harry?|Der Klitterer|Der Tagesprophet|Die Hexenwoche|Das Hogsmeade-Echo|Umbridge verbot das Heft, also las es die ganze Schule.
+zakon-feniksa-13|Wonach suchten die Todesser in der Mysteriumsabteilung?|Nach einer Prophezeiung|Nach dem Stein der Weisen|Nach einem Umhang|Nach dem Elderstab|Nur wer darin vorkam, konnte sie vom Regal nehmen.
+zakon-feniksa-14|Wer starb in der Mysteriumsabteilung?|Sirius Black|Remus Lupin|Mad-Eye Moody|Nymphadora Tonks|Er fiel durch den Schleier, der in einem Steinbogen hing.
+zakon-feniksa-15|Worauf flogen die Freunde nach London?|Auf Thestralen|Auf Besen|Auf Hippogreifen|Auf einem Teppich|Einige sahen gar nicht, worauf sie saßen.
+zakon-feniksa-16|Wer sprach die Prophezeiung über Harry und Voldemort aus?|Sybill Trelawney|Firenze|Kassandra|Albus Dumbledore|Es war im Eberkopf, bei einem Bewerbungsgespräch.
+zakon-feniksa-17|„Der Orden des Phönix“ ist das längste Buch der Reihe.|Die polnische Ausgabe hat über 900 Seiten.
+zakon-feniksa-18|Die Prophezeiung hätte auch Neville Longbottom meinen können.|Er wurde einen Tag vor Harry geboren, am 30. Juli.
+zakon-feniksa-19|Umbridge wurde von den Lehrern zur Schulleiterin von Hogwarts gewählt.|Das Ministerium setzte sie ein, und das Büro des Schulleiters ließ sie nicht hinein.
+zakon-feniksa-20|Harry stand vor dem Zaubergamot, weil er vor einem Muggel einen Patronus heraufbeschworen hatte.|Dumbledore verteidigte ihn, und als Zeugin sagte Mrs Figg aus, eine Squib.
+ksiaze-polkrwi-01|Wer war der Halbblutprinz?|Severus Snape|Tom Riddle|Sirius Black|Horace Slughorn|Der Mädchenname seiner Mutter war Prince.
+ksiaze-polkrwi-02|In was verwandelte sich Slughorn, um Besuch zu entgehen?|In einen Sessel|In eine Uhr|In eine Katze|In eine Lampe|Dumbledore pikste mit dem Zauberstab in das Polster.
+ksiaze-polkrwi-03|Welcher Trank bringt außergewöhnliches Glück?|Felix Felicis|Amortentia|Veritaserum|Trank der lebenden Toten|Harry tat so, als hätte er ihn Ron vor dem Spiel in den Saft gegossen.
+ksiaze-polkrwi-04|Wie heißt der Schwur, dessen Bruch man mit dem Leben bezahlt?|Unbrechbarer Schwur|Merlins Gelübde|Blutpakt|Schweigegelübde|Snape leistete ihn Narzissa Malfoy.
+ksiaze-polkrwi-05|Was reparierte Draco das ganze Jahr im Raum der Wünsche?|Ein Verschwindekabinett|Einen Zeitumkehrer|Einen Besen|Einen Spiegel|Das Gegenstück stand im Laden Borgin und Burkes.
+ksiaze-polkrwi-06|Welcher Gegenstand belegte Katie Bell mit einem Fluch?|Ein Opalhalsband|Ein Ring|Ein Medaillon|Eine Brosche|Es war für Dumbledore bestimmt.
+ksiaze-polkrwi-07|Womit wurde Ron an seinem siebzehnten Geburtstag vergiftet?|Mit Met|Mit Tee|Mit Kürbissaft|Mit Pralinen|Ihn rettete ein Bezoar, den Harry ihm in den Hals steckte.
+ksiaze-polkrwi-08|Wer war ein paar Monate lang Rons Freundin?|=|Sie schenkte ihm eine Kette mit der Aufschrift „Mein Herzblatt“.
+ksiaze-polkrwi-09|In wie viele Teile wollte Voldemort seine Seele zerlegen?|In sieben|In drei|In fünf|In dreizehn|Sechs Horkruxe plus der Teil, der im Körper bleibt.
+ksiaze-polkrwi-10|Welches Erbstück zerstörte Dumbledore und verlor dabei die Kraft seiner Hand?|Den Ring von Vorlost Gaunt|Das Diadem von Rowena Ravenclaw|Merlins Krone|Die Brosche der Blacks|Der Stein im Ring war der Stein der Auferstehung.
+ksiaze-polkrwi-11|Was bewachte den See in der Höhle, in die Harry mit Dumbledore ging?|Inferi|Wassermenschen|Grindelohs|Dementoren|Das sind Leichen, die dunkle Magie bewegt. Sie fürchten Feuer.
+ksiaze-polkrwi-12|Wer steckte hinter den Initialen R.A.B.?|=|Sirius’ jüngerer Bruder tauschte das Medaillon aus und bezahlte mit dem Leben.
+ksiaze-polkrwi-13|Wo starb Albus Dumbledore?|Auf dem Astronomieturm|In der Großen Halle|In der Höhle|Im Verbotenen Wald|Die Todesser kamen durch das Verschwindekabinett ins Schloss.
+ksiaze-polkrwi-14|Welchen Zauber aus dem Buch des Prinzen benutzte Harry gegen Malfoy?|Sectumsempra|Levicorpus|Reductio|Expelliarmus|Er wusste nicht, was er bewirkt, und war selbst entsetzt.
+ksiaze-polkrwi-15|Wie hießen die Treffen, zu denen Slughorn ausgewählte Schüler einlud?|Slug-Klub|Adlerklub|Goldener Kreis|Meistertafel|„Slug“ heißt auf Englisch Nacktschnecke.
+ksiaze-polkrwi-16|Wen verletzte Fenrir Greyback in der Schlacht am Turm?|Bill Weasley|Neville|Percy|Lupin|Fleur erklärte, sie sei schön genug für sie beide.
+ksiaze-polkrwi-17|In diesem Buch bekommt Snape endlich die Stelle für Verteidigung gegen die dunklen Künste.|Er hatte sich jahrelang darum beworben.
+ksiaze-polkrwi-18|Harry und Ginny kamen nach einem gewonnenen Quidditch-Spiel zusammen.|Sie küssten sich mitten im Gemeinschaftsraum.
+ksiaze-polkrwi-19|Merope Gaunt gewann das Herz von Tom Riddle senior ganz ohne Magie.|Wahrscheinlich gab sie ihm einen Liebestrank, und als sie damit aufhörte, ging er.
+ksiaze-polkrwi-20|Dumbledore wurde in Godric’s Hollow neben seiner Familie begraben.|Er ruht in einem weißen Grabmal auf dem Gelände von Hogwarts.
+insygnia-smierci-01|Wie viele falsche Potters halfen Harry, den Ligusterweg zu verlassen?|Sechs|Drei|Zehn|Zwei|Mit dem echten waren es sieben, daher der Titel des Kapitels.
+insygnia-smierci-02|Wer starb bei der Flucht aus dem Ligusterweg außer Hedwig?|Mad-Eye Moody|George Weasley|Remus Lupin|Kingsley Shacklebolt|George verlor in diesem Kampf ein Ohr.
+insygnia-smierci-03|Auf wessen Hochzeit kam die Nachricht vom Fall des Ministeriums?|Auf der von Bill und Fleur|Auf der von Lupin und Tonks|Auf der von Percy und Audrey|Auf der von Harry und Ginny|Ein silberner Luchs brachte sie, Kingsleys Patronus.
+insygnia-smierci-04|Was vermachte Dumbledore Ron im Testament?|Den Deluminator|Einen Goldenen Schnatz|Ein Märchenbuch|Seine Uhr|Das Gerät half ihm später, zu seinen Freunden zurückzufinden.
+insygnia-smierci-05|Was war in dem Schnatz, den Harry erbte?|Der Stein der Auferstehung|Der Schlüssel zu einem Verlies|Ein Brief|Ein Tropfen Felix Felicis|Der Schnatz öffnete sich erst, als Harry bereit war zu sterben.
+insygnia-smierci-06|Welche Gegenstände sind die Heiligtümer des Todes?|Zauberstab, Stein und Umhang|Schwert, Hut und Becher|Krone, Zepter und Reichsapfel|Medaillon, Ring und Diadem|Wer alle drei besitzt, ist der Gebieter des Todes.
+insygnia-smierci-07|Welche Gestalt hatte der Patronus, der Harry im Wald zum Schwert führte?|Eine Hirschkuh|Ein Hirsch|Ein Phönix|Ein Fuchs|Es war Snapes Patronus, derselbe wie der von Lily.
+insygnia-smierci-08|Wer zerstörte Slytherins Medaillon?|Ron|Harry|Hermine|Neville|Vorher musste er allerdings Harry aus dem eisigen Wasser ziehen.
+insygnia-smierci-09|Wer rettete die Gefangenen aus dem Haus der Malfoys und bezahlte mit dem Leben?|Dobby|Kreacher|Griphook|Luna|Auf das Grab schrieb Harry: „Hier liegt Dobby, ein freier Elf.“
+insygnia-smierci-10|Womit flohen die drei Freunde aus Gringotts?|Auf dem Rücken eines Drachen|Mit einem Karren|Mit einem Portschlüssel|Auf einem Hippogreif|Der Drache war halb blind und hatte ewig keinen Himmel gesehen.
+insygnia-smierci-11|Wessen Geist sagte Harry, wo er das Diadem suchen soll?|Der Geist der Grauen Dame|Der Geist des Fetten Mönchs|Der Geist des Blutigen Barons|Der Geist der Maulenden Myrte|Helena war Rowena Ravenclaws Tochter und hatte das Diadem selbst gestohlen.
+insygnia-smierci-12|Wer tötete Nagini mit dem Schwert von Gryffindor?|=|Er zog das Schwert aus dem brennenden Sprechenden Hut.
+insygnia-smierci-13|Wer besiegte Bellatrix Lestrange?|Molly Weasley|Hermine Granger|Minerva McGonagall|Luna Lovegood|Bellatrix griff Ginny an. Das war ein Fehler.
+insygnia-smierci-14|Wo sprach Harry mit Dumbledore, nachdem Voldemort ihn getroffen hatte?|Im leeren Bahnhof King’s Cross|In der Großen Halle|In Godric’s Hollow|Im Büro des Schulleiters|Der Bahnhof war sauber, hell und völlig leer.
+insygnia-smierci-15|Wer war vor Harry der wahre Herr des Elderstabs?|Draco Malfoy|Severus Snape|Lucius Malfoy|Gellert Grindelwald|Er entwaffnete Dumbledore, und später entwaffnete Harry ihn.
+insygnia-smierci-16|Wie viele Jahre nach der Schlacht spielt der Epilog?|=|Es ist der 1. September 2017 auf Gleis 9¾.
+insygnia-smierci-17|In der Schlacht von Hogwarts starb einer der Weasley-Zwillinge.|Fred starb mit der Spur seines letzten Lachens im Gesicht.
+insygnia-smierci-18|Ron öffnete die Kammer des Schreckens, indem er Parsel-Laute nachahmte.|Er hatte sich gemerkt, was Harry zum Medaillon gesagt hatte.
+insygnia-smierci-19|Am Ende des Buches zerbricht Harry den Elderstab und wirft ihn von einer Brücke.|Das ist der Film. Im Buch repariert er damit seinen alten Zauberstab und legt ihn zurück ins Grab.
+insygnia-smierci-20|Auf ihrer Reise durchs Land wohnten die Freunde in einem Zelt.|Innen war es größer als außen und roch nach Katze.
+trojka-01|Wann hat Harry Potter Geburtstag?|Am 31. Juli|Am 1. September|Am 31. Oktober|Am 24. Dezember|Am selben Tag feiert auch seine Autorin J.K. Rowling.
+trojka-02|Welche Form hat die Narbe auf Harrys Stirn?|Ein Blitz|Ein Stern|Ein Halbmond|Der Buchstabe H|Sie stammt von Voldemorts zurückgepralltem Fluch.
+trojka-03|Von wem hat Harry die grünen Augen?|Von seiner Mutter|Von seinem Vater|Von seinem Großvater|Von seiner Tante|Das hört er sieben Bände lang von fast jedem.
+trojka-04|Was sind Hermines Eltern von Beruf?|Zahnärzte|Auroren|Buchhändler|Lehrer|Sie sind Muggel, darum war der Brief aus Hogwarts eine ziemliche Überraschung.
+trojka-05|Wovor hat Ron panische Angst?|Vor Spinnen|Vor Schlangen|Vor Höhe|Vor Geistern|Fred hatte einmal seinen Teddybären in eine riesige Spinne verwandelt.
+trojka-06|Wohin schickte Hermine ihre Eltern, um sie vor Voldemort zu verstecken?|Nach Australien|Nach Kanada|Nach Frankreich|Nach Island|Sie änderte ihr Gedächtnis und ihre Namen: Wendell und Monica Wilkins.
+trojka-07|Wie lautet Hermines zweiter Vorname?|=|Das erfahren wir aus Dumbledores Testament.
+trojka-08|Welches Tier springt aus Hermines Zauberstab, wenn sie „Expecto Patronum“ sagt?|Ein Otter|Eine Katze|Eine Eule|Ein Biber|Otter sind die Lieblingstiere von J.K. Rowling.
+trojka-09|Was beschwört Ron herauf, um sich gegen Dementoren zu wehren?|Einen Hund|Einen Löwen|Eine Spinne|Ein Pferd|Es ist ein Terrier, eine Rasse, die für die Jagd auf … Otter bekannt ist.
+trojka-10|Was macht Hermine gern, wenn es ein Problem gibt?|In die Bibliothek gehen|Besen fliegen|An eine Zeitung schreiben|Ins Bett gehen|„Im Zweifel geh in die Bibliothek“, fasste Ron zusammen.
+trojka-11|Wie heißen die Kinder von Harry und Ginny?|James, Albus und Lily|Remus, Teddy und Molly|Rose und Hugo|Fred, George und Luna|Rose und Hugo sind die Kinder von Ron und Hermine.
+trojka-12|Welche Farbe hatte Rons Festumhang mit den Spitzen?|Kastanienbraun|Violett|Grün|Marineblau|Die Spitzen wollte er mit einem Zauber entfernen, mit wenig Erfolg.
+trojka-13|Welchen Beruf hatte Harry nach dem Krieg?|Auror|Lehrer|Quidditch-Spieler|Heiler|Am Ende leitete er die ganze Abteilung für Magische Strafverfolgung.
+trojka-14|In welchem ZAG-Fach bekam Hermine kein „Ohnegleichen“?|In Verteidigung gegen die dunklen Künste|In Zaubertränken|In Kräuterkunde|In Alten Runen|Sie bekam „nur“ Erwartungen übertroffen, und das verdarb ihr die Laune.
+trojka-15|Wer zeigt Harry, wie man auf Gleis 9¾ kommt?|Molly Weasley|Hagrid|Hermine|Der Schaffner|Hagrid hatte vergessen, das zu erwähnen.
+trojka-16|Wie verbesserte Hermine in der Stunde mit der Feder Rons Zauberspruch?|LeviOsa, nicht LevioSA|Betonung auf „win“|Lauter und schneller|Ohne „gardium“|Die Feder schwebte brav nach oben. Ron war nicht begeistert.
+trojka-17|Ron war im sechsten Jahr Hüter von Gryffindor.|Die Slytherin-Fans sangen ein besonders gemeines Lied über ihn.
+trojka-18|Hermine stammt aus einer Familie, in der es seit Generationen Zauberer gibt.|Ihre Eltern sind Muggel, und genau deshalb beschimpfte Malfoy sie.
+trojka-19|Harry trägt seit der Kindheit eine Brille und sieht schlecht wie sein Vater.|Auch James Potter trug eine Brille.
+trojka-20|Rons zweiter Vorname ist Bilius.|Nach einem Onkel, der angeblich einen Tag nach der Begegnung mit dem Grimm starb.
+weasleyowie-01|Wie viele Kinder haben Molly und Arthur Weasley?|Sieben|Fünf|Sechs|Acht|Sechs Jungen und ein Mädchen, Ginny.
+weasleyowie-02|Welche Haarfarbe haben alle Weasleys?|Rot|Schwarz|Blond|Braun|Malfoy erkannte Ron an den Haaren und am gebrauchten Umhang.
+weasleyowie-03|Wie heißt das Haus der Weasleys?|Fuchsbau|Unterschlupf|Dachsburg|Nest|Es sieht aus, als hielte es nur Magie zusammen, und das stimmt auch.
+weasleyowie-04|Was zeigt die besondere Uhr von Mrs Weasley?|Wo jedes Familienmitglied gerade ist|Das Wetter in Hogwarts|Wann das Essen fertig ist|Die Laune der Gäste|Eine der Stellungen heißt „Tödliche Gefahr“.
+weasleyowie-05|Was macht Mrs Weasley jedes Jahr zu Weihnachten für die Kinder?|Selbst gestrickte Pullover|Kaschmirschals|Socken mit Namen|Hausschuhe|Ron bekommt immer einen kastanienbraunen, obwohl er die Farbe nicht leiden kann.
+weasleyowie-06|Welchen Laden eröffneten Fred und George?|Weasleys Zauberhafte Zauberscherze|Zonko|Flourish & Blotts|Gebrüder Bumm|Er stand in der Winkelgasse 93.
+weasleyowie-07|Wo arbeitete Charlie Weasley?|Bei Drachen in Rumänien|In einer Bank in Ägypten|Im Ministerium|Beim Tagespropheten|Zu ihm kam Hagrids illegaler Drache.
+weasleyowie-08|Was war Bill Weasley von Beruf?|Fluchbrecher bei Gringotts|Auror|Eulenzüchter|Heiler|Er arbeitete in Ägypten, in Gräbern voller Flüche.
+weasleyowie-09|Was fasziniert Arthur Weasley am meisten?|Muggelsachen|Drachen|Sport|Kochen|Er sammelte Stecker und wollte unbedingt wissen, warum Flugzeuge oben bleiben.
+weasleyowie-10|Welcher Bruder zerstritt sich wegen seiner Karriere im Ministerium mit der Familie?|=|Er kam kurz vor der Schlacht von Hogwarts zurück und entschuldigte sich.
+weasleyowie-11|Was verlor George im siebten Band?|Ein Ohr|Ein Auge|Seinen Zauberstab|Einen Finger|Den Humor verlor er nicht: Er machte gleich Witze darüber.
+weasleyowie-12|Wer heiratete Bill Weasley?|Fleur Delacour|Nymphadora Tonks|Angelina Johnson|Penelope Clearwater|Sie zogen ans Meer, nach Shell Cottage.
+weasleyowie-13|Für welchen Fluch ist Ginny berühmt?|Den Flederwichtfluch|Den Schildkrötenhaar-Fluch|Den Gummibein-Fluch|Den Wabbelbeinfluch|Dem Opfer fliegen Flatterwesen aus der Nase.
+weasleyowie-14|Was bekam Ron von seiner Familie, als er Vertrauensschüler wurde?|Einen neuen Besen|Eine Eule|Eine Uhr|Einen Zauberstab|Einen Sauberwisch, genau den, den er wollte.
+weasleyowie-15|Wie heißen die Süßigkeiten der Zwillinge, mit denen man den Unterricht schwänzen kann?|Nasch-und-Schwänz-Leckereien|Fluchtbohnen|Bummeldrops|Freiheitspralinen|Das eine Ende macht krank, das andere sofort wieder gesund.
+weasleyowie-16|Wohin reisten die Weasleys mit dem Gewinn vom Tagespropheten?|Nach Ägypten|Nach Rumänien|Nach Griechenland|Nach Peru|Das Urlaubsfoto sah Sirius Black in der Zeitung.
+weasleyowie-17|Ginny spielte nach der Schule professionell Quidditch.|Bei den Holyhead Harpies, einer reinen Frauenmannschaft.
+weasleyowie-18|Fred und George beendeten die Schule mit den besten Noten ihres Jahrgangs.|Sie gingen vor den Prüfungen, dafür mit Pauken und Trompeten und auf Besen.
+weasleyowie-19|Ron ist das jüngste Weasley-Kind.|Die Jüngste ist Ginny, ein Jahr jünger als Ron.
+weasleyowie-20|Mollys Brüder waren Fabian und Gideon Prewett, die im ersten Krieg gegen Voldemort starben.|Fabians Uhr bekam Harry zum siebzehnten Geburtstag.
+huncwoci-01|Wer trug den Spitznamen Tatze?|Sirius Black|James Potter|Remus Lupin|Peter Pettigrew|Er verwandelte sich in einen großen schwarzen Hund.
+huncwoci-02|Wer trug den Spitznamen Krone?|James Potter|Sirius Black|Remus Lupin|Severus Snape|Seine Animagus-Gestalt war ein Hirsch.
+huncwoci-03|Wer trug den Spitznamen Moony?|Remus Lupin|Peter Pettigrew|Sirius Black|James Potter|Seine Probleme begannen bei Vollmond.
+huncwoci-04|In welches Tier verwandelte sich Wurmschwanz?|In eine Ratte|In einen Frosch|In eine Schlange|In einen Maulwurf|So konnte er durchschlüpfen und die Peitschende Weide erstarren lassen.
+huncwoci-05|Warum wurden Lupins Freunde Animagi?|Um ihm bei Vollmond Gesellschaft zu leisten|Um eine Prüfung zu bestehen|Um aus der Schule zu fliehen|Wegen einer Wette|Ein Werwolf ist für Menschen gefährlich, nicht für Tiere.
+huncwoci-06|Mit welchem Spitznamen ärgerten die Rumtreiber Snape?|Schniefelus|Schlange|Fledermaus|Kessel|James nannte ihn schon im Zug zur Schule so.
+huncwoci-07|Woher kannte Snape Lily Evans?|Sie wohnten in der Nähe|Aus dem Zug nach Hogwarts|Aus dem Zaubertrankunterricht|Aus Ollivanders Laden|Er war es, der ihr sagte, dass sie eine Hexe ist.
+huncwoci-08|Mit welchem Wort antwortete Snape auf die Frage, ob er Lily noch liebt?|Immer|Nie|Manchmal|Vielleicht|Ein Wort, Millionen Taschentücher.
+huncwoci-09|Was war Sirius Black für Harry?|Sein Pate|Sein Onkel|Sein Großvater|Sein Cousin|Er war auch James’ bester Freund.
+huncwoci-10|Wie viele Jahre saß Sirius unschuldig in Askaban?|=|Er verlor nicht den Verstand, weil er wusste, dass er unschuldig war.
+huncwoci-11|Wer war der Geheimniswahrer der Potters, als sie starben?|Peter Pettigrew|Sirius Black|Albus Dumbledore|Remus Lupin|Sie tauschten im letzten Moment, um Voldemort zu täuschen.
+huncwoci-12|Wer biss Remus Lupin als kleinen Jungen?|Fenrir Greyback|Barty Crouch junior|Peter Pettigrew|Ein unbekannter Wolf im Wald|Es war Rache an Remus’ Vater.
+huncwoci-13|Wen heiratete Remus Lupin?|Nymphadora Tonks|Hestia Jones|Alice Longbottom|Charity Burbage|Sie hatten einen Sohn, Teddy, einen Metamorphmagus.
+huncwoci-14|Was bekam Wurmschwanz von Voldemort für seine geopferte Hand?|Eine silberne Hand|Einen neuen Zauberstab|Einen Goldring|Ein Medaillon|Genau diese Hand erwürgte ihn später.
+huncwoci-15|Wohin führte der Geheimgang unter der Peitschenden Weide?|Zur Heulenden Hütte|Zum Honigtopf|In den Verbotenen Wald|In eine Höhle|Die „Geister“ in der Hütte waren Lupins Geheul.
+huncwoci-16|Wem gehörte das fliegende Motorrad, auf dem Hagrid den kleinen Harry brachte?|Sirius Black|Arthur Weasley|Dumbledore|Mundungus Fletcher|Sirius gab es Hagrid in der Nacht, als die Potters starben.
+huncwoci-17|Snape war ein Doppelagent, der für Dumbledore arbeitete.|Die Wahrheit erfuhr Harry erst aus seinen Erinnerungen.
+huncwoci-18|James Potter war Vertrauensschüler.|Das war Lupin. James wurde dafür Schulsprecher.
+huncwoci-19|Lupin und seine Frau starben beide in der Schlacht von Hogwarts.|Teddy wuchs bei seiner Großmutter auf, und sein Pate war Harry.
+huncwoci-20|Harry erbte von Sirius das alte Haus am Grimmauldplatz.|Samt dem Elfen Kreacher, was keinen von beiden freute.
+voldemort-01|Wie hieß Lord Voldemort wirklich?|Tom Vorlost Riddle|Thomas Gaunt|Gellert Riddle|Vorlost Slytherin|Aus den Buchstaben seines Namens bildete er „ist Lord Voldemort“.
+voldemort-02|Wie nennen die meisten Zauberer Voldemort?|Du-weißt-schon-wer|Der Große Schwarze|Der Kahle|Der Herr der Schatten|Eine andere Version ist „Der, dessen Name nicht genannt werden darf“.
+voldemort-03|Wo wuchs der kleine Tom Riddle auf?|In einem Londoner Waisenhaus|Im Haus der Malfoys|In Hogsmeade|In Norwegen|Dort besuchte ihn Dumbledore und steckte seinen Schrank in Brand, aber nur zum Schein.
+voldemort-04|Wie heißt ein Gegenstand, in dem ein Stück Seele versteckt ist?|Horkrux|Heiligtum|Portschlüssel|Obscurus|Um einen herzustellen, muss man jemanden töten.
+voldemort-05|Welcher dieser Gegenstände war KEIN Horkrux?|Das Schwert von Gryffindor|Das Diadem von Ravenclaw|Das Medaillon von Slytherin|Der Becher von Hufflepuff|Das Schwert, getränkt mit Basiliskengift, zerstörte Horkruxe.
+voldemort-06|Welches Lebewesen machte Voldemort absichtlich zum Horkrux?|Die Schlange Nagini|Fawkes|Den Basilisken|Einen Raben|Harry war auch einer, aber nur aus Versehen.
+voldemort-07|Welches Zeichen erscheint nach einem Verbrechen der Todesser am Himmel?|Ein Totenkopf mit Schlange|Ein schwarzer Mond|Ein brennendes Auge|Ein Rabe|Der Zauber Morsmordre ruft es herbei.
+voldemort-08|Wo tragen Todesser das Dunkle Mal?|Auf dem linken Unterarm|Am Hals|Auf der Handfläche|Auf der Brust|Wenn Voldemort ruft, brennt das Mal und wird dunkler.
+voldemort-09|Wer folterte Nevilles Eltern in den Wahnsinn?|Bellatrix Lestrange mit ihren Helfern|Lucius Malfoy|Igor Karkaroff|Peter Pettigrew|Frank und Alice sind für immer im St.-Mungo-Hospital.
+voldemort-10|Was schützte den kleinen Harry vor Voldemorts Fluch?|Das Opfer seiner Mutter|Der Tarnumhang|Dumbledores Schild|Der Zauberstab seines Vaters|Lily gab ihr Leben für ihn, und diese Magie unterschätzte Voldemort.
+voldemort-11|Womit brachte Wurmschwanz Voldemort zurück?|Knochen des Vaters, Fleisch des Dieners, Blut des Feindes|Phönixtränen|Der Stein der Weisen|Das Blut von drei Einhörnern|Das Blut des Feindes, Harrys Blut, war ein großer Fehler.
+voldemort-12|Um welche Stelle in Hogwarts bewarb sich Tom Riddle zweimal?|Lehrer für Verteidigung gegen die dunklen Künste|Bibliothekar|Hauslehrer von Slytherin|Wildhüter|Nach der Absage hielt es kein Lehrer länger als ein Jahr auf dieser Stelle aus.
+voldemort-13|In welchem Laden arbeitete Riddle nach der Schule?|Bei Borgin und Burkes|Bei Ollivander|Bei Flourish & Blotts|Bei Gringotts|Dort schwatzte er Leuten wertvolle magische Gegenstände ab.
+voldemort-14|Wer von den Malfoys log Voldemort vor, Harry sei tot?|Narzissa|Draco|Lucius|Abraxas|Sie wollte nur eines: ihren Sohn finden.
+voldemort-15|Was geschah im siebten Band, wenn jemand Voldemorts Namen aussprach?|Greifer fanden ihn sofort|Er verlor die Stimme|Das Licht ging aus|Das Dunkle Mal erschien|Auf dem Namen lag ein Tabu, also verriet Mut das Versteck.
+voldemort-16|Wie hieß die Familie von Voldemorts Mutter?|Gaunt|Lestrange|Peverell|Carrow|Vorlost, Morfin und Merope waren die letzten Nachkommen Slytherins.
+voldemort-17|Voldemorts Vater war ein Muggel.|Das hinderte Voldemort nicht daran, reines Blut zu predigen.
+voldemort-18|Draco Malfoy tötete Dumbledore.|Er entwaffnete ihn, konnte aber nicht töten. Das tat Snape, auf Dumbledores eigene Bitte.
+voldemort-19|Voldemort fürchtet nichts so sehr wie den Tod.|Deshalb zerlegte er seine Seele in Stücke.
+voldemort-20|Bellatrix Lestrange war die Schwester von Narzissa Malfoy.|Die dritte Schwester war Andromeda, die Mutter von Tonks.
+nauczyciele-01|Was unterrichtet Professor McGonagall?|Verwandlung|Zauberkunst|Astronomie|Zaubertränke|Ihre erste Stunde begann sie damit, den Tisch in ein Schwein zu verwandeln.
+nauczyciele-02|In welches Tier verwandelt sich Professor McGonagall?|In eine Katze|In eine Eule|In einen Hirsch|In einen Otter|Die Zeichnung um die Augen sieht aus wie ihre Brille.
+nauczyciele-03|Was unterrichtet Hagrid ab dem dritten Schuljahr?|Pflege magischer Geschöpfe|Kräuterkunde|Fliegen|Verteidigung gegen die dunklen Künste|Sein Vorgänger ging in den Ruhestand, um seine restlichen Gliedmaßen zu genießen.
+nauczyciele-04|Wer unterrichtet Kräuterkunde?|Pomona Sprout|Sybill Trelawney|Rolanda Hooch|Poppy Pomfrey|Sie ist auch Hauslehrerin von Hufflepuff.
+nauczyciele-05|Was ist ungewöhnlich an Professor Binns, der Geschichte der Zauberei gibt?|Er ist ein Geist|Er ist blind|Er spricht in Versen|Er unterrichtet im Schlaf|Er schlief am Kamin ein und ging ohne seinen Körper in den Unterricht.
+nauczyciele-06|Welches Fach gibt Sybill Trelawney?|Wahrsagen|Arithmantik|Alte Runen|Muggelkunde|Jedes Jahr sagt sie einem Schüler den Tod voraus.
+nauczyciele-07|Wer vertrat Trelawney in Wahrsagen?|Der Zentaur Firenze|Severus Snape|Professor Vektor|Rita Kimmkorn|Sein Unterricht fand in einem Klassenzimmer statt, das in einen Wald verwandelt war.
+nauczyciele-08|Wer ist Hauslehrer von Ravenclaw?|Filius Flitwick|Horace Slughorn|Aurora Sinistra|Severus Snape|Er steht auf einem Bücherstapel, um die Klasse zu sehen.
+nauczyciele-09|Wie heißen die Prüfungen am Ende der fünften Klasse?|ZAG|UTZ|Abitur|RUNEN|Die Abkürzung steht für Zaubergrad.
+nauczyciele-10|Welche Prüfungen legt man am Ende von Hogwarts ab?|UTZ|ZAG|Merlins Diplome|Große Proben|Das heißt Unheimlich Toller Zauberer.
+nauczyciele-11|Was ist die schlechteste mögliche Note bei den ZAGs?|Troll|Schrecklich|Mies|Gnom|Fred und George mussten lange beteuern, dass das kein Scherz ist.
+nauczyciele-12|Wer leitet den Krankenflügel?|Madam Pomfrey|Madam Pince|Madam Hooch|Madam Sprout|Gebrochene Knochen heilt sie in Sekunden und schlechte Laune mit Schokolade.
+nauczyciele-13|Wer wacht über die Bibliothek von Hogwarts?|Madam Pince|Mrs Norris|Mrs Figg|Madam Malkin|Ihre Reaktion auf Schokolade zwischen den Büchern ging in die Geschichte ein.
+nauczyciele-14|Wer ist der Hausmeister von Hogwarts?|=|Er träumt davon, dass wieder mit Ketten bestraft wird.
+nauczyciele-15|Welcher Vorname fehlt? Albus Percival Wulfric … Dumbledore|=|Den vollen Namen hörte man bei Harrys Anhörung.
+nauczyciele-16|Wer unterrichtete Muggelkunde und starb am Anfang des siebten Bandes?|Charity Burbage|Bathsheda Babbling|Septima Vektor|Wilhelmina Raue-Pritsche|Voldemort verfütterte sie an Nagini.
+nauczyciele-17|Argus Filch ist ein Squib.|Er versuchte, mit dem Fernkurs Kwikzaubern zaubern zu lernen.
+nauczyciele-18|Hagrid schloss Hogwarts mit Auszeichnung ab.|Er flog in der dritten Klasse von der Schule, und sein Zauberstab wurde zerbrochen.
+nauczyciele-19|Dumbledore besiegte den dunklen Zauberer Grindelwald im Duell.|Das war 1945, wie auf der Karte aus den Schokofröschen steht.
+nauczyciele-20|Snape unterrichtete in Hogwarts alle sieben Bände lang Zaubertränke.|Später gab er Verteidigung gegen die dunklen Künste, und im siebten Band war er Schulleiter.
+domy-01|Welches Tier ist das Wappentier von Gryffindor?|Der Löwe|Der Adler|Die Schlange|Der Dachs|Die Farben des Hauses sind Rot und Gold.
+domy-02|Wer ziert das Wappen von Hufflepuff?|Ein Dachs|Ein Bär|Ein Fuchs|Ein Löwe|Ein Dachs greift selten zuerst an, aber er kann sich wehren.
+domy-03|Welches Tier ist in den Büchern auf dem Wappen von Ravenclaw?|Ein Adler|Ein Rabe|Eine Eule|Ein Falke|In den Filmen wurde daraus wegen des Namens ein Rabe.
+domy-04|Welche Eigenschaft zählt in Slytherin am meisten?|Ehrgeiz|Geduld|Mut|Wissen|Dazu List und Stolz auf die Vorfahren.
+domy-05|Was teilt die Schüler den Häusern zu?|Der Sprechende Hut|Ein Spiegel|Der Feuerkelch|Der Schulleiter|Vor tausend Jahren gehörte er Godric Gryffindor.
+domy-06|Welcher Geist gehört zu Hufflepuff?|Der Fette Mönch|Die Graue Dame|Der Blutige Baron|Der Fast Kopflose Nick|Der freundlichste Geist der Schule, immer für eine zweite Chance.
+domy-07|Vor wem hat sogar Peeves Angst?|Vor dem Blutigen Baron|Vor dem Fetten Mönch|Vor Filch|Vor der Grauen Dame|Der Geist von Slytherin ist mit silbernem Blut bedeckt.
+domy-08|Wo liegt der Gemeinschaftsraum von Slytherin?|In den Kerkern unter dem See|Oben in einem Turm|Neben der Küche|Hinter der Bibliothek|Durch das Wasser fällt grünliches Licht.
+domy-09|Was muss man tun, um in den Gemeinschaftsraum von Ravenclaw zu kommen?|Ein Rätsel lösen|Ein Passwort sagen|An ein Fass klopfen|Den Zauberstab zeigen|Wenn du die Antwort nicht weißt, wartest du auf jemand Klügeren.
+domy-10|Neben welchem Ort liegt der Gemeinschaftsraum von Hufflepuff?|Neben der Küche|Neben der Bibliothek|Neben dem Krankenflügel|Neben der Eulerei|Hufflepuffs haben den kürzesten Weg zum Mitternachtssnack.
+domy-11|Was zeigt an, wie viele Punkte die Häuser haben?|Riesige Stundengläser|Eine Tafel|Kerzen|Fahnen|Statt Sand rieseln Edelsteine darin.
+domy-12|Welche Edelsteine sind im Stundenglas von Gryffindor?|Rubine|Smaragde|Saphire|Diamanten|Slytherin hat Smaragde und Ravenclaw Saphire.
+domy-13|Zu welchem Haus gehört Luna Lovegood?|=|Mitschüler versteckten ihre Sachen, und sie wartete ruhig, bis sie wieder auftauchten.
+domy-14|Aus welchem Haus kam Cedric Diggory?|=|Er war Kapitän und Sucher seiner Mannschaft.
+domy-15|Welcher Gegenstand gehörte Rowena Ravenclaw?|Ein Diadem|Ein Becher|Ein Schwert|Ein Medaillon|Die Inschrift sagt, dass Verstand der größte Schatz ist.
+domy-16|Wie nennt man einen Schüler, bei dem der Hut länger als fünf Minuten zögert?|Hutklemmer|Unentschlossener|Hutmüder|Zweihäuser|Auf Englisch heißt das „Hatstall“. McGonagall und Peter Pettigrew waren so ein Fall.
+domy-17|Der Hut überlegte, Hermine nach Ravenclaw zu schicken.|Am Ende gewannen der Mut und Gryffindor.
+domy-18|Alle dunklen Zauberer kamen aus Slytherin.|Peter Pettigrew, der die Potters verriet, war ein Gryffindor.
+domy-19|Severus Snape war Hauslehrer von Ravenclaw.|Er war Hauslehrer von Slytherin. Bei Ravenclaw ist es Flitwick.
+domy-20|Salazar Slytherin verließ die Schule nach einem Streit mit den anderen Gründern.|Er wollte keine Muggelkinder aufnehmen. Zurück ließ er die Kammer.
+zamek-01|Was schwebt in der Großen Halle über den Tischen?|Kerzen|Papierlaternen|Fliegende Teppiche|Eiserne Kürbisse|An Halloween kommen ausgehöhlte Kürbisse dazu.
+zamek-02|Wie sieht die verzauberte Decke der Großen Halle aus?|Wie der Himmel draußen|Wie der Grund des Sees|Wie ein Plan der Schule|Wie ein Wald|Hermine hatte darüber in der „Geschichte von Hogwarts“ gelesen.
+zamek-03|Wie viele Treppen gibt es in Hogwarts?|=|Freitags führen manche ganz woandershin.
+zamek-04|Wer bewacht den Eingang zum Gryffindor-Turm?|Die Fette Dame|Ein steinerner Wasserspeier|Ein eiserner Ritter|Eine Weide|Ohne Passwort lässt sie keinen rein, auch wenn man sie mitten in der Nacht weckt.
+zamek-05|Was bewacht den Eingang zum Büro des Schulleiters?|Ein steinerner Wasserspeier|Ein dreiköpfiger Hund|Ein Bild mit Obst|Eine Rüstung|Dumbledores Passwörter sind meist Namen von Süßigkeiten.
+zamek-06|Was muss man tun, um in die Küche zu kommen?|Die Birne auf dem Bild kitzeln|Dreimal klopfen|Eine Rüstung verschieben|„Guten Appetit“ sagen|Die Birne kichert und wird zur Türklinke.
+zamek-07|Wie heißt der Raum, der erscheint, wenn man ihn wirklich braucht?|Raum der Wünsche|Kammer der Spiegel|Saal der Großen Nöte|Traumzimmer|Dumbledore fand ihn einmal auf der Suche nach … einem Nachttopf.
+zamek-08|Was sieht man im Spiegel Nerhegeb?|Seinen größten Wunsch|Die Zukunft|Seine Lügen|Einen Feind|Lies den Namen rückwärts, und du bekommst „Begehren“.
+zamek-09|Wer ist Peeves?|Ein Poltergeist|Ein Elf|Ein Porträt|Der Geist eines Schülers|Nur vor den scheidenden Weasley-Zwillingen zog er salutierend den Hut.
+zamek-10|Wer wohnt in der Hütte am Rand des Verbotenen Waldes?|Hagrid|Filch|Firenze|Professor Kesselbrand|Daneben wachsen jedes Jahr riesige Kürbisse.
+zamek-11|Was lebt im See beim Schloss und mag Toast?|Ein Riesenkrake|Ein Wasserdrache|Ein Hippocampus|Eine Riesenschildkröte|Einmal half er einem Jungen, der hineingefallen war, zurück ins Boot.
+zamek-12|Womit kommen Erstklässler zum ersten Mal ins Schloss?|Mit Booten über den See|Mit Kutschen|Auf Besen|Zu Fuß durch den Wald|Hagrid führt sie mit einer Laterne.
+zamek-13|Wer zieht die Kutschen der älteren Schüler?|Thestrale|Einhörner|Niemand, sie fahren von selbst|Zentauren|Die meisten Schüler sehen sie nicht.
+zamek-14|Was macht es einem Schüler möglich, vom Gelände von Hogwarts zu disapparieren?|Nichts, es geht dort nicht|Ein guter Zauberstab|Die Erlaubnis des Schulleiters|Das Amt des Vertrauensschülers|Hermine sagt es immer wieder, denn niemand hat die „Geschichte von Hogwarts“ gelesen.
+zamek-15|Wo liegt Hogwarts?|In Schottland|In Wales|In Irland|In London|Ein Muggel sieht nur eine Ruine mit einem Warnschild.
+zamek-16|Was bedeutet das Motto von Hogwarts, „Draco dormiens nunquam titillandus“?|Kitzle niemals einen schlafenden Drachen|Der Drache wacht über das Wissen|Wer lernt, wird fliegen|Weisheit vor Feuer|Rowling wollte einfach ein praktisches Motto.
+zamek-17|Personen auf Porträts können andere Bilder besuchen.|Phineas Nigellus pendelte zwischen Hogwarts und dem Grimmauldplatz.
+zamek-18|In Hogwarts funktionieren Fernseher und Computer.|In der Luft ist zu viel Magie, und die Elektronik spielt verrückt.
+zamek-19|Hogwarts wurde vor über tausend Jahren von vier Zauberern und Hexen gegründet.|Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw und Salazar Slytherin.
+zamek-20|Jungen können im Gryffindor-Turm ungehindert in die Schlafsäle der Mädchen gehen.|Die Treppe wird zur Rutsche. Ron hat es persönlich ausprobiert.
+quidditch-01|Wie viele Spieler hat eine Quidditch-Mannschaft?|Sieben|Fünf|Elf|Neun|Drei Jäger, zwei Treiber, ein Hüter und ein Sucher.
+quidditch-02|Auf welcher Position spielt Harry?|Sucher|Hüter|Jäger|Treiber|Er war der jüngste Sucher seit hundert Jahren.
+quidditch-03|Wie viele Punkte gibt es für den Fang des Goldenen Schnatzes?|=|Damit endet das Spiel, und meistens ist es gewonnen. Meistens.
+quidditch-04|Wie viele Punkte gibt es für ein Tor?|=|Man muss den Quaffel durch einen von drei Ringen werfen.
+quidditch-05|Wie heißt der Ball, mit dem man Tore schießt?|Quaffel|Klatscher|Schnatz|Kobold|Er ist rot und so groß wie ein Fußball.
+quidditch-06|Was machen die Klatscher?|Sie wollen Spieler vom Besen werfen|Sie zeigen den Spielstand|Sie leuchten nach einem Tor|Sie fliehen vor dem Sucher|Die Treiber schlagen sie in Richtung der Gegner.
+quidditch-07|Welchen Besen bekam Harry im ersten Schuljahr?|Einen Nimbus 2000|Einen Feuerblitz|Einen Sauberwisch Sieben|Einen Komet 260|Er kam per Eulenpost in einem schwer zu versteckenden Paket.
+quidditch-08|Wer kommentierte die Spiele mit viel Leidenschaft und lauter Abschweifungen?|=|Professor McGonagall musste ihn ständig zur Ordnung rufen.
+quidditch-09|Wer war Kapitän von Gryffindor, als Harry in die Mannschaft kam?|=|Nach der Schule kam er in die Reserve von Eintracht Pfützensee.
+quidditch-10|Von welcher Mannschaft ist Ron Fan?|Chudley Cannons|Holyhead Harpies|Wimbourner Wespen|Falmouth Falcons|Die letzte Meisterschaft gewannen sie 1892.
+quidditch-11|Auf welcher Position spielt Viktor Krum in der bulgarischen Mannschaft?|Sucher|Hüter|Treiber|Er ist Trainer|Im WM-Finale spielte er, als er noch zur Schule ging.
+quidditch-12|Wie heißt der täuschende Sturzflug, den Krum zeigt?|Wronski-Bluff|Bulgarischer Looping|Todesspirale|Falkenangriff|Nach Josef Wronski, einem Sucher aus Grodzisk in Polen.
+quidditch-13|Wie heißt die polnische Mannschaft, in der Josef Wronski spielte?|Grodzisk Goblins|Kraków Dragons|Leszno Gliders|Warsaw Mermaids|Sie wird in „Quidditch im Wandel der Zeiten“ erwähnt.
+quidditch-14|Welcher Vogel war der Vorläufer des Schnatzes?|Der Goldene Schnatzer|Der Kolibri|Der Plappervogel|Der Phönix|Die Vögel kamen unter Schutz, und ein Metallball ersetzte sie.
+quidditch-15|Wer war Schiedsrichterin und lehrte in Hogwarts das Fliegen?|Madam Hooch|Madam Pince|Professor Sinistra|Professor Vektor|Sie hat gelbe Augen wie ein Falke.
+quidditch-16|Auch Muggel spielen Quidditch. Wie heißt der Sport heute?|Quadball|Broomball|Snitch|Hoopball|Der Name wurde 2022 geändert. Die Spieler halten den Besen zwischen den Beinen.
+quidditch-17|Ein Quidditch-Spiel dauert genau 90 Minuten.|Es dauert, bis der Schnatz gefangen ist. Der Rekord liegt angeblich bei drei Monaten.
+quidditch-18|Im WM-Finale fing Krum den Schnatz, aber Bulgarien verlor.|Irland hatte 170 Punkte und Bulgarien 160.
+quidditch-19|Im Quidditch kann man auf ganze 700 Arten foulen.|Alle kamen im WM-Finale von 1473 vor.
+quidditch-20|Fred und George spielten als Jäger.|Sie waren Treiber, und zwar hervorragende.
+zaklecia-01|Welcher Zauber entwaffnet den Gegner?|=|Er ist Harrys Markenzeichen, obwohl er ihn zuerst bei Snape gesehen hat.
+zaklecia-02|Was bewirkt der Zauber Lumos?|Er lässt die Stabspitze leuchten|Er öffnet Türen|Er entfacht Feuer|Er heilt|Mit dem Wort Nox geht das Licht wieder aus.
+zaklecia-03|Welcher Zauber öffnet Schlösser?|=|Hermine benutzte ihn schon im ersten Jahr.
+zaklecia-04|Welcher Zauber lässt Gegenstände schweben?|=|Damit schlug Ron einen Troll k. o., mit dessen eigener Keule.
+zaklecia-05|Welcher Zauber vertreibt Dementoren?|=|Dabei muss man an seine glücklichste Erinnerung denken.
+zaklecia-06|Was sagt man, damit ein Gegenstand angeflogen kommt?|=|Der Nimbus oder der Feuerblitz muss trotzdem von irgendwoher kommen.
+zaklecia-07|Welcher Zauber tötet?|Avada Kedavra|Crucio|Imperio|Stupor|Nur ein Mensch hat ihn überlebt.
+zaklecia-08|Wie viele Unverzeihliche Flüche gibt es?|Drei|Einen|Fünf|Sieben|Wer einen davon gegen Menschen einsetzte, kam lebenslang nach Askaban.
+zaklecia-09|Was bewirkt der Imperius-Fluch?|Er gibt Kontrolle über das Opfer|Er bereitet Schmerzen|Er tötet|Er schläfert ein|Harry lernte beim falschen Moody, ihm zu widerstehen.
+zaklecia-10|Welcher Zauber macht einen Irrwicht lächerlich?|=|Am wichtigsten ist aber das Lachen.
+zaklecia-11|Was muss man rufen, um einen Gegner zu schocken?|Stupor|Paralysio|Knockout|Glacio|Der Getroffene verliert das Bewusstsein.
+zaklecia-12|Welcher Zauber löscht das Gedächtnis?|=|Den beherrschte Lockhart wirklich ausgezeichnet.
+zaklecia-13|Welcher Zauber putzt und schrubbt?|Ratzeputz|Reductio|Incendio|Serpensortia|James Potter füllte Snape damit den Mund mit Seifenschaum.
+zaklecia-14|Welcher Zauber lässt Wasser entstehen?|=|Damit wollte Harry Dumbledore in der Höhle zu trinken geben.
+zaklecia-15|Was bewirkt der Zauber Sonorus?|Er macht die Stimme lauter|Er spielt Musik|Er lässt verstummen|Er weckt Schlafende|So hörte das ganze Stadion Ludo Bagman.
+zaklecia-16|Welcher Zauber von Snape lässt andere nur ein Summen hören?|=|Ideal zum Schwatzen im Unterricht.
+zaklecia-17|Ein erfahrener Zauberer kann zaubern, ohne den Spruch laut zu sagen.|In Hogwarts lernt man das im sechsten Jahr.
+zaklecia-18|Mit Magie kann man gutes Essen aus dem Nichts erschaffen.|Das ist eine der fünf Ausnahmen von Gamps Gesetz.
+zaklecia-19|Kein Zauber macht Tote wieder lebendig.|Selbst der Stein der Auferstehung ruft nur einen Schatten herbei.
+zaklecia-20|Nur Erwachsene können den Patronus-Zauber.|Harry beherrschte ihn mit dreizehn und brachte ihn später anderen bei.
+eliksiry-01|Was bewirkt der Vielsaft-Trank?|Er verwandelt in eine andere Person|Er gibt Kraft|Er schläfert ein|Er macht jünger|Er wirkt eine Stunde, und an den Geschmack gewöhnt man sich schwer.
+eliksiry-02|Was kommt ganz zum Schluss in den Vielsaft-Trank?|Ein Stückchen der Person, in die man sich verwandelt|Eine Phönixträne|Ein Pfefferkorn|Ein Zauberstab|Meist ist es ein Haar. Ein Katzenhaar taugt nichts.
+eliksiry-03|Was ist Amortentia?|Der stärkste Liebestrank|Ein Gift|Ein Wahrheitstrank|Ein Mittel gegen Schnupfen|Jeder riecht darin das, was er am liebsten mag.
+eliksiry-04|Was bewirkt Veritaserum?|Es zwingt, die Wahrheit zu sagen|Es heilt Wunden|Es macht unsichtbar|Es schläfert ein|Drei Tropfen genügen. Snape drohte Harry damit.
+eliksiry-05|Wofür ist Skele-Wachs gut?|Damit Knochen nachwachsen|Damit Haare wachsen|Damit Zähne gerade werden|Zum Kesselschrubben|Statt den Bruch zu heilen, hatte Lockhart die Knochen entfernt.
+eliksiry-06|Was ist ein Bezoar?|Ein Stein aus dem Magen einer Ziege|Eine Wurzel aus dem Sumpf|Ein Einhornhorn|Eine Pilzart|Er rettet vor den meisten Giften.
+eliksiry-07|Was macht eine Alraune, wenn man sie aus dem Topf zieht?|Sie schreit|Sie singt|Sie läuft weg|Sie blüht|Der Schrei einer ausgewachsenen Alraune tötet, darum trägt man Ohrenschützer.
+eliksiry-08|Wofür brauchte man in Hogwarts die reifen Alraunen?|Um die Versteinerten zu wecken|Um Fluffy einzuschläfern|Um den Basilisken zu vergiften|Um einen Kuchen zu backen|Dass sie reif waren, merkte man daran, dass sie in fremde Töpfe umziehen wollten.
+eliksiry-09|Was mag die Teufelsschlinge nicht?|Licht und Wärme|Musik|Wasser|Kälte|Hermine vergaß kurz, dass sie eine Hexe ist, und suchte nach Streichhölzern.
+eliksiry-10|Welche Pflanze war im fünften Schuljahr Nevilles ganzer Stolz?|Mimbulus mimbeltonia|Die Venemosa Tentacula|Eine Alraune|Eine Springende Knolle|Sie wehrt sich, indem sie stinkenden Saft verspritzt.
+eliksiry-11|Welchem Schüler flogen bei Snape am häufigsten die Kessel um die Ohren?|=|Vor Snape hatte er die größte Angst, wie der Irrwicht verriet.
+eliksiry-12|Was entsteht, wenn man geriebene Affodillwurzel in einen Wermutaufguss gibt?|Trank der lebenden Toten|Glückstrank|Amortentia|Wolfsbanntrank|Mit dieser Frage begann Snape seine erste Stunde mit Harry.
+eliksiry-13|Für wen braute Snape jeden Monat den Wolfsbanntrank?|Für Lupin|Für Dumbledore|Für Filch|Für Moody|Damit behält ein Werwolf bei Vollmond seinen Verstand.
+eliksiry-14|Welche Farbe hat gut gebrautes Felix Felicis?|Geschmolzenes Gold|Silber|Blutrot|Himmelblau|Die Tropfen hüpfen über dem Kessel wie Goldfische.
+eliksiry-15|Welche Pflanze heilt Wunden und steckt in Hermines Tasche?|Diptam|Brennnessel|Dianthuskraut|Bubotubler|Damit heilte sie Ron, nachdem er sich zersplintert hatte.
+eliksiry-16|Wie viele Anwendungen für Drachenblut entdeckte Dumbledore?|=|Die zwölfte soll Backofenreiniger sein.
+eliksiry-17|Neville erwies sich als Genie in Kräuterkunde.|Nach dem Krieg unterrichtete er das Fach in Hogwarts.
+eliksiry-18|Felix Felicis darf man vor Wettkämpfen und Prüfungen trinken.|Bei Sport, Prüfungen und Wahlen ist es verboten.
+eliksiry-19|Hermine braute im zweiten Schuljahr auf einem Schulklo Vielsaft-Trank.|Es dauerte etwa einen Monat, und in der Kabine nebenan wohnte Myrte.
+eliksiry-20|Ein Liebestrank erzeugt echte Liebe.|Nur starke Schwärmerei oder Besessenheit, wie Slughorn betonte.
+przedmioty-01|Wer verkaufte Harry seinen Zauberstab?|Garrick Ollivander|Mr Borgin|Madam Malkin|Gregorowitsch|Er erinnert sich an jeden Zauberstab, den er je verkauft hat.
+przedmioty-02|Aus welchem Holz ist Harrys Zauberstab?|Stechpalme|Eiche|Eibe|Weide|Voldemorts Zauberstab ist aus Eibe.
+przedmioty-03|Was steckt im Kern von Harrys Zauberstab?|Eine Phönixfeder|Ein Einhornhaar|Eine Drachenherzfaser|Ein Veela-Haar|Die Feder gab Fawkes, Dumbledores Phönix.
+przedmioty-04|Wer sucht laut Ollivander wen aus?|Der Zauberstab den Zauberer|Der Zauberer den Zauberstab|Das macht der Verkäufer|Das macht der Hut|Man spürt es, wenn einem ein Zauberstab nicht ganz gehört.
+przedmioty-05|Was bekam Harry an seinem ersten Weihnachten in Hogwarts mit einem Zettel ohne Unterschrift?|Einen Tarnumhang|Die Karte des Rumtreibers|Eine Uhr|Ein Spickoskop|Er hatte seinem Vater gehört, und Dumbledore hatte ihn aufbewahrt.
+przedmioty-06|Wozu dient ein Denkarium?|Zum Ansehen von Erinnerungen|Zum Sprachenlernen|Zum Haarewaschen|Zur Wettervorhersage|Eine Erinnerung ist ein silbriger Faden, den man mit dem Zauberstab aus dem Kopf zieht.
+przedmioty-07|Was macht ein Heuler?|Er brüllt den Brief laut vor|Er singt Ständchen|Er weckt bei Tagesanbruch|Er zählt Eulen|Öffnet man ihn nicht, explodiert er, also besser gleich hinter sich bringen.
+przedmioty-08|Was macht ein Erinnermich?|Es wird rot, wenn man etwas vergessen hat|Es sagt, was man vergessen hat|Es schreibt Hausaufgaben auf|Es läutet zum Unterricht|Leider verrät es nicht, was man vergessen hat. Neville kennt das.
+przedmioty-09|Was macht ein Spickoskop?|Es warnt vor jemandem, dem man nicht trauen kann|Es fälscht Unterschriften|Es misst den Druck|Es zeigt den Weg|Harry bewahrte seines in einer Socke auf, und es pfiff wegen Krätze.
+przedmioty-10|Womit reist man durch den Kamin?|Mit Flohpulver|Mit einem Portschlüssel|Mit einem Besen|Mit einem Zeitumkehrer|Sag das Ziel deutlich, sonst landest du in der Nokturngasse.
+przedmioty-11|Was benutzte Rita Kimmkorn bei Interviews?|Eine Flotte-Schreibe-Feder|Ein Diktiergerät|Ein Spickoskop|Einen Heuler|Die Feder schmückte jede Antwort ganz von selbst aus.
+przedmioty-12|Von welchem Baum nahm der Tod im Märchen von den drei Brüdern den unbesiegbaren Zauberstab?|Von einem Holunder|Von einem Ebenholzbaum|Von einer Eibe|Von einer Esche|Daher kommt der Name des berühmtesten Zauberstabs.
+przedmioty-13|Wer gab den drei Brüdern im Märchen die Heiligtümer?|Der Tod|Merlin|Ein Drache|Ein König|Der Tod war wütend, weil die Brüder ihn überlistet hatten.
+przedmioty-14|Welches Symbol trug Xenophilius Lovegood um den Hals?|Das Zeichen der Heiligtümer des Todes|Das Dunkle Mal|Das Wappen von Ravenclaw|Eine Holunderblüte|Krum hielt es für Grindelwalds Zeichen.
+przedmioty-15|Was passte in Hermines Perlenhandtäschchen?|Ein Zelt, Bücher und Kleider|Nur ein Zauberstab|Ein Kätzchen|Ein Ersatz-Zeitumkehrer|Alles dank eines Unaufspürbaren Ausdehnungszaubers.
+przedmioty-16|Wozu dienen Langziehohren?|Zum Lauschen|Zum Fliegen|Zum Gespräch mit Schlangen|Zum Radiohören|Die Erfindung von Fred und George war am Grimmauldplatz sehr nützlich.
+przedmioty-17|Die Karte des Rumtreibers zeigt, wo sich jeder in Hogwarts aufhält.|Weder ein Umhang noch Vielsaft-Trank kann sie täuschen.
+przedmioty-18|Ein Zeitumkehrer sieht aus wie eine Halskette mit einem kleinen Stundenglas.|Eine Drehung bringt dich eine Stunde zurück.
+przedmioty-19|Ein Portschlüssel muss die Form eines Schlüssels haben.|Er kann alles sein: ein Stiefel, eine Zeitung, ein Pokal.
+przedmioty-20|Tarnumhänge wirken ewig und nutzen sich nie ab.|Gewöhnliche verblassen mit den Jahren. Harrys Umhang ist die Ausnahme.
+smoki-01|Wie nannte Hagrid seinen Drachen?|Norbert|Fluffy|Aragog|Draco|Nach Jahren stellte sich heraus, dass es Norberta war: Weibchen sind bissiger.
+smoki-02|Welcher Rasse gehörte Hagrids Drache an?|Norwegischer Stachelbuckel|Ungarischer Hornschwanz|Chinesischer Feuerball|Hebridischer Schwarzer|Er schlüpfte auf dem Tisch in einer Holzhütte.
+smoki-03|Wie kam Hagrid an das Drachenei?|Er gewann es beim Kartenspiel|Er fand es im Wald|Er kaufte es in der Winkelgasse|Charlie gab es ihm|Der Fremde mit der Kapuze wollte es unbedingt loswerden.
+smoki-04|Mit welchem Drachen kämpfte Fleur Delacour im Turnier?|Mit einem Walisischen Grünling|Mit einem Ukrainischen Eisenbauch|Mit einem Peruanischen Viperzahn|Mit einem Rumänischen Langhorn|Sie schläferte ihn ein, aber ein Schnarcher setzte ihren Rock in Brand.
+smoki-05|Welchem Drachen stand Viktor Krum im Turnier gegenüber?|Einem Chinesischen Feuerball|Einem Antipodischen Opalauge|Einem Hebridischen Schwarzen|Einem Norwegischen Stachelbuckel|Er traf ihn mit einem Zauber ins Auge, aber der Drache zertrampelte einen Teil der Eier.
+smoki-06|Welchem Drachen stand Cedric Diggory im Turnier gegenüber?|Einem Schwedischen Kurzschnäuzler|Einem Ungarischen Hornschwanz|Einem Walisischen Grünling|Einem Ukrainischen Eisenbauch|Er verwandelte einen Felsen in einen Labrador, um den Drachen abzulenken.
+smoki-07|Was mussten die Champions den Drachen abnehmen?|Ein goldenes Ei|Eine Schuppe|Einen Zahn|Eine Krone|Im Ei steckte der Hinweis auf die zweite Aufgabe.
+smoki-08|Welche Drachenrasse ist die größte?|Der Ukrainische Eisenbauch|Der Ungarische Hornschwanz|Der Walisische Grünling|Der Peruanische Viperzahn|Er wiegt rund sechs Tonnen und fliegt langsam, aber keiner lacht.
+smoki-09|Welcher Drache ist der kleinste und zugleich schnellste?|Der Peruanische Viperzahn|Der Schwedische Kurzschnäuzler|Das Antipodische Opalauge|Das Rumänische Langhorn|Er hat Giftzähne und eine beunruhigende Vorliebe für Menschen.
+smoki-10|Welche Farbe hat das Feuer des Schwedischen Kurzschnäuzlers?|Blau|Grün|Schwarz|Rosa|Auch seine Haut ist silberblau, darum macht man Handschuhe daraus.
+smoki-11|Woher kommt das Antipodische Opalauge?|Aus Neuseeland|Aus Peru|Aus Island|Aus Japan|Viele halten es für den schönsten Drachen. Seine Augen haben keine Pupillen.
+smoki-12|Wie viele reine Drachenrassen beschreibt Newt Scamander?|Zehn|Drei|Sieben|Einundzwanzig|Es gibt auch Kreuzungen, aber selten.
+smoki-13|Wer holte Norbert vom höchsten Turm des Schlosses ab?|Freunde von Charlie|Pfleger aus dem Zoo|Dumbledore|Ein Händler aus der Nokturngasse|Sie kamen nachts auf Besen. Harry und Hermine ließen danach den Umhang auf dem Turm liegen.
+smoki-14|Wie viele Zauberer braucht man ungefähr, um einen Drachen zu schocken?|Mehrere auf einmal|Einer genügt|Hundert|Es geht gar nicht|An Drachenhaut prallen einzelne Zauber ab.
+smoki-15|Seit welchem Jahr dürfen Zauberer keine Drachen mehr züchten?|=|Daran erinnert Ron, als er Hagrids Ei sieht.
+smoki-16|Welchen Teil eines Drachen setzt Mr Ollivander in Zauberstäbe ein?|Eine Herzfaser|Eine Schuppe|Eine Kralle|Ein Barthaar|Solche Zauberstäbe lernen schnell spektakuläre Zauber.
+smoki-17|Der Drache, der die Verliese von Gringotts bewachte, wurde mit Lärm abgerichtet.|Die Kobolde benutzten Klirrer, die er mit Schmerz verband.
+smoki-18|Einen Drachen kann man leicht zähmen, wenn man ihn vom Ei an aufzieht.|Hagrid hat es versucht. Es endete mit Bissen und einem Ausflug auf den Turm.
+smoki-19|Drachen haben in der Einteilung des Ministeriums die höchste Gefahrenstufe.|Fünf X bedeuten: bekannter Zauberertöter.
+smoki-20|Der Walisische Grünling gilt als eine der ruhigsten Rassen.|Er mag lieber Schafe als Menschen und nistet hoch in den Bergen.
+niebezpieczne-01|Was passiert, wenn man einem Basilisken direkt in die Augen schaut?|Man stirbt|Man schläft ein|Man wird blind|Man wird zur Schlange|Sieht man nur sein Spiegelbild, wird man versteinert.
+niebezpieczne-02|Wessen Krähen ist für den Basilisken tödlich?|Das des Hahns|Das des Phönix|Das der Eule|Das des Pfaus|Darum erwürgte im zweiten Band jemand Hagrids Hähne.
+niebezpieczne-03|Wie entsteht der Legende nach ein Basilisk?|Eine Kröte brütet ein Hühnerei aus|Eine Schlange verschluckt ein Juwel|Ein Drache paart sich mit einer Schlange|Ein Rabe legt um Mitternacht ein Ei|Den ersten züchtete der griechische Schwarzmagier Herpo.
+niebezpieczne-04|Welche Geschöpfe fliehen vor dem Basilisken?|Spinnen|Ratten|Katzen|Fledermäuse|Das war der Hinweis: „Folgt den Spinnen“.
+niebezpieczne-05|Was ist eine Acromantula?|Eine riesige sprechende Spinne|Ein giftiger Skorpion|Eine dreiköpfige Schlange|Eine fleischfressende Pflanze|Aragog konnte sprechen und hatte Hagrid sehr gern.
+niebezpieczne-06|Warum erlaubte Aragog seinen Kindern, Harry und Ron zu fressen?|Sie waren in ihr Zuhause eingedrungen|Sie rochen nach Speck|Sie hatten eine Fliege getötet|Hagrid hatte es ihm befohlen|Er wollte den Kindern frisches Fleisch nicht verwehren, das von selbst gekommen war.
+niebezpieczne-07|Wie viele X vergibt das Ministerium an Zauberertöter?|Fünf|Drei|Sieben|Zehn|Dazu gehören der Basilisk, die Acromantula, die Chimära und der Nundu.
+niebezpieczne-08|An welches Tier erinnert der ostafrikanische Nundu?|An einen riesigen Leoparden|An ein Krokodil|An einen Elefanten|An eine Hyäne|Er schleicht lautlos, und sein Atem verbreitet Krankheiten.
+niebezpieczne-09|Wie viele Zauberer braucht man mindestens, um einen Nundu zu bändigen?|Hundert|Zehn|Drei|Tausend|Viele Fachleute halten ihn für das gefährlichste Tier der Welt.
+niebezpieczne-10|Was hat der Mantikor am Ende seines Schwanzes?|Einen Skorpionstachel|Einen Federbusch|Einen Schlangenkopf|Igelstacheln|Dazu einen Menschenkopf und einen Löwenkörper. Angeblich summt er beim Fressen.
+niebezpieczne-11|Aus welchen Tieren besteht die Chimära?|Aus Löwe, Ziege und Drache|Aus Adler und Pferd|Aus Schlange und Katze|Aus Stier und Mensch|Besiegt wurde sie nur einmal, und der Sieger fiel danach vom Pferd.
+niebezpieczne-12|Wie jagt der Letifold?|Er hüllt Schlafende ein wie ein schwarzer Umhang|Er springt von Bäumen|Er lockt mit Gesang|Er spuckt Gift|Zurück bleibt nur ein leeres Bett. Gegen ihn hilft ein Patronus.
+niebezpieczne-13|Wie viele Beine hat der Quintaped?|Fünf|Vier|Acht|Sechs|Er lebt auf einer schottischen Insel, die kein vernünftiger Mensch ansteuert.
+niebezpieczne-14|Was ist am Horn des Erumpent so besonders?|Es enthält eine explosive Flüssigkeit|Es leuchtet im Dunkeln|Es heilt Wunden|Es ist aus Gold|Die Lovegoods hatten eines im Wohnzimmer. Dem Wohnzimmer bekam das nicht.
+niebezpieczne-15|Welche feuerspeienden Geschöpfe zogen Hagrids Schüler im vierten Jahr auf?|Knallrümpfige Kröter|Flubberwürmer|Niffler|Knuddelmuffs|Eine Kreuzung aus Mantikor und Feuerkrabbe. Lange wusste keiner, wo der Kopf ist.
+niebezpieczne-16|Wie zähmt man einen Kelpie, einen Wasserdämon, der die Gestalt wechselt?|Man legt ihm Zaumzeug an|Man gibt ihm Milch|Man singt ihm ein Schlaflied|Man hält ihm einen Spiegel vor|Der größte lebt laut Newt im Loch Ness.
+niebezpieczne-17|Die meisten Werwölfe sind nur bei Vollmond gefährlich.|Die Ausnahme war Fenrir Greyback, der biss, egal wie der Mond stand.
+niebezpieczne-18|Hagrid zog Aragog auf, als er noch Schüler war.|Er hielt ihn in einem Schrank in der Schule.
+niebezpieczne-19|Ein Hippogreif greift an, wenn man sich vor ihm verbeugt.|Verbeugen muss man sich gerade, und dann warten, bis er sich ebenfalls verbeugt.
+niebezpieczne-20|Rotkappen treiben sich an Orten herum, wo Blut vergossen wurde.|Sie leben in Erdlöchern auf Schlachtfeldern und in Kerkern.
+zwierzeta-domowe-01|Was für eine Eule war Hedwig?|Eine Schneeeule|Ein Uhu|Eine Schleiereule|Ein Steinkauz|Ihren Namen fand Harry im Lehrbuch für Geschichte der Zauberei.
+zwierzeta-domowe-02|Wer schenkte Harry Hedwig?|Hagrid|Sirius|Dumbledore|Die Weasleys|Sie war ein Geschenk zum elften Geburtstag.
+zwierzeta-domowe-03|Wie heißt Hermines rotbrauner Kater?|Krummbein|Krätze|Fluffy|Schnurrbart|Er misstraute Rons Ratte von Anfang an, und zu Recht.
+zwierzeta-domowe-04|Mit welchem magischen Tier ist Krummbein verwandt?|Mit dem Kniesel|Mit dem Greif|Mit dem Demiguise|Mit dem Hippogreif|Kniesel erkennen verdächtige Gestalten.
+zwierzeta-domowe-05|Was für ein Tier ist Trevor, Nevilles Haustier?|Eine Kröte|Eine Eule|Eine Schildkröte|Ein Kater|In der polnischen Übersetzung wurde daraus ein Weibchen namens Teodora. Weglaufen tut das Tier so oder so ständig.
+zwierzeta-domowe-06|Wie heißt die alte Eule der Weasleys, die gegen Fenster fliegt?|Errol|Hermes|Hedwig|Archimedes|Hermes gehörte Percy, als Belohnung für das Vertrauensschüler-Abzeichen.
+zwierzeta-domowe-07|Wie heißt die winzige Eule, die Ron von Sirius bekam?|Pigwidgeon|Pünktchen|Federchen|Pfeifchen|Den Namen dachte sich Ginny aus, und danach hörte die Eule auf keinen anderen mehr.
+zwierzeta-domowe-08|Wem gehörte Krätze vor Ron?|Percy|Bill|Charlie|Ginny|Percy bekam eine Eule, weil er Vertrauensschüler wurde, und die Ratte ging an Ron.
+zwierzeta-domowe-09|Wie heißt Hagrids sabbernder und feiger Hund?|Fang|Fluffy|Tatze|Rex|In den Filmen spielt ihn ein Mastino Napoletano.
+zwierzeta-domowe-10|Welches Haustier kaufte Ginny im Laden ihrer Brüder?|Den Minimuff Arnold|Den Hamster Bob|Den Kniesel Ben|Den Plappervogel Felix|Knuddelmuffs im Miniformat zu züchten war die Idee von Fred und George.
+zwierzeta-domowe-11|Welchen neuen Namen bekam Seidenschnabel als Tarnung?|Federflügel|Schnabeli|Donnerkeil|Greyback|Unter dem neuen Namen zog er wieder bei Hagrid ein.
+zwierzeta-domowe-12|Welches Haustier darf ein Erstklässler nach Hogwarts mitbringen?|Eine Eule, eine Katze oder eine Kröte|Einen Hund|Einen Papagei|Eine Schlange|Rons Ratte rutschte irgendwie als Ausnahme durch.
+zwierzeta-domowe-13|Wie heißt Filchs Katze?|Mrs Norris|Mrs Figg|Madam Pince|Mrs Skower|Den Namen nahm Rowling aus einem Roman von Jane Austen.
+zwierzeta-domowe-14|Was passiert mit einem Phönix, wenn er alt wird?|Er verbrennt und ersteht aus der Asche neu|Er wird zu Stein|Er fliegt in den Süden|Er verliert die Stimme|Harry dachte, er hätte gerade den Vogel des Schulleiters umgebracht.
+zwierzeta-domowe-15|Welche Nachbarin von Harry hatte verdächtig viele Katzen?|Mrs Figg|Mrs Longbottom|Tante Magda|Tante Muriel|Heimlich passte sie im Auftrag Dumbledores auf ihn auf.
+zwierzeta-domowe-16|Welchen Patronus hat Dumbledore?|Einen Phönix|Eine Ziege|Einen Adler|Ein Einhorn|Genau wie sein treuer Fawkes.
+zwierzeta-domowe-17|In den Filmen wurde Hedwig vor allem von Männchen gespielt.|Sie sind weißer und leichter als Weibchen und lassen sich besser auf dem Arm tragen.
+zwierzeta-domowe-18|Krummbein half Sirius, ins Schloss zu kommen.|Er stahl sogar die Liste mit den Passwörtern für den Turm.
+zwierzeta-domowe-19|Hedwig überlebte die ganze Reihe.|Sie starb im siebten Band auf der Flucht aus dem Ligusterweg.
+zwierzeta-domowe-20|Fawkes blieb nach Dumbledores Tod in Hogwarts.|Er sang ein Klagelied und flog für immer fort.
+mroczne-istoty-01|Wer bewachte die Gefangenen in Askaban?|Dementoren|Trolle|Basilisken|Werwölfe|Sie saugen alle schönen Erinnerungen aus den Menschen heraus.
+mroczne-istoty-02|Was bewirkt der Kuss des Dementors?|Er saugt die Seele aus|Er löscht das Gedächtnis|Er tötet sofort|Er macht zum Geist|Der Mensch lebt weiter, aber innen ist nichts mehr da.
+mroczne-istoty-03|In was verwandelt sich ein Irrwicht?|In das, wovor man sich am meisten fürchtet|In einen Doppelgänger|In einen Geist|In eine schwarze Katze|Niemand weiß, wie er aussieht, wenn er allein ist.
+mroczne-istoty-04|In wen verwandelte sich Nevilles Irrwicht?|In Snape|In Voldemort|In den Schulleiter|In seine Großmutter|Neville steckte ihn in die Kleider seiner Oma, samt Hut mit einem Geier.
+mroczne-istoty-05|Was zeigte Lupins Irrwicht?|Den Vollmond|Einen Wolf|Eine Silberkugel|Einen leeren Käfig|Die Schüler hielten es für eine Kristallkugel.
+mroczne-istoty-06|Was zeigte Hermines Irrwicht in der Prüfung?|McGonagall mit der Nachricht, sie sei überall durchgefallen|Einen Basilisken|Eine abgebrannte Bibliothek|Malfoy|Sie rannte schreiend hinaus. Der Rest der Prüfung lief glänzend.
+mroczne-istoty-07|Wer kann Thestrale sehen?|Wer den Tod gesehen hat|Nur Lehrer|Nur Reinblüter|Niemand|Harry sah sie nach Cedrics Tod.
+mroczne-istoty-08|Wie sehen Thestrale aus?|Wie knochige geflügelte Pferde|Wie Wölfe mit Flügeln|Wie schwarze Schwäne|Wie riesige Fledermäuse|Hässlich, aber sanft, und sie finden immer den Weg.
+mroczne-istoty-09|Was ist ein Inferius?|Eine Leiche, die dunkle Magie bewegt|Der Geist eines Ertrunkenen|Ein mutierter Troll|Eine Art Dementor|Er lebt nicht, also kann man ihn nicht erschrecken.
+mroczne-istoty-10|Wovor haben Inferi Angst?|Vor Feuer|Vor Wasser|Vor Musik|Vor Silber|Dumbledore umgab das Boot mit einem Flammenring.
+mroczne-istoty-11|Warum erfand J.K. Rowling die Dementoren?|Sie beschreiben ihre eigene Depression|Sie hatte Angst vor Polizisten|Sie träumte im Zug von ihnen|Sie sah sie auf einem Bild|Es ist das Gefühl, dass man nie wieder fröhlich wird.
+mroczne-istoty-12|Was ist ein Obscurus?|Eine dunkle Kraft aus unterdrückter Magie|Der Fluch einer Mumie|Ein schwarzer Drache|Der Schatten eines Geistes|Er wächst in einem Kind, das seine Gabe aus Angst verbirgt.
+mroczne-istoty-13|Was machen Grindelohs?|Sie ertränken Menschen mit ihren langen Fingern|Sie zünden Heu an|Sie stehlen Gold|Sie vergiften Milch|Man muss ihren Griff brechen. Lupin hatte einen im Aquarium.
+mroczne-istoty-14|Wie lockt der Hinkepank Reisende ins Moor?|Er tut so, als wäre er eine flackernde Laterne|Er singt wie eine Sirene|Er ruft sie beim Namen|Er zeigt ihnen Gold|Er sieht aus wie ein Rauchwölkchen auf einem Bein.
+mroczne-istoty-15|Woran erkennt man einen Werwolf im Unterschied zu einem echten Wolf?|An Schnauze, Augen und Schwanz|An der Zahl der Pfoten|Am blauen Fell|Am dritten Ohr|Die Frage bekamen die Rumtreiber in der Prüfung. Übung hatten sie genug.
+mroczne-istoty-16|Was war Sanguini, ein Gast auf Slughorns Party?|Ein Vampir|Ein Kobold|Ein Werwolf|Ein Ghul|Leider interessierte er sich etwas zu sehr für die Mädchen.
+mroczne-istoty-17|Muggel sehen Dementoren nicht, aber sie spüren sie.|Dudley fühlte, dass die Welt nie wieder fröhlich wird.
+mroczne-istoty-18|Lachen besiegt einen Irrwicht.|Deshalb verpasste Ron seiner Spinne Rollschuhe.
+mroczne-istoty-19|Einen Werwolfbiss kann man mit einem Trank heilen.|Der Wolfsbanntrank lindert nur die Symptome.
+mroczne-istoty-20|Dementoren sind blind.|Sie spüren Gefühle. Als Hund entkam Sirius, weil seine Gefühle einfacher waren.
+walizka-newta-01|Was liebt ein Niffler?|Alles, was glänzt|Karotten|Bücher|Baden|Schätze versteckt er in der Bauchtasche, und da passt sehr viel hinein.
+walizka-newta-02|Wie heißt der Bowtruckle aus Newts Tasche?|=|Er kann schlecht loslassen, darum wohnt er in Newts Brusttasche.
+walizka-newta-03|Was bewachen Bowtruckles?|Bäume, aus denen Zauberstäbe gemacht werden|Schätze|Brunnen|Dracheneier|Sie sehen aus wie wandelnde Zweige.
+walizka-newta-04|Was kann ein Demiguise?|Unsichtbar werden|Feuer speien|Latein sprechen|Seine Größe ändern|Aus seinem Haar webt man Tarnumhänge.
+walizka-newta-05|Was macht ein Occamy, wenn sich der Raum um ihn verändert?|Er wächst oder schrumpft, bis er ihn ausfüllt|Er wechselt die Farbe|Er fängt an zu singen|Er verschwindet|Newt fing einen in einer Teekanne.
+walizka-newta-06|Woraus bestehen die Eierschalen des Occamy?|Aus Silber|Aus Glas|Aus Kohle|Aus Eis|Darum sind die Eier für Diebe sehr verlockend.
+walizka-newta-07|Wie hieß der Donnervogel, den Newt nach Arizona brachte?|=|Wenn er mit den Flügeln schlägt, löst er Gewitter aus.
+walizka-newta-08|Welches Geschöpf erkennt einen Anführer mit reinem Herzen und verneigt sich vor ihm?|Der Qilin|Der Zouwu|Der Hippogreif|Die Sphinx|Dieses Wesen aus chinesischen Legenden spielt im dritten Film eine wichtige Rolle.
+walizka-newta-09|Was kann der Zouwu, die Riesenkatze aus dem Zirkus?|Tausend Meilen am Tag laufen|Wie ein Mensch sprechen|Gedanken lesen|Unter Wasser atmen|Newt beruhigte ihn mit einem Katzenspielzeug.
+walizka-newta-10|Was macht das Mondkalb bei Vollmond?|Es tanzt auf den Hinterbeinen|Es heult|Es legt Eier|Es wird zum Menschen|Auf den Feldern hinterlässt es Muster, die Muggel rätseln lassen.
+walizka-newta-11|Wann weint der Augurey?|Wenn Regen kommt|Wenn jemand stirbt|Wenn er Hunger hat|Um Mitternacht|Früher glaubte man, er kündige den Tod an. Er kündigt das Wetter an.
+walizka-newta-12|Wann gibt der Plappervogel den einzigen Laut seines Lebens von sich?|Kurz vor seinem Tod|Bei Tagesanbruch|Beim Gewitter|Beim Schlüpfen|Er stößt alles aus, was er im Leben gehört hat, nur rückwärts.
+walizka-newta-13|Wie nannten Muggel den Diricawl, den sie für ausgestorben hielten?|Dodo|Mammut|Riesenalk|Pterodaktylus|In Wirklichkeit kann er in einer Federwolke verschwinden.
+walizka-newta-14|Welche Farbe haben Einhornfohlen bei der Geburt?|Gold|Weiß|Schwarz|Silber|Mit zwei Jahren werden sie silbern, und weiß sind die erwachsenen Tiere.
+walizka-newta-15|Was fressen Flubberwürmer, die langweiligsten Geschöpfe der Welt?|Vor allem Salat|Fleisch|Steine|Kerzen|Nach der Sache mit Seidenschnabel nahm Hagrid monatelang nichts anderes durch.
+walizka-newta-16|Wer glaubt an Schrumpfhörnige Schnarchkackler?|Luna Lovegood|Hermine|Professor Binns|Percy|Hermine behauptete bis zuletzt, dass es sie nicht gibt.
+walizka-newta-17|Newt Scamander war ein Hufflepuff.|Und den Tieren von ganzem Herzen ergeben. Die Schule wollte ihn hinauswerfen.
+walizka-newta-18|Newts Koffer ist innen riesengroß.|Darin haben ganze Landschaften Platz: Wüste, Schnee und Wald.
+walizka-newta-19|Knuddelmuffs sind gefährliche Raubtiere.|Es sind flauschige Kugeln, die sich gern kraulen lassen.
+walizka-newta-20|Der Gesang des Fwuupers macht gute Laune.|Er treibt in den Wahnsinn, darum verkauft man den Vogel mit einem Schweigezauber.
+pokatna-01|Wie heißt die Einkaufsstraße der Zauberer in London?|Winkelgasse|Merlinallee|Krumme Straße|Trollpassage|Auf Englisch heißt sie „Diagon Alley“, das klingt wie „diagonally“, also „diagonal“.
+pokatna-02|Durch welchen Pub kommt man in die Winkelgasse?|Tropfender Kessel|Die Drei Besen|Eberkopf|Goldener Schnatz|Muggel sehen daran vorbei und bemerken nur die Läden nebenan.
+pokatna-03|Was öffnet den Weg in die Winkelgasse?|Mit dem Zauberstab auf einen Ziegelstein tippen|Ein Passwort|Eine Münze|Ein Schlüssel|Drei nach oben und zwei zur Seite, von der Mülltonne aus.
+pokatna-04|Wer führt die Bank Gringotts?|Kobolde|Elfen|Trolle|Zauberer aus dem Ministerium|Am Eingang warnt eine Inschrift Diebe in Versform.
+pokatna-05|Wie viele Sickel sind eine Galleone?|=|Das System ist einfach, sagt Hagrid. Na ja, fast.
+pokatna-06|Wie viele Knuts sind ein Sickel?|=|Beide Zahlen sind Primzahlen, darum geht das Wechselgeld nie glatt auf.
+pokatna-07|Womit fährt man in der Bank zu den Verliesen?|Mit einem Karren auf Schienen|Mit dem Aufzug|Mit einem Besen|Mit der Rolltreppe|Hagrid wird davon jedes Mal schlecht.
+pokatna-08|Wo kauft man die Schulbücher für Hogwarts?|Bei Flourish & Blotts|Bei Zonko|Bei Borgin|Im Honigtopf|Dort signierte Gilderoy Lockhart seine Bücher.
+pokatna-09|Wie heißt die düstere Straße neben der Winkelgasse?|Nokturngasse|Schwarzer Weg|Schattengasse|Henkerspassage|Harry landete dort, nachdem er sich am Flohpulver verschluckt hatte.
+pokatna-10|Wie heißt der Laden mit schwarzmagischen Gegenständen?|Borgin und Burkes|Flourish & Blotts|Derwisch und Banges|Federkiels|Dort gibt es eine Ruhmeshand und ein Verschwindekabinett.
+pokatna-11|Wie viel kostete Harrys Zauberstab?|7 Galleonen|1 Galleone|20 Galleonen|100 Galleonen|Ein guter Preis für den Zauberstab, der Voldemort besiegte.
+pokatna-12|Wer half Harry bei den Hausaufgaben und spendierte ihm Eis?|Florean Fortescue|Der Wirt Tom|Madam Malkin|Garrick Ollivander|Er kannte sich gut mit mittelalterlichen Hexenverbrennungen aus.
+pokatna-13|Seit welchem Jahr v. Chr. stellt die Familie Ollivander Zauberstäbe her?|=|Das Datum steht auf dem Ladenschild.
+pokatna-14|Wen traf Harry bei Madam Malkin, als ihm der Umhang angepasst wurde?|Draco Malfoy|Neville Longbottom|Ron Weasley|Cedric Diggory|Der blasse Junge fing an anzugeben, bevor er sich vorgestellt hatte.
+pokatna-15|Wo liegt das Dorf Hogsmeade?|Neben Hogwarts|Bei London|In Wales|Neben dem Fuchsbau|Es ist der einzige Ort in Großbritannien ganz ohne Muggel.
+pokatna-16|Wer führte nach dem Krieg den Tropfenden Kessel?|Hannah Abbott|Lavender Brown|Pansy Parkinson|Rosmerta|Sie heiratete Neville Longbottom.
+pokatna-17|Harry hat in der Bank ein Vermögen von seinen Eltern.|Zum Ärger der Dursleys, die nichts davon wussten.
+pokatna-18|In der Winkelgasse kann man mit Pfund bezahlen.|Man muss sie in der Bank wechseln. Arthur Weasley schaute dabei begeistert zu.
+pokatna-19|Der Scherzartikelladen Zonko ist in der Winkelgasse.|Er ist in Hogsmeade. In der Winkelgasse stand der Laden von Fred und George.
+pokatna-20|Londoner Reiseführer verbinden den Tropfenden Kessel mit der Charing Cross Road.|Die Straße ist für ihre Buchläden berühmt.
+ministerstwo-01|Wer war Zaubereiminister, als Harry in die Schule kam?|Cornelius Fudge|Rufus Scrimgeour|Kingsley Shacklebolt|Arthur Weasley|Er trug eine limonengrüne Melone und wollte lange nicht an Voldemorts Rückkehr glauben.
+ministerstwo-02|Wie kommen Besucher ins Zaubereiministerium?|Durch eine Telefonzelle|Durch einen Gully|Durch eine Kirche|Durch einen Spiegel|Man wählt 62442, das ergibt auf der Tastatur das Wort MAGIC.
+ministerstwo-03|Wer wurde direkt nach Fudge Zaubereiminister?|=|Er sah aus wie ein alter Löwe und hatte vorher die Auroren geleitet.
+ministerstwo-04|Wer wurde nach Voldemorts Sturz Minister?|Kingsley Shacklebolt|Percy Weasley|Arthur Weasley|Minerva McGonagall|Er machte endlich Schluss mit den Dementoren in Askaban.
+ministerstwo-05|Wie heißt das Zauberergefängnis?|Askaban|Nurmengard|Alcatraz|Durmstrang|Es steht auf einer Insel in der Nordsee.
+ministerstwo-06|Was ist ein Auror?|Ein Jäger dunkler Zauberer|Ein Drachenzüchter|Ein Finanzbeamter|Ein Runenübersetzer|Die Ausbildung dauert drei Jahre, und die Anforderungen sind sehr hoch.
+ministerstwo-07|Wie schicken sich die Mitarbeiter im Ministerium Notizen?|Als Papierflieger|Mit Eulen|Mit Rauch aus dem Kamin|Mit einem Patronus|Auf Eulen verzichtete man, weil sie die Schreibtische schmutzig machten.
+ministerstwo-08|Vor welchem Gericht stand Harry wegen eines Patronus vor einem Muggel?|Vor dem Zaubergamot|Vor Merlins Versammlung|Vor dem Ältestenrat|Vor dem Zauberstabtribunal|Der englische Name „Wizengamot“ erinnert an das Witenagemot, den alten Rat der angelsächsischen Könige.
+ministerstwo-09|Ab welchem Alter darf man in Großbritannien apparieren?|Ab 17|Ab 14|Ab 21|Ab 11|Man braucht eine Lizenz und muss eine Prüfung ablegen.
+ministerstwo-10|Wie heißt es, wenn man beim Apparieren ein Stück von sich zurücklässt?|Zersplintern|Zerteilen|Zerstreuen|Verlegen|Ron fiel wegen einer halben Augenbraue durch die Prüfung.
+ministerstwo-11|Womit befasste sich das Büro von Arthur Weasley?|Mit verzauberten Muggelsachen|Mit Drachen|Mit Steuern|Mit der Quidditch-Nationalmannschaft|Er selbst verzauberte einen Ford Anglia und fand eine Lücke im eigenen Gesetz.
+ministerstwo-12|Was bekamen Besucher am Eingang des Ministeriums?|Eine Plakette mit Name und Zweck des Besuchs|Einen Umhang|Eine Karte|Einen Trank|Auf Harrys Plakette stand „Disziplinarische Anhörung“.
+ministerstwo-13|Wie kamen die Mitarbeiter im siebten Band ins Ministerium?|Sie spülten sich in der Toilette hinunter|Sie sprangen aus dem Fenster|Mit dem Aufzug in der U-Bahn|Auf einem Teppich|Die Würde rauschte gleich mit durch den Abfluss.
+ministerstwo-14|Welchen wichtigen Bericht schrieb Percy in seinem ersten Job?|Über die Dicke von Kesselböden|Über eine Obergrenze für Eulen|Über die Farbe von Umhängen|Über Besenpreise|Percy fand, dass lecke Kessel die Weltordnung bedrohen.
+ministerstwo-15|Was sind die drei Regeln des Apparierens?|Ziel, Wille, Bedacht|Schnell, leise, glatt|Sprung, Drehung, Landung|Stab, Wort, Geste|Das lehrte Wilkie Twycross. Die Schüler dachten sich andere Fassungen aus.
+ministerstwo-16|Wie heißt das Gesetz, das Zauberer vor Muggeln geheim hält?|Geheimhaltungsabkommen|Umhanggesetz|Merlins Pakt|Fudges Erlass|Das Internationale Abkommen stammt aus dem späten 17. Jahrhundert.
+ministerstwo-17|Der Premierminister der Muggel weiß, dass es Zauberer gibt.|Der Zaubereiminister besucht ihn, indem er aus dem Kamin steigt.
+ministerstwo-18|Minderjährige Zauberer dürfen in den Ferien zaubern.|Das Ministerium bemerkt die Zauber und schickt Verwarnungen.
+ministerstwo-19|Hermine wurde am Ende Zaubereiministerin.|Das erfahren wir aus „Das verwunschene Kind“.
+ministerstwo-20|In der Mysteriumsabteilung gibt es einen verschlossenen Raum mit einer Kraft, die niemand versteht.|Dumbledore sagte, das sei die Macht, die Harry hat und Voldemort nicht.
+jedzenie-01|Was trinkt man in den Drei Besen?|Butterbier|Rote-Bete-Saft|Drachenlimonade|Kakao|Es wärmt von innen und schmeckt nach Karamellbonbon.
+jedzenie-02|Was steckt in der Packung der Schokofrösche?|Karten berühmter Zauberer|Aufkleber|Rätsel|Pfeifen|Die Leute auf den Karten verlassen manchmal ihr Bild.
+jedzenie-03|Was kann einem bei Bertie Botts Bohnen passieren?|Wirklich jeder Geschmack|Immer Erdbeere|Eine neue Haarfarbe|Fliegen|Dumbledore erwischte einmal Ohrenschmalz.
+jedzenie-04|Wie heißt der Süßigkeitenladen in Hogsmeade?|Honigtopf|Zuckerhütte|Süßer Drache|Flourish & Blotts|In seinem Keller beginnt ein Geheimgang nach Hogwarts.
+jedzenie-05|Wer war auf Harrys erster Schokofrosch-Karte?|Dumbledore|Merlin|Morgana|Flamel|Auf der Rückseite stand der Hinweis, wer Flamel ist.
+jedzenie-06|Wie sind Hagrids Felsenkekse?|Hart wie Stein|Sie leuchten|Die besten in Hogwarts|Mit Chili|Aus Höflichkeit stecken die Gäste sie in die Tasche.
+jedzenie-07|Was ist Harrys Lieblingsnachtisch?|Siruptorte|Apfelkuchen|Pfefferminzeis|Ein Donut|Er riecht ihn in Amortentia.
+jedzenie-08|Welche Bonbons liebt Dumbledore?|Zitronenbrausebonbons|Pfefferminzbonbons|Lakritze|Karamellbonbons|Im ersten Kapitel bietet er McGonagall eins an. Sie lehnt ab.
+jedzenie-09|Was geschah mit Dudleys Zunge nach dem Bonbon der Zwillinge?|Sie wurde über einen Meter lang|Sie wechselte die Farbe|Sie wurde taub|Sie verschwand|Das Würgzungen-Toffee fiel Fred „zufällig“ aus der Tasche.
+jedzenie-10|In was verwandelt einen die besondere Cremeschnitte der Zwillinge?|In einen Kanarienvogel|In einen Frosch|In einen Kürbis|In ein Kaninchen|Nach einer Weile fallen die Federn aus, und alles ist vorbei.
+jedzenie-11|Welches stärkere Getränk mögen erwachsene Zauberer?|Feuerwhisky|Trollwodka|Drachenrum|Merlins Nektar|An Schüler wird er nicht verkauft, was sie oft genug getestet haben.
+jedzenie-12|Wer kocht das Essen in Hogwarts?|Hauselfen|Geister|Madam Pomfrey|Die Kessel selbst|Das Essen kommt direkt aus der Küche unter der Großen Halle auf die Tische.
+jedzenie-13|Wer führt Die Drei Besen?|Madam Rosmerta|Aberforth|Tom|Hannah Abbott|Ron wird jedes Mal rot, wenn er sie sieht.
+jedzenie-14|Wer steht im Eberkopf hinter der Theke?|Aberforth Dumbledore|Mundungus Fletcher|Madam Rosmerta|Ludo Bagman|Der Bruder des Schulleiters. Er mag Ziegen sehr.
+jedzenie-15|Was passiert, wenn man Druhbels Bester Blaskaugummi kaut?|Blasen füllen den Raum und platzen tagelang nicht|Man fängt an zu singen|Die Zähne werden weiß|Man schwebt davon|Nevilles Mutter gab ihrem Sohn immer das Papier.
+jedzenie-16|Was kann ein Säuredrop anrichten?|Ein Loch in die Zunge brennen|Die Stimme verändern|Einschläfern|Schluckauf auslösen|Die Zwillinge gaben dem kleinen Ron einmal so einen.
+jedzenie-17|Schokolade hilft nach einer Begegnung mit einem Dementor.|Professor Lupin hatte immer welche dabei.
+jedzenie-18|Im Laden kann man echte Bohnen mit Gras- und Kotzgeschmack kaufen.|Die Firma Jelly Belly stellt sie seit Jahren her.
+jedzenie-19|Zum Frühstück gibt es in Hogwarts nur Haferbrei aus dem Kessel.|Es gibt auch Speck, Eier, Toast, Marmelade und Kürbissaft.
+jedzenie-20|Elfen werden von Butterbier leicht betrunken.|Das merkte Winky, als sie ihre Stelle verloren hatte.
+skrzaty-i-gobliny-01|Was muss man einem Elfen geben, damit er frei wird?|Kleidung|Einen Brief|Geld|Einen Zauberstab|Deshalb gibt ihm sein Herr nur einen alten Kissenbezug.
+skrzaty-i-gobliny-02|Wie heißt der Elf der Familie Black?|Kreacher|Winky|Dobby|Hokey|Er hatte seinen eigenen Horkrux, von dem niemand wusste.
+skrzaty-i-gobliny-03|Wem diente Winky?|Der Familie Crouch|Den Malfoys|Dumbledore|Fudge|Zur Strafe wurde sie befreit, und das brach ihr das Herz.
+skrzaty-i-gobliny-04|Wie viele Elfen arbeiten mindestens in Hogwarts?|Über hundert|Zehn|Drei|Zwanzig|Nirgends sonst in Großbritannien gibt es so viele an einem Ort.
+skrzaty-i-gobliny-05|Wie viel wollte Dobby in Hogwarts pro Woche verdienen?|Eine Galleone|Zehn Galleonen|Einen Sickel|Nichts|Der Schulleiter bot zehn, aber der Elf handelte ihn herunter.
+skrzaty-i-gobliny-06|Welche Kleidung liebt Dobby am meisten?|Socken|Mützen|Krawatten|Schuhe|Er trägt zwei verschiedene, denn er glaubt, das gehöre sich so.
+skrzaty-i-gobliny-07|Wer führte die Elfen in der Schlacht von Hogwarts an?|Kreacher|Dobby|Winky|Filch|Er rief im Namen von Regulus zum Kampf.
+skrzaty-i-gobliny-08|Was wollte der Kobold Griphook für seine Hilfe?|Das Schwert von Gryffindor|Einen Berg Galleonen|Einen Zauberstab|Einen Drachen|Für Kobolde gehört ein Gegenstand dem Hersteller, nicht dem Käufer.
+skrzaty-i-gobliny-09|Was verbieten Zauberer den Kobolden?|Zauberstäbe zu besitzen|Die Bank zu betreten|Englisch zu sprechen|Zu rechnen|Das war ein Grund für die Koboldaufstände früherer Zeiten.
+skrzaty-i-gobliny-10|Was ist Hagrids Halbbruder Grawp?|Ein Riese|Ein Troll|Ein Kobold|Ein Zentaur|Für einen Riesen ist er klein, nur fünf Meter groß.
+skrzaty-i-gobliny-11|Was ist Hagrid von Geburt?|Ein Halbriese|Ein Halbtroll|Ein Halbkobold|Ein gewöhnlicher Zauberer|Seine Mutter war die Riesin Fridwulfa.
+skrzaty-i-gobliny-12|Welche Schulleiterin ist auch außergewöhnlich groß?|=|Sie behauptet, sie habe einfach große Knochen.
+skrzaty-i-gobliny-13|Was lesen Zentauren aus den Planeten?|Die Zukunft|Das Wetter|Die Haferpreise|Fremde Geheimnisse|Meistens sagen sie allerdings nur: „Der Mars ist hell heute Nacht.“
+skrzaty-i-gobliny-14|Was war die Großmutter von Fleur Delacour?|Eine Veela|Eine Riesin|Eine Koboldin|Eine Meerjungfrau|Ein Haar der Großmutter steckt in Fleurs Zauberstab.
+skrzaty-i-gobliny-15|Warum sollte man sich über Leprechan-Gold nicht freuen?|Es verschwindet nach ein paar Stunden|Es verbrennt die Hände|Es riecht nach Fisch|Es ist aus Schokolade|Damit bezahlte Ludo Bagman die Zwillinge.
+skrzaty-i-gobliny-16|Wer lebt auf dem Grund des Schulsees und singt?|Wassermenschen|Kelpies|Inferi|Veela|Dumbledore spricht ihre Sprache.
+skrzaty-i-gobliny-17|Elfen können in Hogwarts apparieren, Zauberer nicht.|Zauberer unterschätzten die Elfen und zahlten dafür teuer.
+skrzaty-i-gobliny-18|In den Filmen war Dobby von Anfang bis Ende eine Puppe.|Er ist eine digitale Figur mit der Stimme von Toby Jones.
+skrzaty-i-gobliny-19|Die meisten Elfen freuten sich über Hermines Idee von der Freiheit.|Die Elfen waren beleidigt, und die Mützen sammelte nur Dobby ein.
+skrzaty-i-gobliny-20|Gewöhnliche Geister in Hogwarts sind Menschen, die Angst hatten weiterzugehen.|Das erklärte der Fast Kopflose Nick Harry.
+obsada-01|Wer spielte Harry Potter in den Filmen?|=|Der Produzent entdeckte ihn im Publikum eines Theaters.
+obsada-02|Wer spielte Hermine in den Filmen?|=|Als man sie auswählte, war sie erst zehn.
+obsada-03|Wer spielte Severus Snape in den Filmen?|=|Rowling verriet ihm das Geheimnis der Figur lange vor dem letzten Band.
+obsada-04|Wer war Dumbledore in den ersten beiden Filmen?|=|Er starb im Oktober 2002, noch vor der Premiere des zweiten Teils.
+obsada-05|Wer übernahm Dumbledore ab dem dritten Film?|=|Er gab zu, dass er nur die Drehbücher und nicht die Bücher gelesen hatte.
+obsada-06|Wer spielte Lord Voldemort?|=|Die Nase wurde am Computer entfernt.
+obsada-07|Wer spielte Bellatrix Lestrange?|=|Sie ersetzte Helen McCrory, die später Narzissa spielte.
+obsada-08|Wer spielte Sirius Black?|=|David Thewlis spielte seinen Freund Lupin.
+obsada-09|Welche Schauspielerin war Professor McGonagall?|=|Mit Radcliffe hatte sie schon in „David Copperfield“ gespielt.
+obsada-10|Wer spielte Cedric Diggory und später einen Vampir in „Twilight“?|=|Später wurde er auch Batman.
+obsada-11|Wer spielte Dolores Umbridge?|=|Danach war sie Königin Elisabeth II. in „The Crown“.
+obsada-12|Welcher Schauspieler spielte sowohl Professor Flitwick als auch den Kobold Griphook?|=|Im ersten Film war Verne Troyer Griphook, mit der Stimme von Davis.
+obsada-13|Wie alt war Shirley Henderson, als sie die jugendliche Maulende Myrte spielte?|Über 35|14|18|25|Sie war eine der ältesten Darstellerinnen einer Hogwarts-Schülerin.
+obsada-14|Welche Schauspielerin und große Bücherfreundin spielte Luna Lovegood?|=|Sie gewann ein offenes Casting unter 15.000 Mädchen.
+obsada-15|Welcher Verwandte des Voldemort-Darstellers spielte im sechsten Film den elfjährigen Tom Riddle?|=|Er ist der Neffe von Ralph Fiennes.
+obsada-16|Wer spielte Barty Crouch junior und auch Doctor Who?|=|Seine Figur verriet sich durch ein nervöses Zucken mit der Zunge.
+obsada-17|Die Zwillinge James und Oliver Phelps haben von Natur aus rotes Haar.|Sie sind dunkelhaarig und mussten es für Fred und George färben.
+obsada-18|Tom Felton sprach für Harry und Ron vor, bevor er Draco wurde.|Beim Casting tat er so, als hätte er die Bücher gelesen.
+obsada-19|Robbie Coltrane war J.K. Rowlings erste Wahl für Hagrid.|Die Autorin zögerte keine Sekunde.
+obsada-20|Robin Williams lehnte die Rolle des Hagrid ab.|Er wollte sie unbedingt, aber man nahm nur britische und irische Schauspieler.
+filmy-01|Wie viele Harry-Potter-Filme entstanden aus den sieben Bänden?|Acht|Sieben|Sechs|Neun|Der letzte Band wurde in zwei Teile geteilt.
+filmy-02|Wer führte bei den ersten beiden Filmen Regie?|=|Davor hatte er „Kevin – Allein zu Haus“ gedreht.
+filmy-03|Wer führte bei „Der Gefangene von Askaban“ Regie?|=|Später gewann er zwei Regie-Oscars: für „Gravity“ und „Roma“.
+filmy-04|Wer drehte die meisten Potter-Filme?|=|Vier Teile, und dann noch drei Filme über phantastische Tierwesen.
+filmy-05|Wer komponierte Hedwigs berühmtes Thema?|=|Derselbe Komponist schrieb die Musik zu „Star Wars“.
+filmy-06|In welchem Jahr hatte der erste Film Premiere?|=|In die polnischen Kinos kam er im Januar 2002.
+filmy-07|In welchem Jahr hatte der letzte Film Premiere?|=|Die Saga lief zehn Jahre lang im Kino.
+filmy-08|Welcher Potter-Film spielte am meisten ein?|„Die Heiligtümer des Todes, Teil 2“|„Der Stein der Weisen“|„Der Feuerkelch“|„Der Orden des Phönix“|Über 1,3 Milliarden Dollar.
+filmy-09|Welcher Film der Reihe ist der längste?|„Die Kammer des Schreckens“|„Der Orden des Phönix“|„Der Feuerkelch“|„Der Halbblutprinz“|161 Minuten, obwohl das Buch zu den kürzesten gehört.
+filmy-10|Welcher polnische Kameramann filmte „Der Orden des Phönix“?|=|Er war auch für „Black Hawk Down“ für den Oscar nominiert.
+filmy-11|Wer schrieb die Drehbücher zu sieben der acht Filme?|=|Der Autorin sagte er, seine Lieblingsfigur sei Hermine.
+filmy-12|Wer produzierte die gesamte Filmreihe?|=|Seine Assistentin zog das Buch aus dem Regal für Unwichtiges.
+filmy-13|Welcher berühmte Regisseur wollte aus Potter einen Animationsfilm machen?|=|Dem Studio war pro Buch ein Realfilm lieber.
+filmy-14|Welcher Unruhestifter aus den Büchern fehlt in den Filmen, obwohl seine Szenen gedreht wurden?|Peeves|Dobby|Fluffy|Seidenschnabel|Der Komiker Rik Mayall spielte ihn, aber die Szenen wurden herausgeschnitten.
+filmy-15|Wie viele Oscars gewannen die acht Harry-Potter-Filme?|Keinen|Einen|Drei|Acht|Sie kamen auf zwölf Nominierungen. Ein Glück wie bei Neville.
+filmy-16|In welchem berühmten Studio wurde die Musik zum letzten Teil aufgenommen?|=|Dort nahmen die Beatles auf.
+filmy-17|J.K. Rowling lehnte die Rolle von Harrys Mutter im ersten Film ab.|Lily spielte Geraldine Somerville.
+filmy-18|In den USA hat der erste Film einen anderen Titel als in Großbritannien.|Szenen mit dem Namen des Steins wurden zweimal gedreht.
+filmy-19|Bei allen Teilen führte ein einziger Mann Regie.|Es waren vier Regisseure: Columbus, Cuarón, Newell und Yates.
+filmy-20|„Der Stein der Weisen“ knackte die Milliarde Dollar erst durch eine Wiederaufführung in China.|Das war 2020, fast zwei Jahrzehnte nach der Premiere.
+kulisy-01|Wie machte man anfangs die schwebenden Kerzen in der Großen Halle?|Man hängte echte an Drähte|Man malte sie an die Decke|Drohnen hielten sie|Es waren Glühbirnen|Die Flammen brannten die Drähte durch, also kamen sie später aus dem Computer.
+kulisy-02|Wovon verbrauchte Daniel Radcliffe am Set rund 60 Stück?|Zauberstäbe|Besen|Umhänge|Kochkessel|Er benutzte sie als Trommelstöcke.
+kulisy-03|Wie viele Harry-Brillen gingen bei den Dreharbeiten drauf?|Etwa 160|3|20|Etwa 1000|Bei Nahaufnahmen hatten sie oft keine Gläser, wegen der Spiegelungen.
+kulisy-04|Warum hat Harry im Film keine grünen Augen?|Radcliffe vertrug die Kontaktlinsen nicht|Jemand hat es vergessen|Rowling änderte ihre Meinung|Grün verschwand vor dem Greenscreen|Die Autorin war mit Blau einverstanden.
+kulisy-05|Wer doubelte Hagrid in Szenen, die seine ganze Größe zeigen?|Der Rugbyspieler Martin Bayfield|Ein Volleyballspieler|Ein Sumoringer|Ein Roboter|Er war 2,08 Meter groß, in einem prall ausgestopften Kostüm.
+kulisy-06|Was stellte in Dumbledores Büro die alten Bücher dar?|Gebundene Telefonbücher|Schuhkartons|Ziegelsteine|Styropor|Hunderte davon wurden mit falschem Leder und Staub überzogen.
+kulisy-07|Wie entstand Hogwarts von außen für die ersten Filme?|Als riesiges Modell|Als echtes Schloss|Nur am Computer|Aus Spielzeugsteinen|Das Modell im Maßstab 1:24 steht heute im Studio bei London.
+kulisy-08|Welchen Streich spielte man Radcliffe in der Szene mit dem Schlafen in der Großen Halle?|Man versteckte eine Furzmaschine bei ihm|Man ließ Ameisen los|Man nähte seinen Schlafsack zu|Man übergoss ihn mit Wasser|Sie lag in seinem Schlafsack, und die Fernbedienung hatte Alan Rickman.
+kulisy-09|Welche Plage traf die Kinderdarsteller am Set?|Läuse|Windpocken|Gebrochene Beine|Eulenallergie|Es musste viel gekämmt werden.
+kulisy-10|Wie viele Ford Anglia gingen beim Dreh der Szene mit der Peitschenden Weide ungefähr zu Bruch?|=|Die Weide schlug wirklich zu, hydraulisch angetrieben.
+kulisy-11|Wie heißt das Designer-Duo, das den „Tagespropheten“ und die Karte des Rumtreibers schuf?|=|Das sind Miraphora Mina und Eduardo Lima.
+kulisy-12|Wer entwarf die Kulissen aller acht Filme?|=|Mit jedem neuen Band baute er Hogwarts weiter aus.
+kulisy-13|Wer ist David Holmes, die Hauptfigur des Films „The Boy Who Lived“?|Radcliffes Stuntdouble|Radcliffes Bruder|Ein Cutter|Ein Kameramann|Er hatte am Set einen schweren Unfall und sitzt im Rollstuhl.
+kulisy-14|Was machten die jungen Schauspieler zwischen den Aufnahmen?|Sie hatten ganz normalen Unterricht|Sie nähten Kostüme|Sie trainierten Eulen|Sie schrieben das Drehbuch|Im Studio gab es eine echte Schule mit Lehrern.
+kulisy-15|Wie lang war der Aufsatz über ihre Figur, den Emma Watson Cuarón gab?|16 Seiten|Eine Seite|Drei Wörter|100 Seiten|Radcliffe gab eine Seite ab und Grint gar nichts, denn „Ron hätte das auch nicht gemacht“.
+kulisy-16|Warum wurde der Epilog der „Heiligtümer des Todes“ zweimal gedreht?|Das Make-up, das die Darsteller älter machte, überzeugte nicht|Die Bänder gingen verloren|Es regnete|Die Schauspieler wurden ausgetauscht|Die letzten Aufnahmen entstanden im Dezember 2010.
+kulisy-17|Das Essen auf den Tischen der Großen Halle war im ersten Film echt.|Unter den Scheinwerfern fing es schnell an zu riechen.
+kulisy-18|Die Filme wurden vor allem in Hollywood gedreht.|In den Leavesden Studios bei London, einer ehemaligen Flugzeugfabrik.
+kulisy-19|Emma Watson trug den ganzen ersten Film über falsche Zähne.|Sie trug sie nur einmal, weil sie damit kaum sprechen konnte.
+kulisy-20|Die Hogwarts-Briefe, die ins Haus der Dursleys flogen, waren wirklich auf Papier gedruckt.|Sie waren dünn und leicht, damit sie gut flatterten.
+plenery-01|An welchem Londoner Bahnhof steckt ein Gepäckwagen in der Wand?|=|Die Schlange fürs Foto ist manchmal länger als die für den Zug.
+plenery-02|Wie heißt das Viadukt, über das der Hogwarts-Express im Film fährt?|=|Es liegt in Schottland und hat 21 Bögen.
+plenery-03|An welchem Schloss wurde die erste Flugstunde gedreht?|Alnwick|Windsor|Edinburgh|Marienburg|Heute kann man sich dort zum Besentraining anmelden.
+plenery-04|Welches College lieh die Treppe, auf der McGonagall die Erstklässler begrüßt?|Christ Church in Oxford|King’s College in Cambridge|Eton|Die Universität Edinburgh|Der Speisesaal des Colleges war Vorbild für die Große Halle.
+plenery-05|Welche Kathedrale spielte die Korridore von Hogwarts?|Die von Gloucester|Die von Westminster|Die von York|Die von Canterbury|Moderne Schlösser und Schalter wurden vor der Kamera versteckt.
+plenery-06|Welches Londoner Gebäude spielte Gringotts von innen?|Australia House|Bank of England|Das Rathaus|British Museum|Es ist der Sitz der diplomatischen Vertretung Australiens.
+plenery-07|Welcher Londoner Markt spielte die Umgebung des Tropfenden Kessels?|=|Der Eingang zum Pub war in der Bull’s Head Passage.
+plenery-08|Welche Brücke zerstören die Todesser am Anfang des sechsten Films?|=|Im Buch heißt die Brücke anders und ist erfunden.
+plenery-09|Welcher englische Bahnhof spielte im ersten Film Hogsmeade?|=|Er liegt an einer Museumsbahn in Yorkshire.
+plenery-10|Wo wurden Dobbys Grab und Shell Cottage gedreht?|Am Strand Freshwater West in Wales|In Cornwall|In Brighton|Auf den Hebriden|Fans legen dort Steinchen ab, früher auch Socken.
+plenery-11|Wo wurde die Szene gedreht, in der Harry mit der Schlange spricht?|Im Zoo von London|In Chester|In einem Studio in Los Angeles|In Edinburgh|Im Buch ist die Schlange eine Boa, im Film war es ein Tigerpython.
+plenery-12|Welche Bibliothek spielte die Bibliothek von Hogwarts?|Die Bodleian in Oxford|Die British Library in London|Die Jagiellonische in Krakau|Die des Trinity College in Dublin|Seit Jahrhunderten wird dort kein Buch ausgeliehen, nicht einmal an Könige.
+plenery-13|Welches Dorf „spielte“ Godric’s Hollow?|=|Dort stehen schiefe Häuser aus dem Mittelalter.
+plenery-14|Wie heißt die Lok, die den Hogwarts-Express spielt?|=|Man kann sie im Studio bei London sehen.
+plenery-15|In welcher Stadt liegt das Grab von Thomas Riddell, das Fans anzieht?|In Edinburgh|In London|In Dublin|In Porto|Auf dem Friedhof Greyfriars, nahe den Cafés, in denen die Autorin schrieb.
+plenery-16|Das Haus der Dursleys im ersten Film war ein echtes Haus in Berkshire.|Für die weiteren Teile baute man die Siedlung im Studio nach.
+plenery-17|Die Buchhandlung Lello in Porto war das Vorbild für Hogwarts.|Rowling bestritt das: Sie lebte in Porto, war aber nie darin.
+plenery-18|Am Bahnhof King’s Cross wurde Gleis 9¾ zwischen den Gleisen 4 und 5 gedreht.|Die Gleise 9 und 10 sahen zu gewöhnlich aus.
+plenery-19|Die Außenaufnahmen des Bahnhofs im zweiten Teil zeigen den Nachbarn St Pancras.|Er sieht einfach märchenhafter aus.
+plenery-20|Hogwarts gibt es wirklich, und man kann es in Schottland besichtigen.|Das Schloss ist aus vielen Orten, einem Modell und dem Computer zusammengesetzt.
+rowling-01|Wer hat die Harry-Potter-Bücher geschrieben?|=|Joanne Rowling. Freunde nennen sie Jo.
+rowling-02|Wo kam Rowling die Idee zu Harry?|In einem verspäteten Zug|Am Strand|In der Schule|Im Flugzeug|Das war 1990, und der Zug aus Manchester hatte vier Stunden Verspätung.
+rowling-03|Wie viele Verlage lehnten das erste Buch ab?|Zwölf|Drei|Zwei|Fünfzig|Wahrscheinlich schlafen sie bis heute schlecht.
+rowling-04|In welcher Stadt beendete Rowling das erste Buch?|In Edinburgh|In Paris|In Porto|In Bristol|Sie schrieb in Cafés, zum Beispiel im Nicolson’s.
+rowling-05|Unter welchem Pseudonym schreibt Rowling Krimis?|Robert Galbraith|Newt Scamander|Agatha Lane|John Black|Die Hauptfigur ist der Detektiv Cormoran Strike.
+rowling-06|Woher kommt der Buchstabe K in J.K. Rowling?|Vom Vornamen ihrer Großmutter Kathleen|Vom Wort „Kreacher“|Von ihrem Mann|Von ihrem Mädchennamen|Einen zweiten Vornamen hatte sie nicht. Die Initialen schlug der Verlag vor.
+rowling-07|In welchem Land unterrichtete Rowling Englisch?|In Portugal|In Spanien|In Griechenland|In Polen|Dort schrieb sie die ersten Kapitel.
+rowling-08|Welche Verwandte überredete den Chef des Verlags Bloomsbury, das Buch herauszubringen?|Seine achtjährige Tochter|Seine Frau|Seine Schwiegermutter|Sein studierender Sohn|Sie las das erste Kapitel und verlangte das nächste.
+rowling-09|Wer war John Nettleship, der als Vorbild für Snape gilt?|Rowlings Chemielehrer|Der Rektor einer Universität|Ein Zahnarzt|Ein Tennistrainer|Er war ziemlich überrascht, als er davon erfuhr.
+rowling-10|Welche Figur ist laut der Autorin eine Karikatur von ihr selbst als Kind?|Hermine|Luna|Ginny|Die Maulende Myrte|Auch sie meldete sich ständig.
+rowling-11|In welcher Menschenrechtsorganisation arbeitete Rowling?|Bei Amnesty International|Bei Greenpeace|Bei UNICEF|Beim Roten Kreuz|Sie kümmerte sich um das französischsprachige Afrika.
+rowling-12|Wie heißt Rowlings Stiftung, die Kindern aus Waisenhäusern hilft?|=|Natürlich nach dem Zauber, der Licht gibt.
+rowling-13|In welchem Hotel beendete Rowling den siebten Band?|Im Balmoral in Edinburgh|Im Ritz in London|Im Plaza in New York|Im Savoy in London|Das Datum, den 11. Januar 2007, schrieb sie im Zimmer auf eine Marmorbüste.
+rowling-14|Welcher Roman für Erwachsene erschien nach Potter unter Rowlings eigenem Namen?|Ein plötzlicher Todesfall|Der Ruf des Kuckucks|Die Rebellin|Biss zum Morgengrauen|Er handelt von Wahlen in einer Kleinstadt und kommt ganz ohne Magie aus.
+rowling-15|Wie heißt Rowlings Märchen, das Kinder illustriert haben?|Der Ickabog|Der Grüffelo|Ein Drachenmärchen|Coraline|Es erschien 2020 während der Pandemie im Internet.
+rowling-16|Welches Auto fuhr Rowlings Schulfreund Sean Harris?|Einen türkisfarbenen Ford Anglia|Einen roten Mini|Einen gelben Käfer|Ein schwarzes Taxi|So kam das Auto der Weasleys ins Buch.
+rowling-17|Das erste Buch erschien 1997.|Genau am 26. Juni, im Verlag Bloomsbury.
+rowling-18|Nach der Schule kam Rowling nach Oxford und machte einen Abschluss in Physik.|Oxford lehnte sie ab. Sie studierte Französisch und Altphilologie in Exeter.
+rowling-19|Rowlings Eltern lernten sich in einem Zug kennen, der von King’s Cross abfuhr.|Kein Wunder, dass der Hogwarts-Express genau dort startet.
+rowling-20|Rowling schrieb ihre erste Geschichte mit sechs Jahren.|Sie handelte von einem Kaninchen, das Masern bekam.
+ksiazki-i-przeklady-01|Wie viele Bände hat die Hauptreihe?|Sieben|Fünf|Acht|Neun|Die Sieben ist die magischste Zahl.
+ksiazki-i-przeklady-02|Wer übersetzte die Reihe ins Polnische?|=|Er erfand viele beliebte polnische Namen, zum Beispiel Zgredek für Dobby.
+ksiazki-i-przeklady-03|Welcher polnische Verlag bringt Harry Potter heraus?|=|Ein Verlag aus Posen.
+ksiazki-i-przeklady-04|In welchem Jahr erschien das erste Buch auf Polnisch?|=|Drei Jahre nach der britischen Premiere.
+ksiazki-i-przeklady-05|In wie viele Sprachen wurde die Reihe ungefähr übersetzt?|In über 80|In 12|In etwa 30|In über 300|Es gibt sogar Fassungen auf Latein und Altgriechisch.
+ksiazki-i-przeklady-06|Wie viele Exemplare wurden weltweit ungefähr verkauft?|Über 600 Millionen|50 Millionen|6 Milliarden|10 Millionen|Es ist die meistverkaufte Buchreihe der Geschichte.
+ksiazki-i-przeklady-07|Wie viele Exemplare der ersten Auflage hatten einen festen Einband?|Etwa 500|Etwa 50.000|10|Eine Million|Viele gingen an Bibliotheken, darum sind erhaltene Exemplare unbezahlbar.
+ksiazki-i-przeklady-08|Für wie viel wurde 2021 eine Erstausgabe des ersten Bandes verkauft?|Für über 470.000 Dollar|Für 5000 Dollar|Für 20 Millionen Dollar|Für 300 Dollar|Ein Rekord für einen modernen Roman. Schau lieber mal auf dem Dachboden nach.
+ksiazki-i-przeklady-09|Wer malte das Titelbild der ersten britischen Ausgabe?|=|Das Original-Aquarell wurde 2024 für 1,9 Millionen Dollar verkauft.
+ksiazki-i-przeklady-10|Wer schuf die illustrierten Ausgaben mit den malerischen Bildern?|=|Er illustrierte die ersten fünf Bände, den letzten mit Hilfe von Neil Packer.
+ksiazki-i-przeklady-11|Wie heißt Hogwarts in der französischen Übersetzung?|Poudlard|Beauxbâtons|Pigbois|Château Magique|Das heißt ungefähr so viel wie Specklaus.
+ksiazki-i-przeklady-12|Wie lautet Tom Riddles zweiter Vorname in der französischen Fassung?|=|„Tom Elvis Jedusor“ ist ein Anagramm von „Je suis Voldemort“.
+ksiazki-i-przeklady-13|Wer las die ersten polnischen Hörbücher der Reihe?|=|Für viele in Polen ist dieser Schauspieler die wahre Stimme von Hogwarts.
+ksiazki-i-przeklady-14|Unter welchem Titel erschien das erste Buch in den USA?|=|Der Verlag fürchtete, das Wort „Philosoph“ würde Kinder abschrecken.
+ksiazki-i-przeklady-15|Wer spricht Dumbledore in den neuen Hörbüchern mit großer Besetzung?|=|Die Reihe startete im November 2025 mit über 200 Schauspielern.
+ksiazki-i-przeklady-16|Wie viele Exemplare der „Heiligtümer des Todes“ wurden am ersten Tag in den USA und Großbritannien verkauft?|Etwa 11 Millionen|Etwa 100.000|Etwa eine Million|Etwa 100 Millionen|Vor den Buchläden standen nachts Schlangen von Menschen in Umhängen.
+ksiazki-i-przeklady-17|Die englischen Hörbücher las in Großbritannien Stephen Fry.|In den USA war es Jim Dale, der über 100 Stimmen erfand.
+ksiazki-i-przeklady-18|Die polnische Übersetzung der Reihe machten sieben verschiedene Übersetzer.|Die ganze Hauptreihe übersetzte Andrzej Polkowski.
+ksiazki-i-przeklady-19|Das kürzeste Buch der Reihe ist das erste.|„Der Stein der Weisen“ hat 17 Kapitel.
+ksiazki-i-przeklady-20|In der ersten Auflage steht der Zauberstab aus Versehen zweimal auf der Schuleinkaufsliste.|Heute ist dieser Fehler ein Merkmal wertvoller Exemplare.
+fantastyczne-zwierzeta-01|Wer ist die Hauptfigur in „Phantastische Tierwesen“?|Newt Scamander|Albus Dumbledore|Jacob Kowalski|Rubeus Hagrid|Der Autor des Lehrbuchs, das Harry in der Schule hatte.
+fantastyczne-zwierzeta-02|Wer spielte Newt Scamander?|=|Vorher hatte er für die Rolle des Stephen Hawking einen Oscar bekommen.
+fantastyczne-zwierzeta-03|In welcher Stadt spielt der erste Film über Newt?|In New York|In London|In Paris|In Chicago|Es ist das Jahr 1926.
+fantastyczne-zwierzeta-04|Wohin reist Newt in „Grindelwalds Verbrechen“?|Nach Paris|Nach Rom|Nach Berlin|Nach Rio de Janeiro|Dort sucht Newt Credence und Tina.
+fantastyczne-zwierzeta-05|Was möchte Jacob Kowalski werden?|Bäcker|Auror|Boxer|Bankier|Er träumte von Krapfen nach dem Rezept seiner polnischen Großmutter.
+fantastyczne-zwierzeta-06|Wie heißt das amerikanische Gegenstück zum Zaubereiministerium?|MACUSA|FBI|Zaubergamot|Hogsmeade|Das ist der Magische Kongress der Vereinigten Staaten von Amerika.
+fantastyczne-zwierzeta-07|Wie nennen amerikanische Zauberer einen Menschen ohne Magie?|No-Maj|Muggel|Squib|Einfaltspinsel|Das ist kurz für „no magic“.
+fantastyczne-zwierzeta-08|Wer spielte Dumbledore in „Phantastische Tierwesen“?|=|Dort unterrichtet Dumbledore noch Verteidigung gegen die dunklen Künste.
+fantastyczne-zwierzeta-09|Wer spielte Grindelwald im dritten Film?|=|Er war schon der dritte in der Rolle, nach Farrell und Depp.
+fantastyczne-zwierzeta-10|Warum konnte Dumbledore nicht gegen Grindelwald kämpfen?|Ein Blutpakt verband sie|Er hatte Angst vor Drachen|Er hatte keinen Zauberstab|Er hatte es seiner Mutter versprochen|Sie schlossen ihn als junge, ineinander verliebte Träumer.
+fantastyczne-zwierzeta-11|Wer ist Queenie Goldstein?|Eine Legilimentikerin, die Gedanken liest|Die Zaubereiministerin|Eine Drachenzüchterin|Eine Schülerin von Hogwarts|Sie verliebte sich in einen No-Maj, obwohl das Gesetz es verbot.
+fantastyczne-zwierzeta-12|Was entwischt Newt am Anfang des ersten Films in einer Bank?|Ein Niffler|Ein Drache|Ein Zouwu|Ein Hippogreif|Eine Bank voller Gold ist das Paradies für einen Niffler.
+fantastyczne-zwierzeta-13|Wofür bekam der erste Film einen Oscar?|Für die Kostüme|Für die Musik|Für die Effekte|Für das Drehbuch|Der erste und einzige Oscar für dieses ganze Filmuniversum. Die Kostüme entwarf Colleen Atwood.
+fantastyczne-zwierzeta-14|Was war Nagini früher, laut dem zweiten Film?|Eine Frau, auf der ein Fluch lag|Die Königin der Schlangen|Voldemorts Schwester|Ein Drache|Mit der Zeit verwandelte der Fluch sie für immer in eine Schlange.
+fantastyczne-zwierzeta-15|Wie viele „Phantastische Tierwesen“-Filme gibt es?|Drei|Zwei|Fünf|Sieben|Geplant waren fünf, aber nach dem dritten war Schluss.
+fantastyczne-zwierzeta-16|Wie heißt die amerikanische Zauberschule der Goldstein-Schwestern?|=|Sie steht auf dem Mount Greylock und hat ebenfalls vier Häuser.
+fantastyczne-zwierzeta-17|Die Filme spielen viele Jahre vor Harrys Geburt.|Es beginnt 1926.
+fantastyczne-zwierzeta-18|Newt Scamander heiratete Tina Goldstein.|Ihr Enkel Rolf wurde der Mann von Luna Lovegood.
+fantastyczne-zwierzeta-19|„Phantastische Tierwesen“ beruht auf einem Roman über Newts Abenteuer.|Das Buch ist ein Lehrbuch über Geschöpfe, und die Abenteuer wurden direkt fürs Kino geschrieben.
+fantastyczne-zwierzeta-20|Das Finale des dritten Films spielt in Bhutan.|Dort soll der Qilin den neuen Anführer der Zauberer zeigen.
+przeklete-dziecko-01|Was ist „Harry Potter und das verwunschene Kind“?|Ein Theaterstück|Der achte Roman|Ein Brettspiel|Ein Eismusical|Im Buchladen bekommt man das Skript, keinen Roman.
+przeklete-dziecko-02|Wer ist neben Harry die Hauptfigur des Stücks?|Sein Sohn Albus|Seine Tochter Lily|Rons Sohn Hugo|Teddy Lupin|Albus Severus Potter hat einen schweren Nachnamen und noch schwerere Vornamen.
+przeklete-dziecko-03|Wer wird Albus’ bester Freund?|=|Dracos Sohn ist ein Bücherwurm und ein Meister des trockenen Humors.
+przeklete-dziecko-04|In welches Haus kommt Albus?|Nach Slytherin|Nach Gryffindor|Nach Ravenclaw|Nach Hufflepuff|Sein Vater hatte ihm am Bahnsteig gesagt, dass man davor keine Angst haben muss.
+przeklete-dziecko-05|Was stehlen die Jungen, um die Vergangenheit zu ändern?|Einen Zeitumkehrer|Den Elderstab|Ein Denkarium|Die Karte des Rumtreibers|Die meisten Zeitumkehrer gingen im fünften Band kaputt, aber nicht alle.
+przeklete-dziecko-06|Wen wollen Albus und Scorpius retten?|Cedric Diggory|Sirius Black|Fred Weasley|Dumbledore|Darum bittet der alte, kranke Amos Diggory.
+przeklete-dziecko-07|Wer ist Delphi in Wirklichkeit?|Voldemorts Tochter|Cedrics Schwester|Slughorns Enkelin|Eine Aurorin|Ihre Mutter ist Bellatrix Lestrange.
+przeklete-dziecko-08|In welchem Londoner Theater läuft das Stück?|=|Die Premiere war im Sommer 2016.
+przeklete-dziecko-09|Wie viele Olivier Awards gewann das Stück 2017?|Neun|Zwei|Einen|Zwanzig|Ein Rekord in der Geschichte dieser Preise.
+przeklete-dziecko-10|Wer aus der Filmbesetzung kehrte am Broadway in seine Rolle zurück?|=|Seit November 2025 ist er wieder Draco, diesmal erwachsen.
+przeklete-dziecko-11|Worum wird das Publikum nach der Vorstellung gebeten?|Die Handlung geheim zu halten|Eine Kritik aufzunehmen|Den Umhang zurückzugeben|Eine Stunde zu schweigen|Das Motto der Aktion lautet #KeepTheSecrets.
+przeklete-dziecko-12|Wer schrieb den Text des Stücks?|Jack Thorne|Tom Stoppard|J.K. Rowling allein|Steve Kloves|Die Geschichte dachte er sich mit Rowling und John Tiffany aus.
+przeklete-dziecko-13|Was änderte sich im Herbst 2026 an der Londoner Aufführung?|Aus zwei Teilen wurde einer|Es kamen Lieder dazu|Sie zog in ein Kino um|Die Handlung spielt nun in Polen|Früher musste man zweimal kommen oder den ganzen Tag im Theater verbringen.
+przeklete-dziecko-14|Welche Schauspielerin war auf der Bühne die erste erwachsene Hermine?|=|Für die Rolle bekam sie einen Olivier Award.
+przeklete-dziecko-15|Wer verkauft im Zug Süßigkeiten und ist in Wahrheit sehr gefährlich?|Die Hexe mit dem Imbisswagen|Madame Maxime|Madam Pomfrey|Stan Shunpike|Ihre Kürbispasteten können explodieren.
+przeklete-dziecko-16|Welches Amt hat Hermine im Stück?|Zaubereiministerin|Schulleiterin von Hogwarts|Bibliothekarin|Heilerin|Harry arbeitet unter ihr.
+przeklete-dziecko-17|Die Handlung beginnt dort, wo der Epilog des siebten Bandes endet.|Auf Gleis 9¾, neunzehn Jahre nach der Schlacht.
+przeklete-dziecko-18|In der Aufführung gibt es keine Illusionen, nur Film.|Live-Illusionen sind ihr Markenzeichen. Die Zuschauer streiten bis heute, wie sie funktionieren.
+przeklete-dziecko-19|In Hamburg wurde das Stück auf Deutsch gespielt.|Das war die erste Fassung in einer anderen Sprache als Englisch.
+przeklete-dziecko-20|Im Stück wurde Ron Lehrer für Zaubertränke.|Er führt mit George den Scherzartikelladen.
+serial-01|Welcher Sender steht hinter der neuen Harry-Potter-Serie?|=|Derselbe Sender machte „Game of Thrones“.
+serial-02|Wann hatte die HBO-Serie Premiere?|An Weihnachten 2026|An Halloween 2025|Am 1. September 2024|An Neujahr 2022|Die ersten zwei Folgen erschienen am 25. Dezember.
+serial-03|Wer spielt Harry in der Serie?|=|Er wurde unter Zehntausenden Kindern ausgewählt.
+serial-04|Wer spielt Hermine in der Serie?|=|Auf der Bühne war sie schon im Musical „Matilda“ zu sehen.
+serial-05|Wer spielt Ron in der Serie?|=|Vorher sah man ihn in einer Kartoffelwerbung.
+serial-06|Wer spielt Dumbledore in der Serie?|=|Ein Amerikaner, das ist in einer britischen Besetzung selten.
+serial-07|Wer spielt Hagrid in der Serie?|=|Bekannt aus der Komödie „Shaun of the Dead“.
+serial-08|Wer spielt Snape in der Serie?|=|Vorher war er unter anderem in „Gangs of London“ zu sehen.
+serial-09|Wer spielt Professor McGonagall in der Serie?|=|Sie hat zwei Oscar-Nominierungen.
+serial-10|Welcher Schauspieler aus den Filmen kehrte in der Serie in dieselbe Rolle zurück?|=|Er ist wieder Professor Flitwick.
+serial-11|Wie viele Folgen hat die erste Staffel der HBO-Serie?|Acht|Sechs|Zehn|Zwölf|Die letzte ist für Anfang Februar 2027 geplant.
+serial-12|Welchen Band erzählt die erste Staffel?|Der Stein der Weisen|Die Kammer des Schreckens|Die ganze Reihe|Die Geschichte von Harrys Eltern|Die zweite Staffel soll „Die Kammer des Schreckens“ erzählen.
+serial-13|Wer ist Hauptautorin und Showrunnerin der Serie?|=|Vorher arbeitete sie an „Succession“.
+serial-14|Wie viele junge Schauspieler bewarben sich ungefähr um die Hauptrollen?|40.000|400|5000|2 Millionen|Gesucht wurden Kinder aus Großbritannien und Irland.
+serial-15|Wer ist für die Musik der Serie verantwortlich?|=|Zusammen mit seinem Team Bleeding Fingers.
+serial-16|Wer spricht Harry in der polnischen Fassung der Serie?|=|Peralta spricht Ron.
+serial-17|Die Serie wurde im selben Studio gedreht wie die Filme.|In Leavesden, wo man ein neues Hogwarts von Grund auf baute.
+serial-18|Ron wird in der Serie vom selben Schauspieler gespielt wie in den Filmen.|Rupert Grint ist schon über 35. Als Erstklässler hätte er es schwer.
+serial-19|Die Darstellerin der Ginny wechselt in der zweiten Staffel.|Bonnie Hill übernimmt von Gracie Cochrane.
+serial-20|Die Serie spielt in der Gegenwart, mit Smartphones.|Sie spielt Anfang der Neunzigerjahre, genau wie die Bücher.
+powrot-do-hogwartu-01|Welches Jubiläum des ersten Films feierte „Rückkehr nach Hogwarts“?|Das 20.|Das 10.|Das 15.|Das 30.|Harry, Ron und Hermine saßen wieder zusammen im Gemeinschaftsraum.
+powrot-do-hogwartu-02|Wann wurde „Rückkehr nach Hogwarts“ gezeigt?|Am 1. Januar 2022|Am 31. Juli 2020|Am 25. Dezember 2026|Am 1. September 2017|Das ideale Programm für das Sofa an Neujahr.
+powrot-do-hogwartu-03|Wer sagte in der Sendung: „Ich werde leider nicht mehr da sein, aber Hagrid schon“?|=|Er starb wenige Monate später, im Oktober 2022.
+powrot-do-hogwartu-04|In wen war die junge Emma Watson bei den Dreharbeiten verknallt?|In Tom Felton|In Rupert Grint|In Robert Pattinson|In Daniel Radcliffe|Beide haben davon erzählt. Sie blieben Freunde.
+powrot-do-hogwartu-05|Welche Fotoverwechslung passierte den Machern der Sendung?|Sie zeigten Emma Roberts statt Watson|Sie verwechselten Hogwarts mit der Marienburg|Sie zeigten eine Katze statt einer Eule|Sie beschrifteten Snape als Sirius|Auch die Phelps-Zwillinge waren vertauscht beschriftet. Es wurde schnell korrigiert.
+powrot-do-hogwartu-06|Vor welchem Film überlegte Emma Watson, die Reihe zu verlassen?|Vor „Der Orden des Phönix“|Vor „Die Kammer des Schreckens“|Vor „Der Stein der Weisen“|Vor dem letzten|Der Ruhm wurde ihr zu viel. Rupert Grint hatte ähnliche Zweifel.
+powrot-do-hogwartu-07|Wer moderierte das Fernsehquiz „Hogwarts Tournament of Houses“?|=|2021 kämpften die vier Häuser um den Pokal.
+powrot-do-hogwartu-08|Welches Haus gewann das „Hogwarts Tournament of Houses“?|=|Darauf hatten die Hufflepuffs jahrelang gewartet.
+powrot-do-hogwartu-09|Wer moderierte den Backwettbewerb „Wizards of Baking“?|Die Phelps-Zwillinge|Daniel Radcliffe|Gordon Ramsay|Bonnie Wright|Gebacken wurde in den echten Filmkulissen.
+powrot-do-hogwartu-10|Welchen Titel trägt Tom Feltons Autobiografie?|Jenseits der Magie|Immer Slytherin|Mein Besen und ich|Dracos Leben|Er schreibt darin über Streiche und über schwere Zeiten.
+powrot-do-hogwartu-11|Welchen Theaterpreis bekam Daniel Radcliffe 2024?|Den Tony|Den Oscar|Den Grammy|Den Emmy|Für seine Rolle im Musical „Merrily We Roll Along“.
+powrot-do-hogwartu-12|Wessen Tagebücher erschienen 2022, nach seinem Tod?|Die von Alan Rickman|Die von Richard Harris|Die von Maggie Smith|Die von John Hurt|Darin erklärte er unter anderem, warum er die Rolle des Snape nicht aufgab.
+powrot-do-hogwartu-13|Was machen Fans am 1. September am Bahnhof King’s Cross?|Sie zählen bis zur Abfahrt um 11:00 Uhr herunter|Sie verteilen Eulen|Sie streichen Bahnsteige|Sie spielen Schach|Das ist das Fest „Back to Hogwarts“.
+powrot-do-hogwartu-14|Welcher Dokumentarfilm über Radcliffes Stuntdouble kam 2023 heraus?|„The Boy Who Lived“|„Sturz vom Besen“|„Harrys anderes Gesicht“|„Der Stuntman“|Der Produzent war Radcliffe.
+powrot-do-hogwartu-15|Was macht das Orchester bei „Harry Potter in Concert“?|Es spielt die Filmmusik live|Es singt Zaubersprüche|Es tanzt in Kostümen|Es bringt dem Publikum Dirigieren bei|Der Film läuft auf einer großen Leinwand, und die Dialoge sind zu hören.
+powrot-do-hogwartu-16|Wie heißt die achtteilige Reihe über die Entstehung der HBO-Serie?|=|Davor kam im April 2026 der Film „Finding Harry“ heraus.
+powrot-do-hogwartu-17|In „Rückkehr nach Hogwarts“ ist J.K. Rowling nur in Archivaufnahmen zu sehen.|Insgesamt weniger als eine halbe Minute.
+powrot-do-hogwartu-18|„Rückkehr nach Hogwarts“ wurde in Los Angeles gedreht.|Es entstand in den Originalkulissen bei London.
+powrot-do-hogwartu-19|Maggie Smith und Michael Gambon starben, nachdem die Jubiläumssendung gelaufen war.|Gambon starb 2023 und Smith 2024.
+powrot-do-hogwartu-20|Radcliffe schrieb seinem jungen Nachfolger in der Serie einen Brief.|Er wünschte ihm, dass er noch mehr Spaß hat als er selbst.
+dodatki-i-gry-01|Welche Märchensammlung vermachte Dumbledore Hermine im Testament?|Die Märchen von Beedle dem Barden|Die Märchen von Oma Weasley|Die Legenden von Merlin|Geschichten aus Godric’s Hollow|Sie erschien wirklich, im Jahr 2008.
+dodatki-i-gry-02|Wie viele Brüder begegneten in Beedles bekanntestem Märchen dem Tod?|Drei|Zwei|Sieben|Vier|Es waren die Brüder Peverell, die Besitzer der Heiligtümer.
+dodatki-i-gry-03|Wie viele handgeschriebene Exemplare der „Märchen“ machte Rowling?|Sieben|Hundert|Eins|Dreizehn|Eines wurde bei einer Wohltätigkeitsauktion für fast 2 Millionen Pfund verkauft.
+dodatki-i-gry-04|Wer ist der erfundene Autor von „Quidditch im Wandel der Zeiten“?|Kennilworthy Whisp|Newt Scamander|Bathilda Bagshot|Gilderoy Lockhart|Hermine lieh sich ein Exemplar aus der Schulbibliothek.
+dodatki-i-gry-05|Wohin floss der Erlös der Bücher „Phantastische Tierwesen“ und „Quidditch im Wandel der Zeiten“?|An wohltätige Zwecke|In den Bau eines Schlosses|In eine neue Serie|In den Eulenschutz|Die Büchlein erschienen 2001 für Comic Relief.
+dodatki-i-gry-06|In welchem Jahrzehnt spielt „Hogwarts Legacy“?|In den 1890er-Jahren|In den 1990er-Jahren|In den 1920er-Jahren|Im Mittelalter|Das ist hundert Jahre vor Harry.
+dodatki-i-gry-07|Wer ist in „Hogwarts Legacy“ Schulleiter?|=|Der unbeliebteste Schulleiter in der Geschichte der Schule.
+dodatki-i-gry-08|In welchem Jahr erschien das Spiel „Hogwarts Legacy“?|=|Bis Ende 2025 wurde es 40 Millionen Mal verkauft.
+dodatki-i-gry-09|Welche große Attraktion von Hogwarts fehlt in „Hogwarts Legacy“?|Quidditch-Spiele|Kerker|Hogsmeade|Besen|Der Schulleiter sagte die Saison nach einem Unfall ab. Quidditch bekam später ein eigenes Spiel.
+dodatki-i-gry-10|In welchem Spiel kann man nur Besen-Matches spielen?|Harry Potter: Quidditch Champions|Hogwarts Mystery|Wizards Unite|LEGO Harry Potter|Es erschien im September 2024.
+dodatki-i-gry-11|Welches Studio machte „Wizards Unite“, ein Spiel für draußen?|=|Das sind die Macher von „Pokémon Go“. Das Spiel wurde 2022 abgeschaltet.
+dodatki-i-gry-12|Wie viele Teile hat das große LEGO-Hogwarts von 2018 ungefähr?|Etwa 6000|Etwa 500|Etwa 50.000|Etwa 1500|Genau 6020. Die Figuren sind winzig klein.
+dodatki-i-gry-13|Welche Website von Rowling teilte Fans in Häuser ein?|Pottermore|Hogwarts Online|MuggleBook|Hat.net|Später löste harrypotter.com sie ab.
+dodatki-i-gry-14|Was verriet ein besonderer Test auf dieser Seite außer dem Haus?|Den Patronus|Das Todesdatum|Den Zaubertrank|Den Drachen|Viele Leute bekamen etwas wenig Kämpferisches, zum Beispiel einen Maulwurf.
+dodatki-i-gry-15|Wie heißt die japanische Zauberschule, in der die Umhänge die Farbe wechseln?|=|Je mehr man weiß, desto goldener werden sie.
+dodatki-i-gry-16|Wo liegt die Zauberschule Castelobruxo?|In Brasilien|In Portugal|In Russland|In Italien|Sie ist im Dschungel versteckt, und ihre Schüler glänzen in Kräuterkunde.
+dodatki-i-gry-17|In „Hogwarts Legacy“ kommt man gleich in die fünfte Klasse.|Die Spielfigur entwickelt außerdem eine seltene Gabe für uralte Magie.
+dodatki-i-gry-18|Die ersten LEGO-Sets zu Harry Potter kamen erst nach dem letzten Film heraus.|In den Läden waren sie schon 2001.
+dodatki-i-gry-19|Hermine Granger übersetzte „Die Märchen von Beedle dem Barden“ aus den Runen.|So steht es zumindest auf der Titelseite.
+dodatki-i-gry-20|Es gibt in diesem Universum nur drei Zauberschulen.|Rowling beschrieb auch Ilvermorny, Uagadou, Mahoutokoro und Castelobruxo, und insgesamt sind es elf.
+parki-01|In welcher Stadt der USA entstand der erste Park mit Hogwarts?|In Orlando|In Las Vegas|In New York|In Los Angeles|Er öffnete am 18. Juni 2010.
+parki-02|Welche Firma betreibt die Harry-Potter-Parks?|=|Mit Disney gab es auch Gespräche, aber daraus wurde nichts.
+parki-03|Wie heißt der Harry-Potter-Bereich in diesen Parks?|=|Magic Kingdom ist ein Park von Disney.
+parki-04|In welcher japanischen Stadt steht ein Hogwarts?|In Osaka|In Kyoto|In Sapporo|In Hiroshima|Es gibt dort sogar einen See, in dem sich das Schloss spiegelt.
+parki-05|Was fährt in Orlando zwischen den beiden Parks?|Der Hogwarts-Express|Der Fahrende Ritter|Ein Ford Anglia|Die Gringotts-U-Bahn|Die Aussicht aus dem Fenster ist in jeder Richtung anders.
+parki-06|Wer sitzt in Orlando auf dem Dach von Gringotts und speit Feuer?|Ein Drache|Ein Phönix|Ein Wasserspeier|Ein Dementor|Die Flamme spürt man wirklich im Gesicht.
+parki-07|Welche Achterbahn fährt die Gäste auf Hagrids Motorrad?|=|Man sitzt auf dem Motorrad oder im Beiwagen. Unterwegs wartet Fluffy.
+parki-08|Wie heißt der neue Park in Orlando mit dem Zaubereiministerium?|=|Er öffnete am 22. Mai 2025.
+parki-09|Welche Stadt der 1920er-Jahre wurde im Epic Universe nachgebaut?|Paris|New York|London|Berlin|Das Métro-Floo bringt die Gäste ins Ministerium in London.
+parki-10|Wer steht in der Attraktion „Battle at the Ministry“ vor Gericht?|Dolores Umbridge|Lucius Malfoy|Rita Kimmkorn|Voldemort|Natürlich versucht sie zu fliehen.
+parki-11|Welches Getränk aus den Büchern wurde in den Parks zum Hit?|Butterbier|Kürbissaft|Feuerwhisky|Glückstrank|Es ist alkoholfrei. Es gibt auch eine gefrorene und eine heiße Version.
+parki-12|Was machen die interaktiven Zauberstäbe in den Parks?|Sie lösen Effekte in den Schaufenstern aus|Sie öffnen Schließfächer|Sie bezahlen Rechnungen|Sie rufen das Personal|Eine Plakette im Boden zeigt, welche Bewegung man machen muss.
+parki-13|In welcher chinesischen Stadt öffnete 2021 ein Park mit Hogsmeade?|In Peking|In Hongkong|In Shanghai|In Guangzhou|Das ist Universal Studios Beijing.
+parki-14|Welche Attraktion im Schloss führt im Flug über Hogwarts?|=|Die Bänke bewegt ein Arm wie von einem Roboter aus der Autofabrik.
+parki-15|Welches Wetter herrscht auf den Dächern von Hogsmeade in Florida?|Es liegt immer Schnee|Es regnet immer|Es ist immer neblig|Es ist immer windig|Kunstschnee: Bei 35 Grad geht es nicht anders.
+parki-16|In welchem Jahr öffnete Hogsmeade in Hollywood?|=|Vorher gab es schon die Versionen in Florida und Japan.
+parki-17|Im Park in Orlando kann man die Winkelgasse betreten.|Der Eingang ist versteckt, genau wie im Buch.
+parki-18|Auch Disneyland Paris hat einen eigenen Hogwarts-Park.|Die Rechte für Parks kaufte Universal.
+parki-19|In den Läden der Parks sucht sich der Zauberstab in einer kleinen Show seinen Zauberer aus.|Ollivander wählt eine Person aus der Gruppe.
+parki-20|Das Studio bei London ist ein Freizeitpark mit Achterbahnen.|Es ist eine Ausstellung echter Kulissen, Kostüme und Requisiten.
+muzea-01|Was kann man in den Leavesden Studios bei London sehen?|Echte Filmkulissen|Nur Plakate|Ein Königsschloss|Einen Eulenzoo|Die Große Halle, die Winkelgasse und Hagrids Hütte stehen dort dauerhaft.
+muzea-02|In welchem Jahr öffnete das Studio bei London für Besucher?|=|Ein Jahr nach der Premiere des letzten Films.
+muzea-03|Was war in Leavesden vor dem Studio?|Ein Flugplatz und eine Flugzeugfabrik|Ein Schloss|Eine Zuckerfabrik|Ein Kloster|Im Krieg wurden dort Bomber und Jagdflugzeuge gebaut.
+muzea-04|Welcher Filmheld war vor Harry in Leavesden?|=|1994 wurde es für „GoldenEye“ zum Studio umgebaut.
+muzea-05|In welcher asiatischen Stadt öffnete 2023 ein zweites Studio?|In Tokio|In Shanghai|In Singapur|In Seoul|Es entstand auf dem Gelände des alten Vergnügungsparks Toshimaen.
+muzea-06|Wo soll 2027 ein weiteres Studio öffnen?|In Shanghai|In Warschau|In Paris|In Dubai|Es wird nach London und Tokio der dritte Ort dieser Art.
+muzea-07|Wo in Polen war 2025 „Harry Potter: The Exhibition“ zu sehen?|Alvernia Planet bei Krakau|Schloss Wawel|Marienburg|Spodek in Kattowitz|Die silbernen Kuppeln des früheren Studios sehen selbst aus wie Magie.
+muzea-08|Welche Bibliothek zeigte 2017 die Ausstellung „A History of Magic“?|Die British Library|Die Vatikanische Bibliothek|Die Nationalbibliothek in Warschau|Die Kongressbibliothek der USA|Neben echten Zauberbüchern hingen Skizzen von Rowling.
+muzea-09|Wessen echter Grabstein war in dieser Ausstellung?|Der von Nicolas Flamel|Der von Merlin|Der von Nostradamus|Der von Kopernikus|In Paris diente er eine Zeit lang als Hackbrett.
+muzea-10|Was ist heute im Haus von Nicolas Flamel in Paris?|Ein Restaurant|Ein Harry-Potter-Museum|Ein Hotel|Eine Bank|Es ist eines der ältesten Häuser der Stadt, aus dem Jahr 1407.
+muzea-11|Wo in London steht eine Harry-Statue auf einem Besen?|Am Leicester Square|Vor dem Buckingham-Palast|Auf der Tower Bridge|Im Hyde Park|Auf diesem Platz fanden die Filmpremieren statt.
+muzea-12|In welcher Stadt öffnete 2021 ein riesiger Harry-Potter-Laden?|In New York|In Tokio|In Berlin|In Sydney|Dort begrüßt einen der riesige Phönix Fawkes.
+muzea-13|Was kann man bei der Studio-Tour trinken?|Butterbier|Vielsaft-Trank|Feuerwhisky|Alraunensaft|Die Hälfte der Besucher geht mit einem Schaumbart hinaus.
+muzea-14|Welches Ausstellungsstück am Ende der Tour bei London ist das berühmteste?|Das Modell von Hogwarts|Harrys Besen|Voldemorts Thron|Hedwigs Käfig|Das Licht ringsum wechselt von Tag zu Nacht.
+muzea-15|Wie heißt die Londoner Galerie der Grafiker, die die Filmrequisiten gestalteten?|=|Dort sieht man den „Tagespropheten“ und die Steckbriefe aus der Nähe.
+muzea-16|Welcher Raum kam 2019 ins Studio dazu?|Die Bank Gringotts|Die Küche des Fuchsbaus|Askaban|Das Badezimmer der Vertrauensschüler|Mit Marmorsäulen und einem Drachen im Untergrund.
+muzea-17|Ein Rundgang durch das Studio dauert im Schnitt mehrere Stunden.|Die Veranstalter sprechen von etwa dreieinhalb Stunden.
+muzea-18|Im Studio steht die Lok, die in den Filmen benutzt wurde.|Samt Waggon und Gleis 9¾.
+muzea-19|Karten für das Studio bei London kann man immer an der Kasse kaufen.|Man muss vorher reservieren, oft viele Wochen im Voraus.
+muzea-20|„Harry Potter: The Exhibition“ ist eine Wanderausstellung.|Außer in Polen war sie unter anderem in Ungarn und Tschechien.

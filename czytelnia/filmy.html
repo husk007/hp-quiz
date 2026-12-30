@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Osiem filmów, czterech reżyserów, zero Oscarów | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Osiem filmów, czterech reżyserów, zero Oscarów</h1>
 <p class="lead">Jak książka z półki rzeczy mało ważnych stała się dziesięcioma latami kina.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#kto-usiadzie-na-krzesle">Kto usiądzie na krześle</a></li><li><a href="#osiem-nutek">Osiem nutek</a></li><li><a href="#liczby">Liczby</a></li><li><a href="#czego-zabraklo">Czego zabrakło</a></li><li><a href="#ktory-najlepszy">Który najlepszy</a></li></ol></details>
 <article>
@@ -36,7 +36,7 @@
 <p>Wybrano <b>Chrisa Columbusa</b>, twórcę „Kevina samego w domu”. Umiał pracować z dziećmi i rozumiał, że w domu mogą być pułapki. Zrobił dwa filmy ciepłe jak szalik.</p>
 <p><b>Alfonso Cuarón</b> nie czytał książek i chciał odmówić. Kolega reżyser Guillermo del Toro nazwał go za to bardzo brzydko i kazał iść do księgarni. Tak powstał „Więzień Azkabanu”, który wielu uważa za najładniejszy z całej serii.</p>
 <p><b>Mike Newell</b> nakręcił „Czarę Ognia” i był pierwszym Brytyjczykiem na tym krześle. <b>David Yates</b> przejął „Zakon Feniksa” i już nie oddał. Cztery filmy, a potem trzy kolejne o zwierzętach Newta.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Czy w którymś z filmów za kamerą stał Polak? Stał. „Zakon Feniksa” sfotografował Sławomir Idziak, ten od „Helikoptera w ogniu” i „Podwójnego życia Weroniki”.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Czy w którymś z filmów za kamerą stał Polak? Stał. „Zakon Feniksa” sfotografował Sławomir Idziak, ten od „Helikoptera w ogniu” i „Podwójnego życia Weroniki”.</p></aside>
 <h2 id="osiem-nutek">Osiem nutek</h2>
 <p>John Williams napisał motyw Hedwigi i od tamtej pory wystarczy kilka dźwięków czelesty, żeby człowiek w supermarkecie rozejrzał się za sową. Skomponował muzykę do trzech pierwszych części, dalej pisali ją inni, ale każdy wracał do tamtej melodii. Finał nagrano w Abbey Road, tam gdzie pracowali Beatlesi.</p>
 <h2 id="liczby">Liczby</h2>
@@ -46,7 +46,7 @@
 <h2 id="czego-zabraklo">Czego zabrakło</h2>
 <p>Irytka. Nakręcono go nawet, grał komik Rik Mayall. Podobno był tak śmieszny, że dzieci na planie nie mogły zachować powagi. Sceny wycięto, a aktor dowiedział się o tym, kiedy film był gotowy. Swoim dzieciom zdążył już powiedzieć, że w nim jest.</p>
 <p>J.K. Rowling zaproponowano, żeby zagrała Lily Potter, mamę Harry’ego. Odmówiła, bo uznała, że nie jest aktorką. Scenariusze do siedmiu z ośmiu filmów napisał Steve Kloves. Na pierwszym spotkaniu wyznał jej, że jego ulubioną postacią jest Hermiona. Podobno właśnie wtedy mu zaufała.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>W Ameryce pierwszy film nazywa się inaczej, więc każdą scenę, w której ktoś mówi „Kamień Filozoficzny”, kręcono podwójnie. Aktorzy powtarzali to samo zdanie z innym słowem, żeby nikt za oceanem nie przestraszył się filozofii.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>W Ameryce pierwszy film nazywa się inaczej, więc każdą scenę, w której ktoś mówi „Kamień Filozoficzny”, kręcono podwójnie. Aktorzy powtarzali to samo zdanie z innym słowem, żeby nikt za oceanem nie przestraszył się filozofii.</p></aside>
 <h2 id="ktory-najlepszy">Który najlepszy</h2>
 <p>O to rodziny kłócą się od lat i my nie pomożemy. Prosta metoda na dziś: niech każdy wskaże ulubiony, a potem włączcie ten, przy którym wszyscy najmniej jęczą. Zwykle wychodzi trójka.</p>
 </article>
@@ -54,6 +54,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="niebezpieczne.html"><small>Poprzedni</small>Pięć krzyżyków, czyli nie głaskać</a><a class="next" rel="next" href="ksiaze-polkrwi.html"><small>Następny</small>Podręcznik z dopiskami na marginesie</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/filmy.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/filmy.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/filmy.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/filmy.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/filmy.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

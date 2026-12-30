@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Biuro rzeczy znalezionych | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Biuro rzeczy znalezionych</h1>
 <p class="lead">Czyjaś peleryna, gwiżdżący fałszoskop i but, którego lepiej nie podnosić.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#pozycja-1-peleryna-srebrzysta-bez-metki">Pozycja 1: peleryna, srebrzysta, bez metki</a></li><li><a href="#pozycja-2-patyk-28-centymetrow">Pozycja 2: patyk, 28 centymetrów</a></li><li><a href="#pozycja-3-szklana-kulka-z-dymem">Pozycja 3: szklana kulka z dymem</a></li><li><a href="#pozycja-4-baczek-w-skarpetce-gwizdze">Pozycja 4: bączek w skarpetce, gwiżdże</a></li><li><a href="#pozycja-5-misa-z-mgla">Pozycja 5: misa z mgłą</a></li><li><a href="#pozycja-6-list-czerwony-rozgrzany">Pozycja 6: list, czerwony, rozgrzany</a></li><li><a href="#pozycja-7-klepsydra-na-lancuszku">Pozycja 7: klepsydra na łańcuszku</a></li><li><a href="#pozycja-8-torebka-z-koralikami">Pozycja 8: torebka z koralikami</a></li><li><a href="#nie-do-odbioru">Nie do odbioru</a></li></ol></details>
 <article>
@@ -40,7 +40,7 @@
 <p>Przypominajka. Robi się czerwona, gdy o czymś zapomnisz. Nie mówi, o czym. Neville patrzył na nią, wiedział, że zapomniał, i był w tym samym miejscu co przedtem, tylko bardziej zdenerwowany. Kalendarz w telefonie jest od niej lepszy i też nikt go nie słucha.</p>
 <h2 id="pozycja-4-baczek-w-skarpetce-gwizdze">Pozycja 4: bączek w skarpetce, gwiżdże</h2>
 <p>Fałszoskop. Ostrzega, że w pobliżu jest ktoś niegodny zaufania. Harry uznał, że się zepsuł, bo gwizdał bez przerwy w sypialni, i zawinął go w starą skarpetę wuja Vernona. W tej samej sypialni mieszkał szczur Rona. Fałszoskop miał rację przez cały rok.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Jaki kształt musi mieć świstoklik? Żaden. But, gazeta, puchar, opona. Celowo wybiera się śmieci, żeby mugole ich nie podnosili. Od dziś patrzycie na porzucone buty inaczej.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Jaki kształt musi mieć świstoklik? Żaden. But, gazeta, puchar, opona. Celowo wybiera się śmieci, żeby mugole ich nie podnosili. Od dziś patrzycie na porzucone buty inaczej.</p></aside>
 <h2 id="pozycja-5-misa-z-mgla">Pozycja 5: misa z mgłą</h2>
 <p>Myślodsiewnia. Różdżką wyciąga się z głowy srebrną nitkę wspomnienia, wrzuca do środka i można obejrzeć je z boku. Dumbledore używa jej, gdy ma za dużo na głowie. Prosimy nie wsadzać tam twarzy bez pozwolenia. Harry zrobił to trzy razy i za każdym razem żałował.</p>
 <h2 id="pozycja-6-list-czerwony-rozgrzany">Pozycja 6: list, czerwony, rozgrzany</h2>
@@ -51,13 +51,14 @@
 <p>Mała, damska, odgłos przy potrząśnięciu jak z magazynu. W środku namiot, biblioteka, ubrania na zmianę dla trzech osób i portret. Właścicielka rzuciła na nią zaklęcie powiększające. Każda kobieta z torebką wie, że do takiego efektu zaklęcie nie jest konieczne.</p>
 <h2 id="nie-do-odbioru">Nie do odbioru</h2>
 <p>Czarną Różdżkę z czarnego bzu zostawiamy w grobowcu. Według baśni zrobiła ją Śmierć dla pewnego chwalipięty i od tamtej pory każdy kolejny właściciel źle kończył. Wisiorek ze znakiem trójkąta, koła i kreski oddano panu Lovegoodowi. Wiktor Krum chciał się o niego bić na weselu, bo pamiętał ten znak z innej, gorszej historii.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Rita Skeeter zgubiła u nas samonotujące pióro. Powiedzieliśmy „dzień dobry”. Pióro zapisało: „Złamany samotnością pracownik biura z trudem ukrywa łzy”.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Rita Skeeter zgubiła u nas samonotujące pióro. Powiedzieliśmy „dzień dobry”. Pióro zapisało: „Złamany samotnością pracownik biura z trudem ukrywa łzy”.</p></aside>
 <p>Do domu prosimy wracać proszkiem Fiuu. Rzuć szczyptę w ogień, wejdź i wyraźnie podaj adres. Wyraźnie! Osoby, które kichnęły, odbieramy z Nokturnu we wtorki.</p>
 </article>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="serial.html"><small>Poprzedni</small>Hogwart od nowa</a><a class="next" rel="next" href="powrot-do-hogwartu.html"><small>Następny</small>Zjazd absolwentów po dwudziestu latach</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/przedmioty.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/przedmioty.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/przedmioty.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/przedmioty.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/przedmioty.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

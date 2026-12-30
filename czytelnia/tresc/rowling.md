@@ -14,7 +14,7 @@ Studiowała francuski i filologię klasyczną w Exeter, stąd te wszystkie łaci
 
 Do Wielkiej Brytanii wróciła z malutką córką, bez pracy i z walizką notatek. Zamieszkała w Edynburgu. Pisała w kawiarniach, kiedy dziecko zasypiało w wózku. Obiegowa legenda mówi, że robiła to, bo nie miała ogrzewania. Autorka się z tego śmiała: do kawiarni chodzi się po kawę, której nie trzeba samemu parzyć.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Co znaczy K w J.K. Rowling? Kathleen, po babci. Drugiego imienia nie miała, ale wydawnictwo chciało dwóch inicjałów, żeby chłopcy nie zorientowali się, że książkę napisała kobieta.
 
 ## Dwanaście razy nie
@@ -31,7 +31,7 @@ Nauczyciel chemii, John Nettleship, był surowy i miał długie włosy. Gdy usł
 
 Hermiona to sama autorka z dzieciństwa, trochę przerysowana: ręka zawsze w górze.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Ostatni tom kończyła w hotelu Balmoral. Datę, 11 stycznia 2007 roku, zapisała na marmurowym popiersiu w pokoju. My za ślad kubka na hotelowym stoliku dostajemy rachunek.
 
 ## A po Potterze

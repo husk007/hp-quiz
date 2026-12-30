@@ -1,0 +1,801 @@
+# id|question|réponses dans l'ordre de la base polonaise ("=" comme en polonais)|le savais-tu
+kamien-filozoficzny-01|Où Harry dormait-il chez les Dursley avant la lettre de Poudlard ?|Dans le placard sous l’escalier|Au grenier|Au garage|À la cave|La première lettre de Poudlard était adressée précisément à ce placard.
+kamien-filozoficzny-02|À quelle adresse de Little Whinging les Dursley habitent-ils ?|4, Privet Drive|221B, Baker Street|12, square Grimmaurd|7, Magnolia Road|Un numéro tout à fait normal, comme les Dursley les aiment.
+kamien-filozoficzny-03|Que fabrique Grunnings, l’entreprise où travaille l’oncle Vernon ?|Des perceuses|Des parapluies|Des tondeuses|Des costumes|Vernon en est directeur et peut parler de perceuses pendant des heures.
+kamien-filozoficzny-04|Combien de cadeaux d’anniversaire Dudley a-t-il comptés avant de piquer sa crise ?|=|L’année d’avant il y en avait 38 : le drame était donc sérieux.
+kamien-filozoficzny-05|Avec quel animal Harry a-t-il discuté au zoo sans savoir que c’était de la magie ?|Un boa constrictor|Un perroquet|Un gorille|Une tortue|Un instant plus tard, la vitre a disparu et Dudley est tombé dedans.
+kamien-filozoficzny-06|Qu’est-ce que Hagrid a fait pousser à Dudley lors de leur première rencontre ?|Une queue de cochon|Des oreilles d’âne|Des dents de lapin|Des cornes|Hagrid voulait le changer en cochon tout entier, mais ça n’a pas vraiment marché.
+kamien-filozoficzny-07|Dans quel coffre de Gringotts Hagrid a-t-il pris la Pierre philosophale ?|=|Le jour même, quelqu’un a voulu le cambrioler, mais il était déjà vide.
+kamien-filozoficzny-08|De quelle voie part le train pour Poudlard ?|=|On passe à travers la barrière entre les voies 9 et 10.
+kamien-filozoficzny-09|Combien de têtes a Touffu, le chien qui garde la trappe ?|Trois|Deux|Sept|Une|Hagrid l’a acheté à un Grec rencontré dans un pub.
+kamien-filozoficzny-10|Qu’est-ce qui endormait Touffu ?|La musique|Du lait chaud|Une caresse derrière les oreilles|L’obscurité|Quelques notes de flûte suffisaient.
+kamien-filozoficzny-11|Qui Hermione, Ron et Harry ont-ils vaincu ensemble dans les toilettes des filles à Halloween ?|Un troll des montagnes|Un Basilic|Un loup-garou|Un Épouvantard|Dès ce moment, ils sont devenus amis.
+kamien-filozoficzny-12|Que dit voir Dumbledore dans le miroir du Riséd ?|Lui-même avec une paire de chaussettes en laine|Lui-même sur un trône|La Pierre philosophale|Une pièce vide|Il a ajouté que les gens s’obstinent à lui offrir des livres à Noël.
+kamien-filozoficzny-13|Qui a créé la Pierre philosophale ?|Nicolas Flamel|Albus Dumbledore|Merlin|Salazar Serpentard|Flamel a vraiment existé : c’était un écrivain public parisien, mort en 1418.
+kamien-filozoficzny-14|Sous quoi le professeur Quirrell cachait-il le visage de Voldemort ?|Sous un turban|Sous un masque|Sous une perruque|Sous une écharpe|Il prétendait que le turban était le cadeau d’un prince africain.
+kamien-filozoficzny-15|Quelle pièce Ron était-il dans la partie géante d’échecs version sorcier ?|Un cavalier|Une tour|Le roi|Un pion|Il s’est sacrifié pour que Harry puisse mettre l’adversaire échec et mat.
+kamien-filozoficzny-16|À qui Dumbledore a-t-il donné les 10 derniers points qui ont valu la coupe à Gryffondor ?|À Neville|À Hermione|À Ron|À Seamus|Pour le courage de tenir tête à ses propres amis.
+kamien-filozoficzny-17|Harry a attrapé le Vif d’or de son premier match avec la bouche.|On aurait dit qu’il allait vomir.
+kamien-filozoficzny-18|Le Choixpeau a envoyé Harry à Gryffondor tout de suite, sans hésiter.|Il a longtemps pensé à Serpentard, mais Harry a demandé à ne pas y aller.
+kamien-filozoficzny-19|Dans la Forêt interdite, Voldemort buvait du sang de licorne.|Ce sang sauve la vie, mais en fait une vie maudite.
+kamien-filozoficzny-20|Harry a reçu son premier balai de Sirius Black.|Le Nimbus 2000 venait du professeur McGonagall. C’est l’Éclair de Feu qui venait de Sirius.
+komnata-tajemnic-01|Qui a mis Harry en garde contre son retour à Poudlard en deuxième année ?|Dobby|Hedwige|Sirius|Firenze|L’elfe a même intercepté les lettres de ses amis.
+komnata-tajemnic-02|Comment Harry et Ron sont-ils arrivés à l’école au début de la deuxième année ?|En Ford Anglia volante|Sur un balai à deux places|Sur la moto de Hagrid|En Magicobus|La barrière de la voie 9¾ venait de se fermer sous leur nez.
+komnata-tajemnic-03|Quel arbre Harry et Ron ont-ils percuté en atterrissant à Poudlard ?|Le Saule cogneur|Le Chêne tordu|Le Pin ronronnant|Un sorbier|L’arbre a rendu les coups avec intérêts, et la baguette de Ron s’est cassée aussi.
+komnata-tajemnic-04|Qu’est-ce que sa mère a envoyé à Ron après l’aventure de la voiture ?|Une Beuglante|Un gâteau|Une robe neuve|Une Bombabouse|La Beuglante a hurlé dans toute la Grande Salle.
+komnata-tajemnic-05|Qui enseignait la défense contre les forces du Mal en deuxième année ?|Gilderoy Lockhart|Remus Lupin|Severus Rogue|Dolores Ombrage|Il a remporté cinq fois de suite le prix du sourire le plus charmeur.
+komnata-tajemnic-06|Qui a été la première victime pétrifiée après l’ouverture de la Chambre ?|Miss Teigne|Colin Crivey|Hermione|Nick Quasi-Sans-Tête|La chatte de Rusard a vu le reflet du Basilic dans une flaque.
+komnata-tajemnic-07|En quoi Hermione s’est-elle à moitié transformée par erreur avec le Polynectar ?|En chatte|En hibou|En crapaud|En Goyle|Le poil pris sur la robe de Millicent Bulstrode venait d’un chat.
+komnata-tajemnic-08|En qui Harry et Ron se sont-ils transformés pour interroger Malefoy ?|En Crabbe et Goyle|En Fred et George|En Flint et Zabini|En Percy et Olivier|Ron était Crabbe et Harry était Goyle.
+komnata-tajemnic-09|Où se trouvait l’entrée de la Chambre des Secrets ?|Dans les toilettes de Mimi Geignarde|À la bibliothèque|Dans le bureau de Rogue|Sous la Grande Salle|Le robinet où un serpent était gravé n’avait jamais marché.
+komnata-tajemnic-10|À qui était le journal intime qui a possédé Ginny Weasley ?|À Tom Jedusor|À Drago Malefoy|À Percy|À Lucius Malefoy|C’est Lucius Malefoy qui l’a glissé dans ses affaires à la librairie.
+komnata-tajemnic-11|Quel monstre vivait dans la Chambre des Secrets ?|Un Basilic|Un dragon|Une hydre|Une Acromentule|Il circulait dans l’école par les tuyaux.
+komnata-tajemnic-12|Qu’ont de spécial les larmes de Fumseck, qui ont sauvé la vie de Harry ?|Elles guérissent les blessures|Elles arrêtent le temps|Elles rendent invisible|Elles aveuglent l’ennemi|Les larmes du phénix ont neutralisé le venin du Basilic.
+komnata-tajemnic-13|D’où Harry a-t-il sorti l’épée de Gryffondor ?|Du Choixpeau|Du lac|De la statue de Serpentard|D’un coffre|Dumbledore a dit ensuite que seul un vrai Gryffondor pouvait y arriver.
+komnata-tajemnic-14|Avec quoi Harry a-t-il détruit le journal ?|Un crochet de Basilic|L’épée|Le feu|Le sortilège Reducto|Le premier Horcruxe détruit, même si personne ne le savait encore.
+komnata-tajemnic-15|Qu’est-ce qui a libéré Dobby du service des Malefoy ?|Une chaussette|Une lettre|Un gant|Un Gallion|Harry l’a cachée dans le journal que Lucius a tendu à l’elfe.
+komnata-tajemnic-16|Quel anniversaire de sa mort Nick Quasi-Sans-Tête a-t-il fêté ?|Le 500e|Le 100e|Le 250e|Le 1000e|Sur la table : du saumon pourri et un gâteau en forme de pierre tombale.
+komnata-tajemnic-17|Hagrid a été renvoyé de Poudlard, accusé d’avoir ouvert la Chambre.|Tom Jedusor l’a piégé, et on a pris Aragog pour le monstre.
+komnata-tajemnic-18|Lockhart a vraiment fait tout ce qu’il raconte dans ses livres.|Il s’attribuait les exploits des autres et effaçait la mémoire des vrais héros.
+komnata-tajemnic-19|Quand le sort de la baguette cassée de Ron s’est retourné, c’est lui qui a craché des limaces.|Il voulait punir Malefoy d’avoir insulté Hermione.
+komnata-tajemnic-20|La plupart des sorciers savent parler fourchelang.|C’est rarissime, et c’est pour cela que l’école s’est mise à craindre Harry.
+wiezien-azkabanu-01|Qu’est-ce que Harry a fait par accident à la tante Marge ?|Il l’a gonflée comme un ballon|Il l’a changée en chat|Il l’a rendue invisible|Il lui a ôté la voix|Elle avait insulté les parents de Harry : elle a fini au plafond.
+wiezien-azkabanu-02|Comment s’appelle le bus violet à trois étages des sorciers en détresse ?|Le Magicobus|Le Noctambule|Le Galant Ménestrel|Le Dragon fou|Il suffit de tendre sa baguette au bord du trottoir.
+wiezien-azkabanu-03|Qui s’est évadé d’Azkaban juste avant la troisième année de Harry ?|Sirius Black|Lucius Malefoy|Bellatrix Lestrange|Barty Croupton senior|Il s’est glissé entre les barreaux sous la forme d’un chien maigre.
+wiezien-azkabanu-04|Qu’est-ce que Lupin a donné à Harry dans le train après le Détraqueur ?|Du chocolat|De la Bièraubeurre|Une couverture|De la Pimentine|C’est le remède le plus simple après une rencontre avec un Détraqueur.
+wiezien-azkabanu-05|Qui a donné la Carte du Maraudeur à Harry ?|Fred et George|Lupin|Dumbledore|Olivier Dubois|Ils l’avaient volée en première année dans le tiroir de Rusard.
+wiezien-azkabanu-06|Quels mots ouvrent la Carte du Maraudeur ?|Je jure solennellement que mes intentions sont mauvaises|Sésame, ouvre-toi|Montre-moi le chemin de Pré-au-Lard|Vive les Maraudeurs|On la referme avec un bref « Méfait accompli ».
+wiezien-azkabanu-07|Pourquoi Harry ne pouvait-il pas aller officiellement à Pré-au-Lard en troisième année ?|Son autorisation n’était pas signée|Il n’avait pas d’argent|Il était trop jeune|Il était en retenue avec Rogue|L’oncle Vernon devait signer, mais la tante Marge s’est envolée.
+wiezien-azkabanu-08|Comment ouvrir sans danger « Le Monstrueux Livre des Monstres » ?|En lui caressant le dos|En versant de l’eau dessus|En lui chantant une chanson|En le secouant|Hagrid était sincèrement étonné que personne n’ait deviné.
+wiezien-azkabanu-09|Qui a été condamné à mort pour avoir blessé Malefoy ?|L’hippogriffe Buck|Le chien Crockdur|L’araignée Aragog|Le dragon Norbert|Malefoy a insulté Buck, et Buck a sa fierté.
+wiezien-azkabanu-10|Que montre l’Épouvantard à Harry, en cours et plus tard ?|Un Détraqueur|Voldemort|Une araignée|L’oncle Vernon|Lupin en a conclu que ce que Harry craint le plus, c’est la peur elle-même.
+wiezien-azkabanu-11|Quel présage de mort le professeur Trelawney a-t-elle vu dans la tasse de Harry ?|Le Sinistros|Un corbeau|Un crâne|Un chat noir|Le Sinistros est un énorme chien noir, et il y en avait vraiment un qui le suivait.
+wiezien-azkabanu-12|Avec quoi Hermione remontait-elle le temps pour suivre tous ses cours ?|Un Retourneur de Temps|Une potion de mémoire|Un Vif d’or|Le calendrier de Merlin|McGonagall a dû écrire des piles de lettres au ministère pour cela.
+wiezien-azkabanu-13|Qui était en réalité le rat Croûtard ?|Peter Pettigrow|Sirius Black|Remus Lupin|Percy Weasley|Il a vécu douze ans chez les Weasley, ce qui fait beaucoup pour un rat.
+wiezien-azkabanu-14|Qui a gardé la tour de Gryffondor quand la Grosse Dame avait peur ?|Le chevalier du Catogan|Peeves|Le Baron Sanglant|Phineas Nigellus|Il provoquait les élèves en duel et changeait sans cesse le mot de passe.
+wiezien-azkabanu-15|Quelle forme prend le Patronus de Harry ?|Un cerf|Un loup|Un phénix|Un chien|Le même animal que celui en lequel se changeait son père.
+wiezien-azkabanu-16|Qui était le mystérieux sorcier qui a sauvé Harry au bord du lac ?|Harry lui-même|Son père|Dumbledore|Rogue|Il a remonté le temps et compris que c’était lui qu’il avait vu.
+wiezien-azkabanu-17|Dans ce livre, Voldemort n’apparaît pas une seule fois en personne.|C’est le seul tome où Harry ne le rencontre sous aucune forme.
+wiezien-azkabanu-18|Hermione a frappé Drago Malefoy au visage.|Dans le livre, c’était une bonne gifle ; dans le film, un coup de poing.
+wiezien-azkabanu-19|C’est Sirius Black qui a trahi les parents de Harry.|C’est Peter Pettigrow. Il était leur Gardien du Secret.
+wiezien-azkabanu-20|Harry a perdu un match contre Poufsouffle à cause des Détraqueurs, et son balai a fini dans le Saule cogneur.|Ainsi s’est achevée la vie du Nimbus 2000.
+czara-ognia-01|Quelles équipes ont joué la finale de la Coupe du Monde de Quidditch ?|L’Irlande et la Bulgarie|L’Angleterre et la France|Le Pérou et la Norvège|L’Écosse et la Roumanie|Krum a attrapé le Vif d’or, mais l’Irlande a gagné quand même.
+czara-ognia-02|Quel objet a servi de Portoloin aux Weasley et à Harry pour aller à la Coupe du Monde ?|Une vieille botte|Un pot de peinture|Une montre cassée|Un parapluie|Un Portoloin doit ressembler à un déchet, pour que les Moldus ne le ramassent pas.
+czara-ognia-03|Qu’est-ce qui choisissait les champions du Tournoi des Trois Sorciers ?|La Coupe de Feu|Le Choixpeau|Le miroir|Un vote des élèves|On y jetait un papier avec son nom et son école.
+czara-ognia-04|Quelle école ne devait officiellement PAS participer au Tournoi des Trois Sorciers ?|Ilvermorny|Poudlard|Durmstrang|Beauxbâtons|Ilvermorny est l’école de magie d’Amérique du Nord.
+czara-ognia-05|Qui était l’autre champion de Poudlard, à part Harry ?|Cedric Diggory|Olivier Dubois|Percy Weasley|Roger Davies|Les Poufsouffle étaient fiers : ils avaient rarement un tel héros.
+czara-ognia-06|Qu’est-il arrivé à Fred et George en franchissant la Limite d’Âge ?|Une longue barbe leur a poussé|Ils ont rétréci|Ils sont devenus des crapauds|Ils se sont endormis|Madame Pomfresh a dû s’occuper d’eux. Dumbledore a admiré le résultat.
+czara-ognia-07|Quel dragon Harry a-t-il affronté lors de la première tâche ?|Un Magyar à pointes|Un Suédois à museau court|Un Vert gallois|Un Boutefeu chinois|Il a tiré au sort le plus dangereux des quatre.
+czara-ognia-08|Comment Harry s’est-il débrouillé avec le dragon ?|Il a fait venir son balai|Il l’a endormi|Il a changé un rocher en chien|Il lui a chanté une chanson|Il s’est exercé à l’Accio toute la nuit avec Hermione.
+czara-ognia-09|Grâce à quoi Harry a-t-il respiré sous l’eau ?|À la Branchiflore|Au sortilège de Têtenbulle|À une potion de poisson|À une écaille d’être de l’eau|Dans le livre, c’est Dobby qui la lui donne ; dans le film, c’est Neville.
+czara-ognia-10|Qui Harry a-t-il sorti du lac en plus de Ron ?|Gabrielle Delacour|Hermione|Cho Chang|Padma Patil|La sœur de Fleur, car Fleur n’y était pas arrivée.
+czara-ognia-11|Avec qui Hermione est-elle allée au bal de Noël ?|Avec Viktor Krum|Avec Ron|Avec Neville|Avec Harry|Ron était si jaloux qu’il a gâché la soirée à tous les deux.
+czara-ognia-12|Avec qui Harry a-t-il dansé au bal ?|Avec Parvati Patil|Avec Cho Chang|Avec Ginny Weasley|Avec Luna Lovegood|Sa jumelle Padma y est allée avec Ron.
+czara-ognia-13|En quel insecte Rita Skeeter se changeait-elle pour espionner ?|En scarabée|En mouche|En guêpe|En mite|C’était une Animagus non déclarée, et Hermione l’a enfermée dans un bocal.
+czara-ognia-14|Qui s’est fait passer toute l’année pour Maugrey Fol Œil ?|Barty Croupton junior|Peter Pettigrow|Lucius Malefoy|Igor Karkaroff|Il y arrivait grâce au Polynectar, qu’il buvait sans cesse à sa flasque.
+czara-ognia-15|Que s’est-il passé quand Harry et Cedric ont saisi le trophée ensemble ?|Il les a transportés dans un cimetière|Il s’est fendu|Ils se sont endormis tous les deux|Un feu d’artifice a éclaté|Le trophée était un Portoloin pour Little Hangleton.
+czara-ognia-16|À qui Harry a-t-il donné les mille Gallions de la récompense ?|À Fred et George|Aux parents de Cedric|À Ron|À l’hôpital|C’est ainsi que les jumeaux ont ouvert leur magasin de farces.
+czara-ognia-17|Il fallait avoir 17 ans pour s’inscrire au tournoi.|C’est l’âge de la majorité chez les sorciers.
+czara-ognia-18|Les baguettes de Harry et de Voldemort contiennent une plume du même phénix.|Voilà pourquoi un fil d’or les a reliées pendant le duel au cimetière.
+czara-ognia-19|La troisième tâche du tournoi était une course de balais.|C’était un labyrinthe de haies plein de créatures et de sortilèges.
+czara-ognia-20|Hermione a fondé une association pour défendre les droits des elfes.|La S.A.L.E., Société d’Aide à la Libération des Elfes.
+zakon-feniksa-01|Qui a attaqué Harry et Dudley à Little Whinging ?|Des Détraqueurs|Des Mangemorts|Des loups-garous|Des Inferi|C’est Dolores Ombrage qui les avait envoyés, mais personne ne le savait.
+zakon-feniksa-02|Où se trouvait le quartier général de l’Ordre du Phénix ?|Au 12, square Grimmaurd|Au Terrier|Dans la Cabane hurlante|Au Chaudron Baveur|C’est la maison familiale de Sirius, qu’il détestait franchement.
+zakon-feniksa-03|Que faisait le portrait de la mère de Sirius dans l’entrée ?|Il hurlait et insultait les invités|Il chantait des chants de Noël|Il révélait les mots de passe|Il pleurait|Impossible de le décrocher, à cause d’un maléfice de Glu Perpétuelle.
+zakon-feniksa-04|Quelle couleur Dolores Ombrage adorait-elle ?|Le rose|Le vert|Le noir|Le jaune|Avec en prime des petits nœuds et des assiettes à chatons.
+zakon-feniksa-05|Qu’avait de particulier la plume avec laquelle Harry écrivait en retenue ?|Elle écrivait avec son sang|Elle changeait les mots toute seule|Elle écrivait de façon invisible|Elle criait|Il lui est resté sur la main la phrase « Je ne dois pas dire de mensonges ».
+zakon-feniksa-06|Comment s’appelait le groupe secret d’élèves qui s’exerçait à la défense ?|L’armée de Dumbledore|Le Club de Duel|La Légion de Potter|La Fraternité du Phénix|Cho et Ginny ont trouvé ce nom, le pire cauchemar du ministère.
+zakon-feniksa-07|Où se réunissait l’armée de Dumbledore ?|Dans la Salle sur Demande|Dans la Forêt interdite|Dans les cuisines|Dans la salle de bains des préfets|C’est Dobby qui a parlé de cette salle à Harry.
+zakon-feniksa-08|Comment les membres de l’A.D. connaissaient-ils la date de la réunion suivante ?|Grâce à de faux Gallions|Par hibou|Grâce aux portraits|Grâce à la Carte du Maraudeur|Hermione avait ensorcelé les pièces pour qu’elles chauffent.
+zakon-feniksa-09|Qu’ont laissé Fred et George dans un couloir en quittant l’école ?|Un marécage portable|Un troupeau de gnomes|Une congère|Un labyrinthe|Flitwick en a gardé un petit bout sous la fenêtre, en hommage.
+zakon-feniksa-10|Que devait enseigner Rogue à Harry en cours particuliers ?|L’occlumancie|Le transplanage|À devenir Animagus|À voler sans balai|C’est l’art de fermer son esprit aux intrus.
+zakon-feniksa-11|Qui a été la première à embrasser Harry ?|Cho Chang|Ginny Weasley|Luna Lovegood|Hermione Granger|C’était sous le gui, dans la Salle sur Demande, et Cho pleurait.
+zakon-feniksa-12|Quelle publication a imprimé l’interview sincère de Harry ?|Le Chicaneur|La Gazette du sorcier|Sorcière-Hebdo|L’Écho de Pré-au-Lard|Ombrage a interdit le magazine, donc toute l’école l’a lu.
+zakon-feniksa-13|Que cherchaient les Mangemorts au Département des mystères ?|Une prophétie|La Pierre philosophale|Une cape|La Baguette de Sureau|Seule la personne concernée pouvait la prendre sur l’étagère.
+zakon-feniksa-14|Qui est mort au Département des mystères ?|Sirius Black|Remus Lupin|Maugrey Fol Œil|Nymphadora Tonks|Il est tombé à travers le voile suspendu dans une arcade de pierre.
+zakon-feniksa-15|Sur quoi les amis ont-ils volé jusqu’à Londres ?|Sur des Sombrals|Sur des balais|Sur des hippogriffes|Sur un tapis|Certains ne voyaient pas sur quoi ils étaient assis.
+zakon-feniksa-16|Qui a prononcé la prophétie sur Harry et Voldemort ?|Sibylle Trelawney|Firenze|Cassandre|Albus Dumbledore|C’était à La Tête de Sanglier, pendant un entretien d’embauche.
+zakon-feniksa-17|« L’Ordre du Phénix » est le livre le plus long de la série.|L’édition polonaise compte plus de 900 pages.
+zakon-feniksa-18|La prophétie aurait pu aussi concerner Neville Londubat.|Il est né un jour avant Harry, le 30 juillet.
+zakon-feniksa-19|Les professeurs ont élu Ombrage directrice de Poudlard.|C’est le ministère qui l’a nommée, et le bureau du directeur ne l’a pas laissée entrer.
+zakon-feniksa-20|Le Magenmagot a jugé Harry pour un Patronus devant un Moldu.|Dumbledore l’a défendu, et Mrs Figg, une Cracmolle, a témoigné.
+ksiaze-polkrwi-01|Qui était le Prince de Sang-Mêlé ?|Severus Rogue|Tom Jedusor|Sirius Black|Horace Slughorn|Le nom de jeune fille de sa mère était Prince.
+ksiaze-polkrwi-02|En quoi Slughorn s’est-il changé pour éviter les visites ?|En fauteuil|En horloge|En chat|En lampe|Dumbledore a piqué le siège du bout de sa baguette.
+ksiaze-polkrwi-03|Quelle potion donne une chance extraordinaire ?|Felix Felicis|L’Amortentia|Le Veritaserum|Le philtre de Mort Vivante|Harry a fait semblant d’en verser dans le jus de Ron avant un match.
+ksiaze-polkrwi-04|Comment s’appelle le serment dont la rupture se paie de la vie ?|Le Serment Inviolable|Le Serment de Merlin|Le Pacte de Sang|Le Vœu de Silence|Rogue l’a prêté à Narcissa Malefoy.
+ksiaze-polkrwi-05|Qu’est-ce que Drago a réparé toute l’année dans la Salle sur Demande ?|Une Armoire à Disparaître|Un Retourneur de Temps|Un balai|Un miroir|Sa jumelle se trouvait chez Barjow et Beurk.
+ksiaze-polkrwi-06|Quel objet a jeté un maléfice à Katie Bell ?|Un collier d’opales|Une bague|Un médaillon|Une broche|Il était destiné à Dumbledore.
+ksiaze-polkrwi-07|Avec quoi Ron s’est-il empoisonné le jour de ses dix-sept ans ?|De l’hydromel|Du thé|Du jus de citrouille|Des chocolats|Un bézoard que Harry lui a enfoncé dans la gorge l’a sauvé.
+ksiaze-polkrwi-08|Qui a été la petite amie de Ron pendant quelques mois ?|Lavande Brown|Parvati Patil|Pansy Parkinson|Hannah Abbot|Elle lui a offert une chaîne avec les mots « Mon amour ».
+ksiaze-polkrwi-09|En combien de parties Voldemort voulait-il partager son âme ?|Sept|Trois|Cinq|Treize|Six Horcruxes, plus la partie qui reste dans le corps.
+ksiaze-polkrwi-10|Quel bijou de famille Dumbledore a-t-il détruit en y perdant l’usage de sa main ?|La bague d’Elvis Gaunt|Le diadème de Rowena Serdaigle|La couronne de Merlin|La broche des Black|La pierre de la bague était la Pierre de Résurrection.
+ksiaze-polkrwi-11|Qu’est-ce qui gardait le lac de la grotte où Harry est allé avec Dumbledore ?|Des Inferi|Des êtres de l’eau|Des Strangulots|Des Détraqueurs|Ce sont des cadavres animés par la magie noire. Ils craignent le feu.
+ksiaze-polkrwi-12|Qui se cachait derrière les initiales R.A.B. ?|=|Le petit frère de Sirius a échangé le médaillon au prix de sa vie.
+ksiaze-polkrwi-13|Où Albus Dumbledore est-il mort ?|Dans la tour d’astronomie|Dans la Grande Salle|Dans la grotte|Dans la Forêt interdite|Les Mangemorts sont entrés au château par l’Armoire à Disparaître.
+ksiaze-polkrwi-14|Quel sortilège du manuel du Prince Harry a-t-il utilisé contre Malefoy ?|=|Il ne savait pas ce que ça faisait, et il s’est fait peur à lui-même.
+ksiaze-polkrwi-15|Comment s’appelaient les réunions où Slughorn invitait des élèves choisis ?|Le Club de Slug|Le Club de l’Aigle|Le Cercle d’or|La Table du Maître|« Slug » veut dire « limace » en anglais.
+ksiaze-polkrwi-16|Qui Fenrir Greyback a-t-il défiguré pendant la bataille de la tour ?|Bill Weasley|Neville|Percy|Lupin|Fleur a déclaré qu’elle était assez belle pour deux.
+ksiaze-polkrwi-17|Dans ce livre, Rogue obtient enfin le poste de défense contre les forces du Mal.|Il le réclamait depuis des années.
+ksiaze-polkrwi-18|Harry et Ginny se sont mis ensemble après une victoire au Quidditch.|Ils se sont embrassés au beau milieu de la salle commune.
+ksiaze-polkrwi-19|Mérope Gaunt a conquis Tom Jedusor senior sans aucune magie.|Elle lui a sans doute donné un philtre d’amour, et quand elle a arrêté, il est parti.
+ksiaze-polkrwi-20|Dumbledore a été enterré à Godric’s Hollow près de sa famille.|Il repose dans un tombeau blanc dans le parc de Poudlard.
+insygnia-smierci-01|Combien de faux Potter ont aidé Harry à quitter Privet Drive ?|Six|Trois|Dix|Deux|Avec le vrai, cela faisait sept, d’où le titre du chapitre.
+insygnia-smierci-02|Qui est mort pendant la fuite de Privet Drive, à part Hedwige ?|Maugrey Fol Œil|George Weasley|Remus Lupin|Kingsley Shacklebolt|George a perdu une oreille dans ce combat.
+insygnia-smierci-03|Au mariage de qui la nouvelle de la chute du ministère est-elle arrivée ?|De Bill et Fleur|De Lupin et Tonks|De Percy et Audrey|De Harry et Ginny|C’est un lynx argenté, le Patronus de Kingsley, qui l’a apportée.
+insygnia-smierci-04|Qu’est-ce que Dumbledore a légué à Ron ?|Le Déluminateur|Un Vif d’or|Un livre de contes|Sa montre|L’appareil l’a aidé plus tard à retrouver ses amis.
+insygnia-smierci-05|Qu’y avait-il dans le Vif d’or dont Harry a hérité ?|La Pierre de Résurrection|La clé d’un coffre|Une lettre|Une goutte de Felix Felicis|Le Vif d’or ne s’est ouvert que lorsque Harry a été prêt à mourir.
+insygnia-smierci-06|Quels objets forment les Reliques de la Mort ?|Une baguette, une pierre et une cape|Une épée, un chapeau et une coupe|Une couronne, un sceptre et un globe|Un médaillon, une bague et un diadème|Qui possède les trois devient le Maître de la Mort.
+insygnia-smierci-07|Quelle forme avait le Patronus qui a mené Harry à l’épée dans la forêt ?|Une biche|Un cerf|Un phénix|Un renard|C’était le Patronus de Rogue, le même que celui de Lily.
+insygnia-smierci-08|Qui a détruit le médaillon de Serpentard ?|Ron|Harry|Hermione|Neville|Il a d’abord dû repêcher Harry dans l’eau glacée, il est vrai.
+insygnia-smierci-09|Qui a sauvé les prisonniers du manoir des Malefoy et l’a payé de sa vie ?|Dobby|Kreattur|Gripsec|Luna|Sur la tombe, Harry a écrit : « Ci-gît Dobby, elfe libre. »
+insygnia-smierci-10|Comment les trois amis se sont-ils enfuis de Gringotts ?|Sur le dos d’un dragon|En wagonnet|En Portoloin|Sur un hippogriffe|Le dragon était à moitié aveugle et n’avait pas vu le ciel depuis une éternité.
+insygnia-smierci-11|Quel fantôme a dit à Harry où chercher le diadème ?|La Dame Grise|Le Moine Gras|Le Baron Sanglant|Mimi Geignarde|Helena était la fille de Rowena Serdaigle et avait elle-même volé le diadème.
+insygnia-smierci-12|Qui a tué Nagini avec l’épée de Gryffondor ?|Neville Londubat|Harry Potter|Ron Weasley|Ginny Weasley|Il a tiré l’épée du Choixpeau en flammes.
+insygnia-smierci-13|Qui a vaincu Bellatrix Lestrange ?|Molly Weasley|Hermione Granger|Minerva McGonagall|Luna Lovegood|Bellatrix s’en est prise à Ginny. C’était une erreur.
+insygnia-smierci-14|Où Harry a-t-il parlé à Dumbledore après avoir été frappé par Voldemort ?|Dans une gare de King’s Cross déserte|Dans la Grande Salle|À Godric’s Hollow|Dans le bureau du directeur|La gare était propre, claire et parfaitement vide.
+insygnia-smierci-15|Qui était le vrai maître de la Baguette de Sureau avant Harry ?|Drago Malefoy|Severus Rogue|Lucius Malefoy|Gellert Grindelwald|Il avait désarmé Dumbledore, puis Harry l’a désarmé à son tour.
+insygnia-smierci-16|Combien d’années après la bataille l’épilogue se passe-t-il ?|=|C’est le 1er septembre 2017, sur la voie 9¾.
+insygnia-smierci-17|L’un des jumeaux Weasley est mort à la bataille de Poudlard.|Fred est mort avec la trace de son dernier rire sur le visage.
+insygnia-smierci-18|Ron a ouvert la Chambre des Secrets en imitant les sons du fourchelang.|Il se souvenait de ce que Harry avait dit au médaillon.
+insygnia-smierci-19|À la fin du livre, Harry casse la Baguette de Sureau et la jette d’un pont.|Ça, c’est le film. Dans le livre, il répare avec elle son ancienne baguette et la remet au tombeau.
+insygnia-smierci-20|Pendant leur voyage à travers le pays, les amis vivaient sous une tente.|Elle était plus grande dedans que dehors et sentait le chat.
+trojka-01|Quand est l’anniversaire de Harry Potter ?|Le 31 juillet|Le 1er septembre|Le 31 octobre|Le 24 décembre|Le même jour que celui de son autrice, J.K. Rowling.
+trojka-02|Quelle forme a la cicatrice sur le front de Harry ?|Un éclair|Une étoile|Un croissant|La lettre H|Elle vient du maléfice de Voldemort qui a ricoché.
+trojka-03|De qui Harry tient-il ses yeux verts ?|De sa mère|De son père|De son grand-père|De sa tante|Pendant sept tomes, presque tout le monde le lui répète.
+trojka-04|Quel est le métier des parents d’Hermione ?|Dentistes|Aurors|Libraires|Professeurs|Ce sont des Moldus, donc la lettre de Poudlard les a plutôt surpris.
+trojka-05|De quoi Ron a-t-il une peur panique ?|Des araignées|Des serpents|Du vide|Des fantômes|Fred avait un jour changé son ours en peluche en énorme araignée.
+trojka-06|Où Hermione a-t-elle envoyé ses parents pour les cacher de Voldemort ?|En Australie|Au Canada|En France|En Islande|Elle a modifié leur mémoire et leurs noms : Wendell et Monica Wilkins.
+trojka-07|Quel est le deuxième prénom d’Hermione ?|=|On l’apprend dans le testament de Dumbledore.
+trojka-08|Quel animal jaillit de la baguette d’Hermione quand elle dit « Spero Patronum » ?|Une loutre|Un chat|Un hibou|Un castor|La loutre est l’animal préféré de J.K. Rowling.
+trojka-09|Que fait apparaître Ron pour se défendre contre les Détraqueurs ?|Un chien|Un lion|Une araignée|Un cheval|C’est un terrier, une race connue pour chasser… la loutre.
+trojka-10|Que fait volontiers Hermione quand il y a un problème ?|Elle va à la bibliothèque|Elle vole sur son balai|Elle écrit à un journal|Elle va dormir|« Dans le doute, va à la bibliothèque », a résumé Ron.
+trojka-11|Comment s’appellent les enfants de Harry et Ginny ?|James, Albus et Lily|Remus, Teddy et Molly|Rose et Hugo|Fred, George et Luna|Rose et Hugo sont les enfants de Ron et Hermione.
+trojka-12|De quelle couleur était la robe de soirée à dentelles de Ron ?|Bordeaux|Violette|Verte|Bleu marine|Il a essayé d’enlever la dentelle par magie, sans grand succès.
+trojka-13|Quel métier Harry a-t-il exercé après la guerre ?|Auror|Professeur|Joueur de Quidditch|Guérisseur|Il a fini par diriger tout le Département de la justice magique.
+trojka-14|Dans quelle matière des BUSE Hermione n’a-t-elle pas eu Optimal ?|Défense contre les forces du Mal|Potions|Botanique|Runes anciennes|Elle a eu « seulement » Effort exceptionnel, et cela a gâché son humeur.
+trojka-15|Qui montre à Harry comment accéder à la voie 9¾ ?|Molly Weasley|Hagrid|Hermione|Le contrôleur|Hagrid avait oublié d’en parler.
+trojka-16|Comment Hermione a-t-elle corrigé la formule de Ron au cours sur la plume ?|C’est « LeviOsa », pas « LeviosA »|L’accent est sur « win »|Plus fort et plus vite|Sans « gardium »|La plume s’est élevée docilement. Ron n’était pas ravi.
+trojka-17|Ron était gardien de Gryffondor en sixième année.|Les supporters de Serpentard chantaient sur lui une chanson très méchante.
+trojka-18|Hermione vient d’une famille de sorciers depuis des générations.|Ses parents sont des Moldus, et c’est pour cela que Malefoy l’insultait.
+trojka-19|Harry porte des lunettes depuis l’enfance et voit mal, comme son père.|James Potter portait lui aussi des lunettes.
+trojka-20|Le deuxième prénom de Ron est Bilius.|D’après un oncle qui serait mort un jour après avoir vu le Sinistros.
+weasleyowie-01|Combien d’enfants Molly et Arthur Weasley ont-ils ?|Sept|Cinq|Six|Huit|Six garçons et une fille, Ginny.
+weasleyowie-02|De quelle couleur sont les cheveux de tous les Weasley ?|Roux|Noirs|Blonds|Bruns|Malefoy a reconnu Ron à ses cheveux et à sa robe d’occasion.
+weasleyowie-03|Comment s’appelle la maison des Weasley ?|Le Terrier|La Cachette|La Tanière|Le Nid|On dirait que seule la magie la fait tenir debout, et c’est le cas.
+weasleyowie-04|Qu’indique l’horloge spéciale de Mrs Weasley ?|Où se trouve chaque membre de la famille|Le temps qu’il fait à Poudlard|L’heure du déjeuner|L’humeur des invités|L’une des positions est « en danger de mort ».
+weasleyowie-05|Que fait Mrs Weasley pour les enfants chaque Noël ?|Des pulls tricotés main|Des écharpes en cachemire|Des chaussettes à leur nom|Des pantoufles|Ron a toujours droit au bordeaux, alors qu’il déteste ça.
+weasleyowie-06|Quel magasin Fred et George ont-ils ouvert ?|Weasley, Farces pour sorciers facétieux|Zonko|Fleury et Bott|Les Frères Boum|Il se trouvait au 93, Chemin de Traverse.
+weasleyowie-07|Où travaillait Charlie Weasley ?|Avec des dragons en Roumanie|Dans une banque en Égypte|Au ministère|À La Gazette du sorcier|C’est lui qui a récupéré le dragon illégal de Hagrid.
+weasleyowie-08|Quel était le métier de Bill Weasley ?|Briseur de maléfices pour Gringotts|Auror|Éleveur de hiboux|Guérisseur|Il travaillait en Égypte, dans des tombeaux pleins de maléfices.
+weasleyowie-09|Qu’est-ce qui fascine le plus Arthur Weasley ?|Les objets moldus|Les dragons|Le sport|La cuisine|Il collectionnait les prises et rêvait de savoir pourquoi les avions tiennent en l’air.
+weasleyowie-10|Quel frère s’est brouillé avec la famille pour sa carrière au ministère ?|=|Il est revenu juste avant la bataille de Poudlard et s’est excusé.
+weasleyowie-11|Qu’est-ce que George a perdu dans le septième tome ?|Une oreille|Un œil|Sa baguette|Un doigt|Il n’a pas perdu son humour : il en a plaisanté aussitôt.
+weasleyowie-12|Qui a épousé Bill Weasley ?|Fleur Delacour|Nymphadora Tonks|Angelina Johnson|Pénélope Deauclaire|Ils se sont installés au bord de la mer, à la Chaumière aux Coquillages.
+weasleyowie-13|Pour quel maléfice Ginny est-elle célèbre ?|Le maléfice de Chauve-Furie|Le maléfice de Poil de Tortue|Le maléfice des Jambes en caoutchouc|Le maléfice de Jambencoton|Des créatures ailées sortent du nez de la victime.
+weasleyowie-14|Qu’est-ce que sa famille a offert à Ron quand il est devenu préfet ?|Un nouveau balai|Un hibou|Une montre|Une baguette|Un Brossdur, exactement celui qu’il voulait.
+weasleyowie-15|Comment s’appellent les friandises des jumeaux pour échapper aux cours ?|Les Boîtes à Flemme|Les Fèves de Fuite|Les Caramels du Cancre|Les Chocolats de la Liberté|Un bout rend malade, l’autre guérit aussitôt.
+weasleyowie-16|Où les Weasley sont-ils partis avec l’argent gagné grâce à La Gazette ?|En Égypte|En Roumanie|En Grèce|Au Pérou|Sirius Black a vu la photo de ces vacances dans le journal.
+weasleyowie-17|Ginny a été joueuse professionnelle de Quidditch après l’école.|Chez les Harpies de Holyhead, une équipe entièrement féminine.
+weasleyowie-18|Fred et George ont fini l’école avec les meilleurs résultats de leur année.|Ils sont partis avant les examens, mais en fanfare et sur leurs balais.
+weasleyowie-19|Ron est le plus jeune des enfants Weasley.|La plus jeune est Ginny, d’un an sa cadette.
+weasleyowie-20|Les frères de Molly étaient Fabian et Gideon Prewett, morts pendant la première guerre contre Voldemort.|Harry a reçu la montre de Fabian pour ses dix-sept ans.
+huncwoci-01|Qui était surnommé Patmol ?|Sirius Black|James Potter|Remus Lupin|Peter Pettigrow|Il se changeait en gros chien noir.
+huncwoci-02|Qui était surnommé Cornedrue ?|James Potter|Sirius Black|Remus Lupin|Severus Rogue|Sa forme d’Animagus était un cerf.
+huncwoci-03|Qui était surnommé Lunard ?|Remus Lupin|Peter Pettigrow|Sirius Black|James Potter|Ses ennuis commençaient à la pleine lune.
+huncwoci-04|En quel animal Queudver se changeait-il ?|En rat|En grenouille|En serpent|En taupe|Cela lui permettait de se faufiler et d’immobiliser le Saule cogneur.
+huncwoci-05|Pourquoi les amis de Lupin sont-ils devenus des Animagi ?|Pour lui tenir compagnie à la pleine lune|Pour réussir un examen|Pour s’enfuir de l’école|À cause d’un pari|Un loup-garou est dangereux pour les hommes, pas pour les animaux.
+huncwoci-06|De quel surnom les Maraudeurs affublaient-ils Rogue ?|Servilus|Serpent|Chauve-souris|Chaudron|James l’appelait déjà ainsi dans le train pour l’école.
+huncwoci-07|D’où Rogue connaissait-il Lily Evans ?|Ils habitaient près l’un de l’autre|Du Poudlard Express|Du cours de potions|De la boutique d’Ollivander|C’est lui qui lui a dit qu’elle était une sorcière.
+huncwoci-08|Par quel mot Rogue a-t-il répondu quand on lui a demandé s’il aimait encore Lily ?|Toujours|Jamais|Parfois|Peut-être|Un mot, des millions de mouchoirs.
+huncwoci-09|Qu’était Sirius Black pour Harry ?|Son parrain|Son oncle|Son grand-père|Son cousin|C’était aussi le meilleur ami de James.
+huncwoci-10|Combien d’années Sirius a-t-il passées à Azkaban pour un crime qu’il n’avait pas commis ?|=|Il n’est pas devenu fou, car il savait qu’il était innocent.
+huncwoci-11|Qui était le Gardien du Secret des Potter à leur mort ?|Peter Pettigrow|Sirius Black|Albus Dumbledore|Remus Lupin|Ils avaient échangé au dernier moment pour tromper Voldemort.
+huncwoci-12|Qui a mordu Remus Lupin quand il était petit ?|Fenrir Greyback|Barty Croupton junior|Peter Pettigrow|Un loup inconnu dans la forêt|C’était une vengeance contre le père de Remus.
+huncwoci-13|Qui Remus Lupin a-t-il épousé ?|Nymphadora Tonks|Hestia Jones|Alice Londubat|Charity Burbage|Ils ont eu un fils, Teddy, un Métamorphomage.
+huncwoci-14|Qu’est-ce que Voldemort a donné à Queudver en échange de sa main sacrifiée ?|Une main d’argent|Une nouvelle baguette|Une bague en or|Un médaillon|Cette même main l’a étranglé plus tard.
+huncwoci-15|Où menait le passage secret sous le Saule cogneur ?|À la Cabane hurlante|Chez Honeydukes|Dans la Forêt interdite|Dans une grotte|Les « fantômes » de la cabane, c’étaient les hurlements de Lupin.
+huncwoci-16|À qui était la moto volante sur laquelle Hagrid a amené le petit Harry ?|À Sirius Black|À Arthur Weasley|À Dumbledore|À Mondingus Fletcher|Sirius l’a donnée à Hagrid la nuit où les Potter sont morts.
+huncwoci-17|Rogue était un agent double au service de Dumbledore.|Harry n’a appris la vérité que dans ses souvenirs.
+huncwoci-18|James Potter était préfet.|Le préfet, c’était Lupin. James est en revanche devenu préfet-en-chef.
+huncwoci-19|Lupin et sa femme sont morts tous les deux à la bataille de Poudlard.|Teddy a été élevé par sa grand-mère, et Harry était son parrain.
+huncwoci-20|Harry a hérité de Sirius la vieille maison du square Grimmaurd.|Avec l’elfe Kreattur, ce qui n’a réjoui ni l’un ni l’autre.
+voldemort-01|Quel était le vrai nom de Lord Voldemort ?|Tom Elvis Jedusor|Thomas Gaunt|Gellert Jedusor|Elvis Serpentard|Avec les lettres de son nom, il a composé « Je suis Voldemort ».
+voldemort-02|Comment la plupart des sorciers appellent-ils Voldemort ?|Vous-Savez-Qui|Le Grand Noir|Le Chauve|Le Seigneur de l’Ombre|On dit aussi « Celui-Dont-On-Ne-Doit-Pas-Prononcer-Le-Nom ».
+voldemort-03|Où le petit Tom Jedusor a-t-il grandi ?|Dans un orphelinat de Londres|Au manoir des Malefoy|À Pré-au-Lard|En Norvège|Dumbledore lui y a rendu visite et a mis le feu à son armoire, mais pour de faux.
+voldemort-04|Comment s’appelle un objet où est caché un morceau d’âme ?|Un Horcruxe|Une Relique|Un Portoloin|Un Obscurus|Pour en créer un, il faut tuer quelqu’un.
+voldemort-05|Lequel de ces objets n’était PAS un Horcruxe ?|L’épée de Gryffondor|Le diadème de Serdaigle|Le médaillon de Serpentard|La coupe de Poufsouffle|L’épée, imprégnée de venin de Basilic, détruisait les Horcruxes.
+voldemort-06|Quel être vivant Voldemort a-t-il volontairement transformé en Horcruxe ?|Le serpent Nagini|Fumseck|Le Basilic|Un corbeau|Harry en était un aussi, mais seulement par accident.
+voldemort-07|Quel signe apparaît dans le ciel après un crime des Mangemorts ?|Un crâne avec un serpent|Une lune noire|Un œil enflammé|Un corbeau|C’est le sortilège Morsmordre qui le fait apparaître.
+voldemort-08|Où les Mangemorts portent-ils la Marque des Ténèbres ?|Sur l’avant-bras gauche|Dans le cou|Dans la paume|Sur la poitrine|Quand Voldemort les appelle, la Marque brûle et noircit.
+voldemort-09|Qui a torturé les parents de Neville jusqu’à la folie ?|Bellatrix Lestrange et ses complices|Lucius Malefoy|Igor Karkaroff|Peter Pettigrow|Frank et Alice sont hospitalisés pour toujours à Sainte-Mangouste.
+voldemort-10|Qu’est-ce qui a protégé le petit Harry du maléfice de Voldemort ?|Le sacrifice de sa mère|La cape d’invisibilité|Le bouclier de Dumbledore|La baguette de son père|Lily a donné sa vie pour lui, une magie que Voldemort a sous-estimée.
+voldemort-11|Avec quoi Queudver a-t-il fait renaître Voldemort ?|Os du père, chair du serviteur, sang de l’ennemi|Des larmes de phénix|La Pierre philosophale|Le sang de trois licornes|Le sang de l’ennemi, Harry, s’est révélé une grosse erreur.
+voldemort-12|Quel poste Tom Jedusor a-t-il demandé deux fois à Poudlard ?|Professeur de défense contre les forces du Mal|Bibliothécaire|Directeur de Serpentard|Garde-chasse|Après son refus, aucun professeur n’a tenu plus d’un an à ce poste.
+voldemort-13|Dans quelle boutique Jedusor a-t-il travaillé après l’école ?|Chez Barjow et Beurk|Chez Ollivander|Chez Fleury et Bott|Chez Gringotts|Il soutirait aux gens de précieux objets magiques.
+voldemort-14|Lequel des Malefoy a menti à Voldemort en disant que Harry était mort ?|Narcissa|Drago|Lucius|Abraxas|Elle ne voulait qu’une chose : retrouver son fils.
+voldemort-15|Que se passait-il dans le septième tome quand on prononçait le nom de Voldemort ?|Les Rafleurs arrivaient aussitôt|On perdait la voix|La lumière s’éteignait|La Marque des Ténèbres apparaissait|Le nom était frappé d’un tabou : le courage trahissait la cachette.
+voldemort-16|Quel était le nom de famille de la mère de Voldemort ?|Gaunt|Lestrange|Peverell|Carrow|Elvis, Morfin et Mérope étaient les derniers descendants de Serpentard.
+voldemort-17|Le père de Voldemort était un Moldu.|Cela n’a pas empêché Voldemort de prêcher la pureté du sang.
+voldemort-18|C’est Drago Malefoy qui a tué Dumbledore.|Il l’a désarmé mais n’a pas pu le tuer. C’est Rogue, à la demande de Dumbledore lui-même.
+voldemort-19|Ce que Voldemort craint le plus, c’est la mort.|C’est pour cela qu’il a partagé son âme en morceaux.
+voldemort-20|Bellatrix Lestrange était la sœur de Narcissa Malefoy.|La troisième sœur était Andromeda, la mère de Tonks.
+nauczyciele-01|Qu’enseigne le professeur McGonagall ?|La métamorphose|Les sortilèges|L’astronomie|Les potions|Elle a commencé son premier cours en changeant son bureau en cochon.
+nauczyciele-02|En quel animal le professeur McGonagall se change-t-elle ?|En chat|En hibou|En cerf|En loutre|Les marques autour des yeux correspondent à ses lunettes.
+nauczyciele-03|Qu’enseigne Hagrid à partir de la troisième année ?|Les soins aux créatures magiques|La botanique|Le vol|La défense contre les forces du Mal|Son prédécesseur a pris sa retraite pour profiter des membres qui lui restaient.
+nauczyciele-04|Qui enseigne la botanique ?|Pomona Chourave|Sibylle Trelawney|Renée Bibine|Pompom Pomfresh|Elle est aussi directrice de Poufsouffle.
+nauczyciele-05|Qu’a de particulier le professeur Binns, qui enseigne l’histoire de la magie ?|C’est un fantôme|Il est aveugle|Il parle en vers|Il enseigne en dormant|Il s’est assoupi devant le feu et s’est levé pour aller en cours sans son corps.
+nauczyciele-06|Quelle matière enseigne Sibylle Trelawney ?|La divination|L’arithmancie|Les runes anciennes|L’étude des Moldus|Chaque année, elle prédit la mort de l’un de ses élèves.
+nauczyciele-07|Qui a remplacé Trelawney en divination ?|Le centaure Firenze|Severus Rogue|Le professeur Vector|Rita Skeeter|Son cours avait lieu dans une salle transformée en forêt.
+nauczyciele-08|Qui est le directeur de Serdaigle ?|Filius Flitwick|Horace Slughorn|Aurora Sinistra|Severus Rogue|Il monte sur une pile de livres pour voir la classe.
+nauczyciele-09|Comment s’appellent les examens de cinquième année ?|Les BUSE|Les ASPIC|Le baccalauréat|Les RUNES|C’est le Brevet Universel de Sorcellerie Élémentaire.
+nauczyciele-10|Quels examens passe-t-on à la fin de Poudlard ?|Les ASPIC|Les BUSE|Les Diplômes de Merlin|Les Grandes Épreuves|Accumulation de Sorcellerie Particulièrement Intensive et Contraignante.
+nauczyciele-11|Quelle est la pire note possible aux BUSE ?|Troll|Désolant|Piètre|Gnome|Fred et George ont dû longtemps jurer que ce n’était pas une blague.
+nauczyciele-12|Qui dirige l’infirmerie ?|Madame Pomfresh|Madame Pince|Madame Bibine|Madame Chourave|Elle répare les os cassés en quelques secondes et la mauvaise humeur au chocolat.
+nauczyciele-13|Qui veille sur la bibliothèque de Poudlard ?|Madame Pince|Miss Teigne|Mrs Figg|Madame Guipure|Sa réaction à du chocolat parmi les livres est entrée dans l’histoire.
+nauczyciele-14|Qui est le concierge de Poudlard ?|Argus Rusard|Mondingus Fletcher|Stan Rocade|Abelforth|Il rêve du retour des punitions avec des chaînes.
+nauczyciele-15|Quel prénom manque ? Albus Perceval Wulfric … Dumbledore|=|Le nom complet a été lu à l’audience de Harry.
+nauczyciele-16|Qui enseignait l’étude des Moldus et est morte au début du septième tome ?|Charity Burbage|Bathsheda Babbling|Septima Vector|Wilhelmina Gobe-Planche|Voldemort l’a donnée à manger à Nagini.
+nauczyciele-17|Argus Rusard est un Cracmol.|Il a essayé d’apprendre la magie par correspondance avec Vitmagic.
+nauczyciele-18|Hagrid a terminé Poudlard avec les félicitations.|Il a été renvoyé en troisième année et sa baguette a été brisée.
+nauczyciele-19|Dumbledore a vaincu en duel le mage noir Grindelwald.|C’était en 1945, comme le dit la carte des Chocogrenouilles.
+nauczyciele-20|Rogue a enseigné les potions à Poudlard pendant les sept tomes.|Il a ensuite enseigné la défense contre les forces du Mal, et dans le septième tome il était directeur.
+domy-01|Quel animal est l’emblème de Gryffondor ?|Le lion|L’aigle|Le serpent|Le blaireau|Les couleurs de la maison sont le rouge et l’or.
+domy-02|Qui orne le blason de Poufsouffle ?|Un blaireau|Un ours|Un renard|Un lion|Le blaireau attaque rarement le premier, mais il sait se défendre.
+domy-03|Quel animal figure dans les livres sur le blason de Serdaigle ?|Un aigle|Un corbeau|Un hibou|Un faucon|Les films l’ont remplacé par un corbeau, à cause du nom anglais, Ravenclaw.
+domy-04|Quelle qualité compte le plus à Serpentard ?|L’ambition|La patience|Le courage|Le savoir|Sans oublier la ruse et la fierté des ancêtres.
+domy-05|Qu’est-ce qui répartit les élèves entre les maisons ?|Le Choixpeau magique|Un miroir|La Coupe de Feu|Le directeur|Il y a mille ans, il appartenait à Godric Gryffondor.
+domy-06|Quel fantôme est celui de Poufsouffle ?|Le Moine Gras|La Dame Grise|Le Baron Sanglant|Nick Quasi-Sans-Tête|Le plus gentil des fantômes de l’école, toujours prêt à donner une seconde chance.
+domy-07|De qui même Peeves a-t-il peur ?|Du Baron Sanglant|Du Moine Gras|De Rusard|De la Dame Grise|Le fantôme de Serpentard est couvert de sang argenté.
+domy-08|Où se trouve la salle commune de Serpentard ?|Dans les cachots, sous le lac|En haut d’une tour|À côté des cuisines|Derrière la bibliothèque|Une lumière verdâtre y entre à travers l’eau.
+domy-09|Que faut-il faire pour entrer dans la salle commune de Serdaigle ?|Résoudre une énigme|Donner un mot de passe|Frapper un tonneau|Montrer sa baguette|Si tu ne connais pas la réponse, tu attends quelqu’un de plus malin.
+domy-10|À côté de quoi se trouve la salle commune de Poufsouffle ?|Des cuisines|De la bibliothèque|De l’infirmerie|De la volière|Les Poufsouffle ont le chemin le plus court pour grignoter la nuit.
+domy-11|Qu’est-ce qui indique le nombre de points des maisons ?|De gigantesques sabliers|Un tableau|Des bougies|Des drapeaux|À la place du sable, ce sont des pierres précieuses qui s’écoulent.
+domy-12|Quelles pierres contient le sablier de Gryffondor ?|Des rubis|Des émeraudes|Des saphirs|Des diamants|Serpentard a des émeraudes et Serdaigle des saphirs.
+domy-13|À quelle maison appartient Luna Lovegood ?|Serdaigle|Poufsouffle|Gryffondor|Serpentard|Ses camarades cachaient ses affaires, et elle attendait calmement qu’elles reviennent.
+domy-14|De quelle maison était Cedric Diggory ?|Poufsouffle|Serdaigle|Gryffondor|Serpentard|Il était capitaine et attrapeur de son équipe.
+domy-15|Quel objet appartenait à Rowena Serdaigle ?|Un diadème|Une coupe|Une épée|Un médaillon|L’inscription dit que l’esprit est le plus grand des trésors.
+domy-16|Comment appelle-t-on un élève sur lequel le Choixpeau hésite plus de cinq minutes ?|Un Chapeauflou|Un Indécis|Un Fatigue-chapeau|Un Deux-maisons|McGonagall et Peter Pettigrow étaient dans ce cas.
+domy-17|Le Choixpeau a envisagé d’envoyer Hermione à Serdaigle.|Finalement, le courage et Gryffondor l’ont emporté.
+domy-18|Tous les mages noirs venaient de Serpentard.|Peter Pettigrow, qui a trahi les Potter, était à Gryffondor.
+domy-19|Severus Rogue était directeur de Serdaigle.|Il était directeur de Serpentard. À Serdaigle, c’est Flitwick.
+domy-20|Salazar Serpentard a quitté l’école après une dispute avec les autres fondateurs.|Il ne voulait pas accepter les enfants de Moldus. Il a laissé derrière lui la Chambre.
+zamek-01|Qu’est-ce qui flotte dans les airs au-dessus des tables de la Grande Salle ?|Des chandelles|Des lanternes en papier|Des tapis volants|Des citrouilles en fer|À Halloween, des citrouilles sculptées s’y ajoutent.
+zamek-02|À quoi ressemble le plafond enchanté de la Grande Salle ?|Au ciel du dehors|Au fond du lac|À un plan de l’école|À une forêt|Hermione l’avait lu dans « L’Histoire de Poudlard ».
+zamek-03|Combien d’escaliers y a-t-il à Poudlard ?|=|Le vendredi, certains mènent tout à fait ailleurs.
+zamek-04|Qui garde l’entrée de la tour de Gryffondor ?|La Grosse Dame|Une gargouille de pierre|Un chevalier de fer|Un saule|Sans mot de passe, on n’entre pas, même en la réveillant en pleine nuit.
+zamek-05|Qu’est-ce qui garde l’entrée du bureau directorial ?|Une gargouille de pierre|Un chien à trois têtes|Un tableau de fruits|Une armure|Les mots de passe de Dumbledore sont souvent des noms de friandises.
+zamek-06|Que faut-il faire pour entrer dans les cuisines ?|Chatouiller la poire du tableau|Frapper trois fois|Déplacer une armure|Dire « bon appétit »|La poire glousse et devient une poignée de porte.
+zamek-07|Comment s’appelle la salle qui apparaît quand on en a vraiment besoin ?|La Salle sur Demande|La Chambre des Miroirs|La Salle des Grands Besoins|La Pièce des Rêves|Dumbledore est tombé dessus un jour en cherchant… un pot de chambre.
+zamek-08|Que voit-on dans le miroir du Riséd ?|Son plus grand désir|L’avenir|Ses mensonges|Son ennemi|Lis le nom à l’envers et tu obtiendras « désir ».
+zamek-09|Qui est Peeves ?|Un esprit frappeur|Un elfe|Un portrait|Le fantôme d’un élève|Il n’a salué, chapeau bas, que les jumeaux Weasley le jour de leur départ.
+zamek-10|Qui habite la cabane en bordure de la Forêt interdite ?|Hagrid|Rusard|Firenze|Le professeur Brûlopot|D’énormes citrouilles poussent à côté chaque année.
+zamek-11|Qu’est-ce qui vit dans le lac du château et aime les toasts ?|Un calmar géant|Un dragon d’eau|Un hippocampe|Une tortue géante|Il a aidé un jour un garçon tombé à l’eau à remonter dans la barque.
+zamek-12|Comment les première année arrivent-ils au château pour la première fois ?|En barque sur le lac|En diligence|Sur des balais|À pied par la forêt|Hagrid les guide avec une lanterne.
+zamek-13|Qui tire les diligences des élèves plus âgés ?|Les Sombrals|Les licornes|Personne, elles roulent seules|Les centaures|La plupart des élèves ne les voient pas.
+zamek-14|Qu’est-ce qui permet à un élève de transplaner depuis le parc de Poudlard ?|Rien, c’est impossible là-bas|Une bonne baguette|L’accord du directeur|La fonction de préfet|Hermione le répète sans cesse, car personne n’a lu « L’Histoire de Poudlard ».
+zamek-15|Où se trouve Poudlard ?|En Écosse|Au pays de Galles|En Irlande|À Londres|Un Moldu n’y voit que des ruines avec un panneau d’avertissement.
+zamek-16|Que signifie la devise de Poudlard, « Draco dormiens nunquam titillandus » ?|Ne jamais chatouiller un dragon qui dort|Le dragon veille sur le savoir|Qui apprend volera|La sagesse avant le feu|Rowling voulait simplement une devise pratique.
+zamek-17|Les personnages des portraits peuvent rendre visite à d’autres tableaux.|Phineas Nigellus faisait la navette entre Poudlard et le square Grimmaurd.
+zamek-18|La télévision et les ordinateurs marchent à Poudlard.|Il y a trop de magie dans l’air, et l’électronique devient folle.
+zamek-19|Poudlard a été fondé par quatre sorciers il y a plus de mille ans.|Godric Gryffondor, Helga Poufsouffle, Rowena Serdaigle et Salazar Serpentard.
+zamek-20|Les garçons peuvent entrer librement dans les dortoirs des filles à la tour de Gryffondor.|L’escalier se change en toboggan. Ron l’a testé en personne.
+quidditch-01|Combien de joueurs compte une équipe de Quidditch ?|Sept|Cinq|Onze|Neuf|Trois poursuiveurs, deux batteurs, un gardien et un attrapeur.
+quidditch-02|À quel poste joue Harry ?|Attrapeur|Gardien|Poursuiveur|Batteur|C’était le plus jeune attrapeur depuis un siècle.
+quidditch-03|Combien de points rapporte la capture du Vif d’or ?|=|Cela met fin au match et fait en général gagner. En général.
+quidditch-04|Combien de points vaut un but ?|=|Il faut lancer le Souafle dans l’un des trois anneaux.
+quidditch-05|Comment s’appelle la balle avec laquelle on marque des buts ?|Le Souafle|Le Cognard|Le Vif d’or|Le Gobelin|Il est rouge et de la taille d’un ballon de foot.
+quidditch-06|Que font les Cognards ?|Ils essaient de faire tomber les joueurs|Ils affichent le score|Ils brillent après un but|Ils fuient l’attrapeur|Les batteurs les renvoient vers les adversaires.
+quidditch-07|Quel balai Harry a-t-il reçu en première année ?|Un Nimbus 2000|Un Éclair de Feu|Un Brossdur 7|Une Comète 260|Il est arrivé par hibou dans un paquet difficile à cacher.
+quidditch-08|Qui commentait les matchs avec passion et force digressions ?|Lee Jordan|Colin Crivey|Seamus Finnigan|Ernie Macmillan|Le professeur McGonagall devait sans cesse le rappeler à l’ordre.
+quidditch-09|Qui était capitaine de Gryffondor quand Harry est entré dans l’équipe ?|Olivier Dubois|Charlie Weasley|Angelina Johnson|Marcus Flint|Après l’école, il a rejoint la réserve du Club de Flaquemare.
+quidditch-10|Quelle équipe Ron soutient-il ?|Les Canons de Chudley|Les Harpies de Holyhead|Les Frelons de Wimbourne|Les Faucons de Falmouth|Ils ont gagné le championnat pour la dernière fois en 1892.
+quidditch-11|À quel poste Viktor Krum joue-t-il dans l’équipe de Bulgarie ?|Attrapeur|Gardien|Batteur|Il est entraîneur|Il a joué la finale de la Coupe du Monde alors qu’il était encore élève.
+quidditch-12|Comment s’appelle le piqué trompeur qu’exécute Krum ?|La Feinte de Wronski|La Boucle bulgare|La Spirale de la mort|L’Attaque du faucon|Du nom de Josef Wronski, un attrapeur de Grodzisk, en Pologne.
+quidditch-13|Comment s’appelle l’équipe polonaise où jouait Josef Wronski ?|Les Gobelins de Grodzisk|Les Dragons de Cracovie|Les Planeurs de Leszno|Les Sirènes de Varsovie|« Le Quidditch à travers les âges » la mentionne.
+quidditch-14|Quel oiseau a été l’ancêtre du Vif d’or ?|Le Vivet doré|Le colibri|Le Jobarbille|Le phénix|Ces oiseaux ont été protégés, et une balle en métal les a remplacés.
+quidditch-15|Qui arbitrait et enseignait le vol à Poudlard ?|Madame Bibine|Madame Pince|Le professeur Sinistra|Le professeur Vector|Elle a les yeux jaunes comme un faucon.
+quidditch-16|Les Moldus aussi jouent au quidditch. Comment s’appelle ce sport aujourd’hui ?|Quadball|Broomball|Snitch|Hoopball|Il a changé de nom en 2022. Les joueurs tiennent le balai entre leurs jambes.
+quidditch-17|Un match de Quidditch dure exactement 90 minutes.|Il dure jusqu’à la capture du Vif d’or. Le record serait de trois mois.
+quidditch-18|En finale de la Coupe du Monde, Krum a attrapé le Vif d’or, mais la Bulgarie a perdu.|L’Irlande avait 170 points et la Bulgarie 160.
+quidditch-19|Au Quidditch, il y a pas moins de 700 façons de commettre une faute.|On les a toutes vues à la finale de la Coupe du Monde de 1473.
+quidditch-20|Fred et George jouaient poursuiveurs.|Ils étaient batteurs, et excellents.
+zaklecia-01|Quel sortilège désarme l’adversaire ?|=|C’est la marque de Harry, même s’il l’a vu pour la première fois chez Rogue.
+zaklecia-02|Que fait le sortilège Lumos ?|Il éclaire le bout de la baguette|Il ouvre les portes|Il allume un feu|Il guérit|On l’éteint avec le mot Nox.
+zaklecia-03|Quel sortilège ouvre les serrures ?|=|Hermione l’a utilisé dès la première année.
+zaklecia-04|Quel sortilège fait léviter les objets ?|Wingardium Leviosa|Diffindo|Oubliettes|Collaporta|Ron s’en est servi pour assommer un troll avec sa propre massue.
+zaklecia-05|Quel sortilège repousse les Détraqueurs ?|Spero Patronum|Riddikulus|Protego|Finite|Il faut penser à son souvenir le plus heureux.
+zaklecia-06|Que faut-il dire pour qu’un objet vienne à soi ?|=|Le Nimbus ou l’Éclair de Feu doit quand même arriver de quelque part.
+zaklecia-07|Quel sortilège tue ?|Avada Kedavra|Endoloris|Impero|Stupéfix|Une seule personne y a survécu.
+zaklecia-08|Combien y a-t-il de sortilèges Impardonnables ?|Trois|Un|Cinq|Sept|Utiliser l’un d’eux contre un être humain valait Azkaban à vie.
+zaklecia-09|Que fait le sortilège de l’Imperium ?|Il donne le contrôle de la victime|Il fait souffrir|Il tue|Il endort|Harry a appris à y résister aux cours du faux Maugrey.
+zaklecia-10|Quel sortilège rend un Épouvantard ridicule ?|=|Mais le plus important, c’est le rire.
+zaklecia-11|Que faut-il crier pour stupéfier un adversaire ?|Stupéfix|Paralyso|Knock-out|Glaciatus|La personne touchée perd connaissance.
+zaklecia-12|Quel sortilège efface la mémoire ?|Oubliettes|Legilimens|Confundo|Assurdiato|Lockhart le réussissait vraiment à la perfection.
+zaklecia-13|Quel sortilège nettoie et récure ?|Récurvite|Reducto|Incendio|Serpensortia|James Potter s’en est servi pour remplir de mousse la bouche de Rogue.
+zaklecia-14|Quel sortilège crée de l’eau ?|=|Harry a essayé de faire boire Dumbledore avec dans la grotte.
+zaklecia-15|Que fait le sortilège Sonorus ?|Il amplifie la voix|Il joue de la musique|Il fait taire|Il réveille les dormeurs|Grâce à lui, tout le stade entendait Ludo Verpey.
+zaklecia-16|Quel sortilège de Rogue fait que les autres n’entendent qu’un bourdonnement ?|Assurdiato|Silencio|Sourdinam|Bloclang|Idéal pour bavarder en cours.
+zaklecia-17|Un sorcier expérimenté peut lancer un sort sans le prononcer.|À Poudlard, on l’apprend en sixième année.
+zaklecia-18|On peut créer un bon repas à partir de rien grâce à la magie.|C’est l’une des cinq exceptions à la loi de Gamp.
+zaklecia-19|Aucun sortilège ne ramène les morts à la vie.|Même la Pierre de Résurrection n’appelle qu’une ombre.
+zaklecia-20|Seuls les adultes peuvent lancer un Patronus.|Harry l’a maîtrisé à treize ans, puis l’a appris à d’autres.
+eliksiry-01|Que fait le Polynectar ?|Il change en une autre personne|Il donne de la force|Il endort|Il rajeunit|Il agit pendant une heure, et on s’habitue mal à son goût.
+eliksiry-02|Qu’ajoute-t-on tout à la fin dans le Polynectar ?|Un petit bout de la personne en qui on se change|Une larme de phénix|Un grain de poivre|Une baguette|En général, c’est un cheveu. Un poil de chat ne convient pas.
+eliksiry-03|Qu’est-ce que l’Amortentia ?|Le philtre d’amour le plus puissant|Un poison|Une potion de vérité|Un remède contre le rhume|Chacun y sent ce qu’il aime le plus.
+eliksiry-04|Que fait le Veritaserum ?|Il force à dire la vérité|Il guérit les blessures|Il rend invisible|Il endort|Trois gouttes suffisent. Rogue en a menacé Harry.
+eliksiry-05|À quoi sert le Poussoss ?|À faire repousser les os|À faire pousser les cheveux|À redresser les dents|À laver les chaudrons|Au lieu de réparer une fracture, Lockhart avait fait disparaître les os.
+eliksiry-06|Qu’est-ce qu’un bézoard ?|Une pierre de l’estomac d’une chèvre|Une racine des marais|Une corne de licorne|Une sorte de champignon|Il sauve de la plupart des poisons.
+eliksiry-07|Que fait une Mandragore quand on la sort de son pot ?|Elle crie|Elle chante|Elle s’enfuit|Elle fleurit|Le cri d’une adulte est mortel, d’où les cache-oreilles.
+eliksiry-08|À quoi ont servi les Mandragores mûres à Poudlard ?|À ranimer les victimes pétrifiées|À endormir Touffu|À empoisonner le Basilic|À faire un gâteau|On a su qu’elles étaient mûres quand elles ont voulu aller dans le pot des autres.
+eliksiry-09|Qu’est-ce que le Filet du Diable n’aime pas ?|La lumière et la chaleur|La musique|L’eau|Le froid|Hermione a oublié un instant qu’elle était sorcière et a cherché des allumettes.
+eliksiry-10|Quelle plante faisait la fierté de Neville en cinquième année ?|Le Mimbulus Mimbletonia|La Tentacula vénéneuse|Une Mandragore|Le Bulbe sauteur|Elle se défend en projetant une sève puante.
+eliksiry-11|Quel élève faisait le plus souvent exploser son chaudron chez Rogue ?|Neville Londubat|Dean Thomas|Terry Boot|Blaise Zabini|Rogue était sa plus grande peur, comme l’a révélé l’Épouvantard.
+eliksiry-12|Qu’obtient-on en ajoutant de la racine d’asphodèle en poudre à une infusion d’armoise ?|Le philtre de Mort Vivante|Une potion de chance|L’Amortentia|La potion Tue-Loup|C’est par cette question que Rogue a commencé son premier cours avec Harry.
+eliksiry-13|Pour qui Rogue préparait-il chaque mois la potion Tue-Loup ?|Pour Lupin|Pour Dumbledore|Pour Rusard|Pour Maugrey|Grâce à elle, le loup-garou garde sa raison à la pleine lune.
+eliksiry-14|De quelle couleur est un Felix Felicis bien préparé ?|Or fondu|Argent|Rouge sang|Bleu ciel|Ses gouttes sautent au-dessus du chaudron comme des poissons rouges.
+eliksiry-15|Quelle plante guérit les blessures et se trouve dans le sac d’Hermione ?|Le dictame|L’ortie|La Branchiflore|Le Bubobulb|Elle en a soigné Ron après son désartibulement.
+eliksiry-16|Combien d’usages du sang de dragon Dumbledore a-t-il découverts ?|=|Le douzième serait le nettoyage des fours.
+eliksiry-17|Neville s’est révélé un génie de la botanique.|Après la guerre, il a enseigné cette matière à Poudlard.
+eliksiry-18|On a le droit de boire du Felix Felicis avant une compétition ou un examen.|C’est interdit dans le sport, aux examens et aux élections.
+eliksiry-19|Hermione a préparé du Polynectar en deuxième année dans des toilettes de l’école.|Cela a pris environ un mois, avec Mimi pour voisine de cabine.
+eliksiry-20|Un philtre d’amour crée un véritable amour.|Seulement une forte toquade ou une obsession, comme le soulignait Slughorn.
+przedmioty-01|Qui a vendu sa baguette à Harry ?|Garrick Ollivander|Mr Barjow|Madame Guipure|Gregorovitch|Il se souvient de toutes les baguettes qu’il a vendues.
+przedmioty-02|De quel bois est faite la baguette de Harry ?|De houx|De chêne|D’if|De saule|Celle de Voldemort est en bois d’if.
+przedmioty-03|Qu’y a-t-il au cœur de la baguette de Harry ?|Une plume de phénix|Un crin de licorne|Un ventricule de dragon|Un cheveu de Vélane|La plume vient de Fumseck, le phénix de Dumbledore.
+przedmioty-04|Selon Ollivander, qui choisit qui ?|La baguette choisit le sorcier|Le sorcier choisit la baguette|C’est le vendeur|C’est le Choixpeau|Quand une baguette n’est pas vraiment à toi, cela se sent.
+przedmioty-05|Qu’est-ce que Harry a reçu pour son premier Noël à Poudlard, avec un mot non signé ?|Une cape d’invisibilité|La Carte du Maraudeur|Une montre|Un Scrutoscope|Elle avait appartenu à son père, et Dumbledore l’avait gardée.
+przedmioty-06|À quoi sert une Pensine ?|À regarder des souvenirs|À apprendre des langues|À se laver les cheveux|À prédire le temps|Un souvenir est un fil argenté qu’on tire de sa tête avec une baguette.
+przedmioty-07|Que fait une Beuglante ?|Elle hurle le contenu de la lettre|Elle chante des sérénades|Elle réveille à l’aube|Elle compte les hiboux|Si on ne l’ouvre pas, elle explose : mieux vaut en finir tout de suite.
+przedmioty-08|Que fait un Rapeltout ?|Il devient rouge quand on a oublié quelque chose|Il dit ce qu’on a oublié|Il note les devoirs|Il sonne pour les cours|Hélas, il ne dit pas ce qu’on a oublié. Neville en sait quelque chose.
+przedmioty-09|Que fait un Scrutoscope ?|Il signale quelqu’un d’indigne de confiance|Il imite les signatures|Il mesure la pression|Il indique le chemin|Harry gardait le sien dans une chaussette, et il sifflait à cause de Croûtard.
+przedmioty-10|Qu’utilise-t-on pour voyager par la cheminée ?|De la poudre de Cheminette|Un Portoloin|Un balai|Un Retourneur de Temps|Dis clairement ta destination, sinon tu finiras dans l’Allée des Embrumes.
+przedmioty-11|De quoi Rita Skeeter se servait-elle pour ses interviews ?|D’une Plume à Papote|D’un dictaphone|D’un Scrutoscope|D’une Beuglante|La plume enjolivait toute seule chaque réponse.
+przedmioty-12|Dans le conte des trois frères, sur quel arbre la Mort a-t-elle pris la baguette invincible ?|Sur un sureau|Sur un ébénier|Sur un if|Sur un frêne|C’est de là que vient le nom de la plus célèbre des baguettes.
+przedmioty-13|Qui a donné les Reliques aux trois frères du conte ?|La Mort|Merlin|Un dragon|Un roi|La Mort était furieuse que les frères l’aient bernée.
+przedmioty-14|Quel symbole Xenophilius Lovegood portait-il au cou ?|Le signe des Reliques de la Mort|La Marque des Ténèbres|Le blason de Serdaigle|Une fleur de sureau|Krum l’a pris pour la marque de Grindelwald.
+przedmioty-15|Que contenait le petit sac en perles d’Hermione ?|Une tente, des livres et des vêtements|Juste une baguette|Un chaton|Un Retourneur de Temps de rechange|Tout cela grâce à un sortilège d’Extension indétectable.
+przedmioty-16|À quoi servent les Oreilles à rallonge ?|À écouter aux portes|À voler|À parler aux serpents|À écouter la radio|L’invention de Fred et George a été très utile square Grimmaurd.
+przedmioty-17|La Carte du Maraudeur montre où se trouve chacun à Poudlard.|Ni une cape ni le Polynectar ne peuvent la tromper.
+przedmioty-18|Un Retourneur de Temps ressemble à un collier avec un petit sablier.|Un tour fait reculer d’une heure.
+przedmioty-19|Un Portoloin doit avoir la forme d’une clé.|Il peut être n’importe quoi : une botte, un journal, une coupe.
+przedmioty-20|Les capes d’invisibilité marchent toujours et ne s’usent jamais.|Les capes ordinaires s’usent avec les années. Celle de Harry fait exception.
+smoki-01|Comment Hagrid a-t-il appelé son dragon ?|Norbert|Touffu|Aragog|Draco|Des années plus tard, on a découvert que c’était Norberta : les femelles sont plus féroces.
+smoki-02|De quelle race était le dragon de Hagrid ?|Norvégien à crête|Magyar à pointes|Boutefeu chinois|Noir des Hébrides|Il est sorti de l’œuf sur la table d’une cabane en bois.
+smoki-03|Comment Hagrid a-t-il obtenu l’œuf de dragon ?|Il l’a gagné aux cartes|Il l’a trouvé dans la forêt|Il l’a acheté sur le Chemin de Traverse|Charlie le lui a donné|L’inconnu à la capuche tenait beaucoup à s’en débarrasser.
+smoki-04|Quel dragon Fleur Delacour a-t-elle affronté au tournoi ?|Un Vert gallois|Un Pansedefer ukrainien|Un Dent-de-vipère du Pérou|Un Cornelongue roumain|Elle l’a endormi, mais un ronflement a mis le feu à sa jupe.
+smoki-05|Quel dragon Viktor Krum a-t-il affronté au tournoi ?|Un Boutefeu chinois|Un Opalœil des antipodes|Un Noir des Hébrides|Un Norvégien à crête|Il l’a touché à l’œil avec un sort, mais le dragon a piétiné une partie des œufs.
+smoki-06|Quel dragon Cedric Diggory a-t-il affronté au tournoi ?|Un Suédois à museau court|Un Magyar à pointes|Un Vert gallois|Un Pansedefer ukrainien|Il a changé un rocher en labrador pour distraire le dragon.
+smoki-07|Que devaient prendre les champions aux dragons ?|Un œuf d’or|Une écaille|Une dent|Une couronne|L’œuf contenait l’indice de la deuxième tâche.
+smoki-08|Quelle est la plus grande race de dragons ?|Le Pansedefer ukrainien|Le Magyar à pointes|Le Vert gallois|Le Dent-de-vipère du Pérou|Il pèse environ six tonnes et vole lentement, mais personne ne rit.
+smoki-09|Quel dragon est à la fois le plus petit et le plus rapide ?|Le Dent-de-vipère du Pérou|Le Suédois à museau court|L’Opalœil des antipodes|Le Cornelongue roumain|Il a des crocs venimeux et un goût inquiétant pour les humains.
+smoki-10|De quelle couleur est le feu du Suédois à museau court ?|Bleu|Vert|Noir|Rose|Sa peau est aussi d’un bleu argenté, et on en fait des gants.
+smoki-11|D’où vient l’Opalœil des antipodes ?|De Nouvelle-Zélande|Du Pérou|D’Islande|Du Japon|Beaucoup le trouvent le plus beau des dragons. Ses yeux n’ont pas de pupille.
+smoki-12|Combien de races pures de dragons Norbert Dragonneau décrit-il ?|Dix|Trois|Sept|Vingt et une|Il existe aussi des croisements, mais ils sont rares.
+smoki-13|Qui est venu chercher Norbert sur la plus haute tour du château ?|Des amis de Charlie|Des gardiens de zoo|Dumbledore|Un marchand de l’Allée des Embrumes|Ils sont venus de nuit sur des balais. Ensuite, Harry et Hermione ont oublié la cape sur la tour.
+smoki-14|Combien de sorciers faut-il à peu près pour stupéfixer un dragon ?|Plusieurs à la fois|Un seul suffit|Cent|C’est impossible|La peau de dragon repousse les sorts isolés.
+smoki-15|Depuis quelle année les sorciers n’ont-ils plus le droit d’élever des dragons ?|=|Ron le rappelle en voyant l’œuf chez Hagrid.
+smoki-16|Quelle partie du dragon Mr Ollivander met-il dans ses baguettes ?|Le ventricule|Une écaille|Une griffe|Une moustache|Ces baguettes apprennent vite des sorts spectaculaires.
+smoki-17|Le dragon qui gardait les coffres de Gringotts avait été dressé avec du bruit.|Les gobelins agitaient des instruments sonores qu’il associait à la douleur.
+smoki-18|Un dragon est facile à apprivoiser si on l’élève depuis l’œuf.|Hagrid a essayé. Bilan : des morsures et une expédition en haut d’une tour.
+smoki-19|Les dragons ont le niveau de danger le plus élevé dans le classement du ministère.|Cinq X signifient : tueur de sorciers reconnu.
+smoki-20|Le Vert gallois passe pour l’une des races les plus calmes.|Il préfère les moutons aux humains et niche haut dans les montagnes.
+niebezpieczne-01|Que se passe-t-il si on regarde un Basilic droit dans les yeux ?|On meurt|On s’endort|On devient aveugle|On se change en serpent|Si on ne voit que son reflet, on est pétrifié.
+niebezpieczne-02|Quel chant est mortel pour le Basilic ?|Celui du coq|Celui du phénix|Celui du hibou|Celui du paon|Voilà pourquoi quelqu’un a étranglé les coqs de Hagrid dans le deuxième tome.
+niebezpieczne-03|Selon la légende, comment naît un Basilic ?|Un crapaud couve un œuf de poule|Un serpent avale un bijou|Un dragon s’accouple avec un serpent|Un corbeau pond à minuit|Le premier a été créé par Herpo, un mage noir grec.
+niebezpieczne-04|Quelles créatures fuient le Basilic ?|Les araignées|Les rats|Les chats|Les chauves-souris|C’était l’indice : « Suivez les araignées ».
+niebezpieczne-05|Qu’est-ce qu’une Acromentule ?|Une araignée géante qui parle|Un scorpion venimeux|Un serpent à trois têtes|Une plante carnivore|Aragog savait parler et aimait beaucoup Hagrid.
+niebezpieczne-06|Pourquoi Aragog a-t-il laissé ses enfants manger Harry et Ron ?|Ils étaient entrés chez eux|Ils sentaient le bacon|Ils avaient tué une mouche|Hagrid le lui avait ordonné|Il n’a pas voulu priver ses enfants de viande fraîche venue d’elle-même.
+niebezpieczne-07|Combien de X le ministère attribue-t-il aux tueurs de sorciers ?|Cinq|Trois|Sept|Dix|Parmi eux : le Basilic, l’Acromentule, la Chimère et le Nundu.
+niebezpieczne-08|À quel animal ressemble le Nundu d’Afrique de l’Est ?|À un léopard géant|À un crocodile|À un éléphant|À une hyène|Il se déplace sans bruit, et son haleine transmet des maladies.
+niebezpieczne-09|Combien de sorciers faut-il au minimum pour maîtriser un Nundu ?|Cent|Dix|Trois|Mille|Beaucoup de spécialistes le jugent l’animal le plus dangereux du monde.
+niebezpieczne-10|Qu’est-ce que la Manticore a au bout de la queue ?|Un dard de scorpion|Un plumet|Une tête de serpent|Des piquants de hérisson|Avec en plus une tête d’homme et un corps de lion. On dit qu’elle fredonne en mangeant.
+niebezpieczne-11|De quels animaux se compose la Chimère ?|Le lion, la chèvre et le dragon|L’aigle et le cheval|Le serpent et le chat|Le taureau et l’homme|On ne l’a vaincue qu’une fois, et le vainqueur est ensuite tombé de cheval.
+niebezpieczne-12|Comment chasse le Moremplis ?|Il enveloppe les dormeurs comme une cape noire|Il saute des arbres|Il attire par son chant|Il crache du venin|Il ne laisse qu’un lit vide. Le Patronus marche contre lui.
+niebezpieczne-13|Combien de pattes a le Quintaped ?|Cinq|Quatre|Huit|Six|Il vit sur une île d’Écosse où aucune personne sensée ne va.
+niebezpieczne-14|Qu’a de particulier la corne de l’Éruptif ?|Elle contient un liquide explosif|Elle brille dans le noir|Elle guérit les blessures|Elle est en or|Les Lovegood en avaient une dans leur salon. Le salon ne s’en est pas remis.
+niebezpieczne-15|Quelles créatures cracheuses de feu les élèves de Hagrid élevaient-ils en quatrième année ?|Des Scroutts à pétard|Des Veracrasses|Des Niffleurs|Des Boursoufs|Un croisement de Manticore et de Crabe de Feu. Longtemps, personne n’a su où était la tête.
+niebezpieczne-16|Comment dompte-t-on un Kelpy, démon des eaux qui change de forme ?|En lui passant une bride|En lui donnant du lait|En lui chantant une berceuse|En lui montrant un miroir|Selon Norbert Dragonneau, le plus grand vit dans le loch Ness.
+niebezpieczne-17|La plupart des loups-garous ne sont dangereux qu’à la pleine lune.|L’exception, c’était Fenrir Greyback, qui mordait quelle que soit la lune.
+niebezpieczne-18|Hagrid a élevé Aragog quand il était encore élève.|Il le gardait dans un placard de l’école.
+niebezpieczne-19|Un hippogriffe attaque si on s’incline devant lui.|Il faut justement s’incliner, puis attendre qu’il s’incline à son tour.
+niebezpieczne-20|Les Chaporouges rôdent là où le sang a coulé.|Ils vivent dans des trous sur les champs de bataille et dans les cachots.
+zwierzeta-domowe-01|De quelle espèce était Hedwige ?|Une chouette harfang|Un grand-duc|Une chouette effraie|Une chevêche|Harry a trouvé son nom dans son manuel d’histoire de la magie.
+zwierzeta-domowe-02|Qui a offert Hedwige à Harry ?|Hagrid|Sirius|Dumbledore|Les Weasley|C’était un cadeau pour ses onze ans.
+zwierzeta-domowe-03|Comment s’appelle le chat roux d’Hermione ?|Pattenrond|Croûtard|Touffu|Moustache|Dès le début, il s’est méfié du rat de Ron, et il avait raison.
+zwierzeta-domowe-04|À quel animal magique Pattenrond est-il apparenté ?|Au Fléreur|Au Griffon|Au Demiguise|À l’hippogriffe|Les Fléreurs savent repérer un individu louche.
+zwierzeta-domowe-05|Quel animal est Trevor, le compagnon de Neville ?|Un crapaud|Un hibou|Une tortue|Un chat|La traduction polonaise en a fait une femelle nommée Teodora. Dans tous les cas, il s’échappe sans arrêt.
+zwierzeta-domowe-06|Comment s’appelle le vieux hibou des Weasley qui percute les fenêtres ?|Errol|Hermès|Hedwige|Archimède|Hermès était à Percy, une récompense pour son insigne de préfet.
+zwierzeta-domowe-07|Comment s’appelle le minuscule hibou que Sirius a donné à Ron ?|Coquecigrue|Pépin|Plumette|Sifflet|C’est Ginny qui a trouvé ce nom, et le hibou n’a plus voulu répondre à un autre.
+zwierzeta-domowe-08|À qui était Croûtard avant Ron ?|À Percy|À Bill|À Charlie|À Ginny|Percy a eu un hibou en devenant préfet, et le rat est passé à Ron.
+zwierzeta-domowe-09|Comment s’appelle le chien baveux et peureux de Hagrid ?|Crockdur|Touffu|Patmol|Médor|Dans les films, c’est un mâtin de Naples qui le joue.
+zwierzeta-domowe-10|Quel animal Ginny a-t-elle acheté dans le magasin de ses frères ?|Arnold le Boursouflet|Bob le hamster|Ben le Fléreur|Félix le Jobarbille|L’élevage de Boursoufs miniatures était une idée de Fred et George.
+zwierzeta-domowe-11|Quel nouveau nom a-t-on donné à Buck pour le cacher ?|Ventdebout|Bécot|Foudre|Greyback|Sous ce nouveau nom, il est retourné vivre chez Hagrid.
+zwierzeta-domowe-12|Quel animal un élève de première année peut-il emmener à Poudlard ?|Un hibou, un chat ou un crapaud|Un chien|Un perroquet|Un serpent|Le rat de Ron est passé par on ne sait quelle exception.
+zwierzeta-domowe-13|Comment s’appelle la chatte de Rusard ?|Miss Teigne|Mrs Figg|Madame Pince|Mrs Skower|En anglais, c’est Mrs Norris, un nom que Rowling a pris dans un roman de Jane Austen.
+zwierzeta-domowe-14|Qu’arrive-t-il à un phénix quand il vieillit ?|Il s’enflamme et renaît de ses cendres|Il se change en pierre|Il s’envole vers le sud|Il perd sa voix|Harry a cru qu’il venait de tuer l’oiseau du directeur.
+zwierzeta-domowe-15|Quelle voisine de Harry avait un nombre suspect de chats ?|Mrs Figg|Mrs Londubat|La tante Marge|La tante Muriel|Elle le surveillait en secret à la demande de Dumbledore.
+zwierzeta-domowe-16|Quel est le Patronus de Dumbledore ?|Un phénix|Une chèvre|Un aigle|Une licorne|Exactement comme son fidèle Fumseck.
+zwierzeta-domowe-17|Dans les films, Hedwige était surtout jouée par des mâles.|Ils sont plus blancs et plus légers que les femelles, donc plus faciles à porter au bras.
+zwierzeta-domowe-18|Pattenrond a aidé Sirius à entrer dans le château.|Il a même volé la liste des mots de passe de la tour.
+zwierzeta-domowe-19|Hedwige a survécu à toute la série.|Elle est morte dans le septième tome pendant la fuite de Privet Drive.
+zwierzeta-domowe-20|Fumseck est resté à Poudlard après la mort de Dumbledore.|Il a chanté une complainte et s’est envolé pour toujours.
+mroczne-istoty-01|Qui gardait les prisonniers à Azkaban ?|Les Détraqueurs|Les trolls|Les Basilics|Les loups-garous|Ils aspirent tous les souvenirs heureux des gens.
+mroczne-istoty-02|Que fait le Baiser du Détraqueur ?|Il aspire l’âme|Il ôte la mémoire|Il tue sur le coup|Il change en fantôme|La personne vit encore, mais il n’y a plus rien à l’intérieur.
+mroczne-istoty-03|En quoi se change un Épouvantard ?|En ce qu’on craint le plus|En votre double|En fantôme|En chat noir|Personne ne sait à quoi il ressemble quand il est seul.
+mroczne-istoty-04|En qui s’est changé l’Épouvantard de Neville ?|En Rogue|En Voldemort|En directeur|En sa grand-mère|Neville lui a mis les vêtements de sa grand-mère et un chapeau orné d’un vautour.
+mroczne-istoty-05|Que montrait l’Épouvantard de Lupin ?|La pleine lune|Un loup|Une balle en argent|Une cage vide|Les élèves ont cru que c’était une boule de cristal.
+mroczne-istoty-06|Que montrait l’Épouvantard d’Hermione à l’examen ?|McGonagall annonçant qu’elle avait tout raté|Un Basilic|Une bibliothèque brûlée|Malefoy|Elle est sortie en hurlant. Le reste de l’examen s’est passé à merveille.
+mroczne-istoty-07|Qui peut voir les Sombrals ?|Ceux qui ont vu la mort|Les professeurs seulement|Les Sang-Pur seulement|Personne|Harry les a vus après la mort de Cedric.
+mroczne-istoty-08|À quoi ressemblent les Sombrals ?|À des chevaux ailés squelettiques|À des loups ailés|À des cygnes noirs|À des chauves-souris géantes|Laids mais doux, avec un sens de l’orientation parfait.
+mroczne-istoty-09|Qu’est-ce qu’un Inferius ?|Un cadavre animé par la magie noire|Le fantôme d’un noyé|Un troll mutant|Une sorte de Détraqueur|Il n’est pas vivant, donc on ne peut pas lui faire peur.
+mroczne-istoty-10|De quoi les Inferi ont-ils peur ?|Du feu|De l’eau|De la musique|De l’argent|Dumbledore a entouré la barque d’un cercle de flammes.
+mroczne-istoty-11|Pourquoi J.K. Rowling a-t-elle inventé les Détraqueurs ?|Ils décrivent sa propre dépression|Elle avait peur des policiers|Elle en a rêvé dans un train|Elle les a vus sur un tableau|C’est cette impression qu’on ne sera plus jamais joyeux.
+mroczne-istoty-12|Qu’est-ce qu’un Obscurus ?|Une force obscure née de la magie refoulée|La malédiction d’une momie|Un dragon noir|L’ombre d’un fantôme|Il grandit chez un enfant qui cache son don par peur.
+mroczne-istoty-13|Que font les Strangulots ?|Ils noient les gens avec leurs longs doigts|Ils mettent le feu au foin|Ils volent de l’or|Ils empoisonnent le lait|Il faut briser leur prise. Lupin en avait un dans un aquarium.
+mroczne-istoty-14|Comment le Pitiponk attire-t-il les voyageurs dans les marais ?|Il se fait passer pour une lanterne vacillante|Il chante comme une sirène|Il les appelle par leur nom|Il leur montre de l’or|Il ressemble à une volute de fumée sur une seule jambe.
+mroczne-istoty-15|À quoi reconnaît-on un loup-garou d’un vrai loup ?|Au museau, aux yeux et à la queue|Au nombre de pattes|Au pelage bleu|À la troisième oreille|Les Maraudeurs ont eu cette question à l’examen. Ils avaient de l’entraînement.
+mroczne-istoty-16|Qu’était Sanguini, invité à la soirée de Slughorn ?|Un vampire|Un gobelin|Un loup-garou|Une goule|Le souci, c’est qu’il s’intéressait un peu trop aux filles.
+mroczne-istoty-17|Les Moldus ne voient pas les Détraqueurs, mais ils les ressentent.|Dudley a senti que le monde ne serait plus jamais gai.
+mroczne-istoty-18|Le rire vient à bout d’un Épouvantard.|C’est pour cela que Ron a mis des patins à roulettes à son araignée.
+mroczne-istoty-19|On peut guérir la morsure d’un loup-garou avec une potion.|La potion Tue-Loup ne fait qu’atténuer les symptômes.
+mroczne-istoty-20|Les Détraqueurs sont aveugles.|Ils sentent les émotions. Sirius s’est enfui en chien parce que ses sentiments étaient plus simples.
+walizka-newta-01|Qu’est-ce que le Niffleur adore ?|Tout ce qui brille|Les carottes|Les livres|Les bains|Il cache ses trésors dans la poche de son ventre, où il peut en mettre énormément.
+walizka-newta-02|Comment s’appelle le Botruc de la poche de Norbert Dragonneau ?|=|Il a du mal à se détacher, alors il habite dans la poche de poitrine de Norbert.
+walizka-newta-03|Que gardent les Botrucs ?|Les arbres dont on fait les baguettes|Des trésors|Des puits|Des œufs de dragon|On dirait des brindilles qui marchent.
+walizka-newta-04|Que sait faire le Demiguise ?|Se rendre invisible|Cracher du feu|Parler latin|Changer de taille|Avec ses poils, on tisse des capes d’invisibilité.
+walizka-newta-05|Que fait l’Occamy quand l’espace autour de lui change ?|Il grandit ou rapetisse pour le remplir|Il change de couleur|Il se met à chanter|Il disparaît|Norbert Dragonneau en a attrapé un avec une théière.
+walizka-newta-06|En quoi sont les coquilles d’œufs d’Occamy ?|En argent|En verre|En charbon|En glace|Ces œufs sont donc très tentants pour les voleurs.
+walizka-newta-07|Comment s’appelait l’Oiseau-tonnerre que Norbert ramenait en Arizona ?|=|Quand il bat des ailes, il déclenche des orages.
+walizka-newta-08|Quelle créature désigne un chef au cœur pur en s’inclinant devant lui ?|Le Qilin|Le Zouwu|L’hippogriffe|Le Sphinx|Cet être des légendes chinoises joue un rôle clé dans le troisième film.
+walizka-newta-09|Que sait faire le Zouwu, le chat géant du cirque ?|Parcourir mille miles en un jour|Parler comme un homme|Lire dans les pensées|Respirer sous l’eau|Norbert l’a calmé avec un jouet pour chat.
+walizka-newta-10|Que fait le Veaudelune à la pleine lune ?|Il danse sur ses pattes arrière|Il hurle|Il pond des œufs|Il se change en homme|Il laisse dans les champs des motifs qui intriguent les Moldus.
+walizka-newta-11|Quand l’Augurey pleure-t-il ?|Quand il va pleuvoir|Quand quelqu’un meurt|Quand il a faim|À minuit|On croyait autrefois qu’il annonçait la mort. Il annonce la météo.
+walizka-newta-12|Quand le Jobarbille émet-il le seul son de sa vie ?|Juste avant de mourir|À l’aube|Pendant l’orage|En sortant de l’œuf|Il lâche tout ce qu’il a entendu dans sa vie, mais à l’envers.
+walizka-newta-13|Comment les Moldus ont-ils appelé le Dirico, qu’ils croyaient disparu ?|Le dodo|Le mammouth|Le grand pingouin|Le ptérodactyle|En fait, il sait disparaître dans un nuage de plumes.
+walizka-newta-14|De quelle couleur naissent les petits de la licorne ?|Dorés|Blancs|Noirs|Argentés|Ils deviennent argentés à deux ans, et ce sont les adultes qui sont blancs.
+walizka-newta-15|Que mangent les Veracrasses, les créatures les plus ennuyeuses du monde ?|Surtout de la laitue|De la viande|Des pierres|Des bougies|Après l’affaire Buck, Hagrid n’a rien enseigné d’autre pendant des mois.
+walizka-newta-16|Qui croit aux Ronflaks Cornus ?|Luna Lovegood|Hermione|Le professeur Binns|Percy|Hermione a soutenu jusqu’au bout qu’ils n’existent pas.
+walizka-newta-17|Norbert Dragonneau était à Poufsouffle.|Et il aimait les animaux de tout son cœur. L’école a voulu le renvoyer.
+walizka-newta-18|La valise de Norbert Dragonneau est immense à l’intérieur.|Elle contient des paysages entiers : désert, neige et forêt.
+walizka-newta-19|Les Boursoufs sont de dangereux prédateurs.|Ce sont des boules de poils qui adorent les câlins.
+walizka-newta-20|Le chant du Focifère met de bonne humeur.|Il rend fou, donc on vend l’oiseau avec un sortilège de Mutisme.
+pokatna-01|Comment s’appelle la rue commerçante des sorciers à Londres ?|Le Chemin de Traverse|L’Avenue Merlin|La Rue Tordue|Le Passage des Trolls|En anglais, c’est « Diagon Alley », qui sonne comme « diagonally », « en diagonale ».
+pokatna-02|Par quel pub passe-t-on pour aller sur le Chemin de Traverse ?|Le Chaudron Baveur|Les Trois Balais|La Tête de Sanglier|Le Vif d’or|Les Moldus passent devant sans le voir et ne remarquent que les boutiques voisines.
+pokatna-03|Qu’est-ce qui ouvre le passage vers le Chemin de Traverse ?|Taper sur une brique avec sa baguette|Un mot de passe|Une pièce|Une clé|Trois vers le haut et deux sur le côté à partir de la poubelle.
+pokatna-04|Qui dirige la banque Gringotts ?|Des gobelins|Des elfes|Des trolls|Des sorciers du ministère|À l’entrée, une inscription en vers met en garde les voleurs.
+pokatna-05|Combien de Mornilles vaut un Gallion ?|=|Le système est simple, assure Hagrid. Enfin, presque.
+pokatna-06|Combien de Noises vaut une Mornille ?|=|Ces deux nombres sont premiers, donc la monnaie ne tombe jamais rond.
+pokatna-07|Comment va-t-on jusqu’aux coffres de la banque ?|En wagonnet sur des rails|En ascenseur|Sur un balai|Par un escalator|Cela rend Hagrid malade à chaque fois.
+pokatna-08|Où achète-t-on les manuels de Poudlard ?|Chez Fleury et Bott|Chez Zonko|Chez Barjow|Chez Honeydukes|C’est là que Gilderoy Lockhart dédicaçait ses livres.
+pokatna-09|Comment s’appelle la rue sinistre près du Chemin de Traverse ?|L’Allée des Embrumes|La Route Noire|La Rue des Ombres|Le Passage du Bourreau|Harry y a atterri après avoir avalé de travers la poudre de Cheminette.
+pokatna-10|Comment s’appelle la boutique d’objets de magie noire ?|Barjow et Beurk|Fleury et Bott|Derviche et Bang|Scribenpenne|On y trouve une Main de la Gloire et une Armoire à Disparaître.
+pokatna-11|Combien a coûté la baguette de Harry ?|7 Gallions|1 Gallion|20 Gallions|100 Gallions|Un prix honnête pour une baguette qui a vaincu Voldemort.
+pokatna-12|Qui aidait Harry à faire ses devoirs et lui offrait des glaces ?|Florian Fortarôme|Tom, le patron du pub|Madame Guipure|Garrick Ollivander|Il s’y connaissait en bûchers de sorcières du Moyen Âge.
+pokatna-13|Depuis quelle année av. J.-C. la famille Ollivander fabrique-t-elle des baguettes ?|=|La date figure sur l’enseigne de la boutique.
+pokatna-14|Qui Harry a-t-il rencontré chez Madame Guipure en essayant sa robe ?|Drago Malefoy|Neville Londubat|Ron Weasley|Cedric Diggory|Le garçon pâle s’est mis à se vanter avant même de se présenter.
+pokatna-15|Où se trouve le village de Pré-au-Lard ?|À côté de Poudlard|Près de Londres|Au pays de Galles|À côté du Terrier|C’est le seul village de Grande-Bretagne sans aucun Moldu.
+pokatna-16|Qui a tenu Le Chaudron Baveur après la guerre ?|Hannah Abbot|Lavande Brown|Pansy Parkinson|Rosmerta|Elle a épousé Neville Londubat.
+pokatna-17|Harry a à la banque une fortune laissée par ses parents.|Au grand dépit des Dursley, qui n’en savaient rien.
+pokatna-18|On peut payer en livres sur le Chemin de Traverse.|Il faut les changer à la banque. Arthur Weasley regardait cela avec ravissement.
+pokatna-19|Le magasin de farces Zonko se trouve sur le Chemin de Traverse.|Il est à Pré-au-Lard. Sur le Chemin de Traverse, c’était celui de Fred et George.
+pokatna-20|Les guides de Londres associent Le Chaudron Baveur à Charing Cross Road.|C’est une rue connue pour ses librairies.
+ministerstwo-01|Qui était ministre de la Magie quand Harry est entré à l’école ?|Cornelius Fudge|Rufus Scrimgeour|Kingsley Shacklebolt|Arthur Weasley|Il portait un chapeau melon vert citron et a longtemps refusé de croire au retour de Voldemort.
+ministerstwo-02|Comment les visiteurs entrent-ils au ministère de la Magie ?|Par une cabine téléphonique|Par une bouche d’égout|Par une église|Par un miroir|On compose le 62442, ce qui donne MAGIC sur le clavier.
+ministerstwo-03|Qui est devenu ministre de la Magie juste après Fudge ?|Rufus Scrimgeour|Pius Thicknesse|Dolores Ombrage|Barty Croupton|Il ressemblait à un vieux lion et avait dirigé les Aurors.
+ministerstwo-04|Qui est devenu ministre après la chute de Voldemort ?|Kingsley Shacklebolt|Percy Weasley|Arthur Weasley|Minerva McGonagall|Il a enfin chassé les Détraqueurs d’Azkaban.
+ministerstwo-05|Comment s’appelle la prison des sorciers ?|=|Elle se dresse sur une île de la mer du Nord.
+ministerstwo-06|Qu’est-ce qu’un Auror ?|Un chasseur de mages noirs|Un éleveur de dragons|Un agent des impôts|Un traducteur de runes|La formation dure trois ans et les exigences sont très élevées.
+ministerstwo-07|Comment les employés du ministère s’envoient-ils des notes ?|Sous forme d’avions en papier|Par hibou|Par la fumée des cheminées|Par Patronus|On a renoncé aux hiboux parce qu’ils salissaient les bureaux.
+ministerstwo-08|Quel tribunal a jugé Harry pour un Patronus devant un Moldu ?|Le Magenmagot|L’Assemblée de Merlin|Le Conseil des Anciens|Le Tribunal des Baguettes|Son nom anglais, « Wizengamot », rappelle le witenagemot, l’ancien conseil des rois anglo-saxons.
+ministerstwo-09|À partir de quel âge peut-on transplaner en Grande-Bretagne ?|17 ans|14 ans|21 ans|11 ans|Il faut un permis et réussir un examen.
+ministerstwo-10|Comment dit-on quand on laisse un bout de soi en transplanant ?|Le désartibulement|Le partage|L’éparpillement|L’égarement|Ron a raté l’examen à cause d’un demi-sourcil.
+ministerstwo-11|De quoi s’occupait le service d’Arthur Weasley ?|Des objets moldus ensorcelés|Des dragons|Des impôts|De l’équipe nationale de Quidditch|Il a lui-même ensorcelé une Ford Anglia et trouvé une faille dans sa propre loi.
+ministerstwo-12|Que recevaient les visiteurs à l’entrée du ministère ?|Un badge avec leur nom et le but de leur visite|Une cape|Un plan|Une potion|Sur celui de Harry, on lisait « Audience disciplinaire ».
+ministerstwo-13|Comment les employés entraient-ils au ministère dans le septième tome ?|En tirant la chasse d’eau sur eux|En sautant par la fenêtre|Par un ascenseur du métro|Sur un tapis|La dignité partait dans les tuyaux avec eux.
+ministerstwo-14|Quel important rapport Percy a-t-il écrit à son premier poste ?|Sur l’épaisseur des fonds de chaudron|Sur un quota de hiboux|Sur la couleur des robes|Sur le prix des balais|Percy pensait que les chaudrons qui fuient menaçaient l’ordre mondial.
+ministerstwo-15|Quelles sont les trois règles du transplanage ?|Destination, Détermination, Décision|Vite, sans bruit, en souplesse|Saut, rotation, atterrissage|Baguette, formule, geste|C’est ce qu’enseignait Wilkie Tycross. Les élèves ont inventé d’autres versions.
+ministerstwo-16|Comment s’appelle la loi qui cache les sorciers aux Moldus ?|Le Code international du secret magique|La Loi de la Cape|Le Pacte de Merlin|Le Décret de Fudge|Il date de la fin du XVIIe siècle.
+ministerstwo-17|Le Premier ministre moldu sait que les sorciers existent.|Le ministre de la Magie lui rend visite en sortant de la cheminée.
+ministerstwo-18|Les sorciers mineurs peuvent faire de la magie pendant les vacances.|Le ministère détecte les sorts et envoie des avertissements.
+ministerstwo-19|Hermione a fini par devenir ministre de la Magie.|On l’apprend dans « L’Enfant maudit ».
+ministerstwo-20|Le Département des mystères contient une salle fermée où réside une force que nul ne comprend.|Dumbledore disait que c’est le pouvoir que Harry possède et que Voldemort n’a pas.
+jedzenie-01|Que boit-on aux Trois Balais ?|De la Bièraubeurre|Du jus de betterave|De la limonade de dragon|Du cacao|Elle réchauffe de l’intérieur et a un goût de caramel au beurre.
+jedzenie-02|Qu’y a-t-il dans l’emballage des Chocogrenouilles ?|Des cartes de sorciers célèbres|Des autocollants|Des devinettes|Des sifflets|Les personnages des cartes quittent parfois leur image.
+jedzenie-03|Sur quoi peut-on tomber avec les dragées de Bertie Crochue ?|Vraiment tous les goûts|Toujours la fraise|Un changement de couleur de cheveux|Un vol plané|Dumbledore est tombé un jour sur du cérumen.
+jedzenie-04|Comment s’appelle la confiserie de Pré-au-Lard ?|Honeydukes|La Cabane en sucre|Le Doux Dragon|Fleury et Bott|Dans sa cave commence un passage secret vers Poudlard.
+jedzenie-05|Qui figurait sur la première carte des Chocogrenouilles de Harry ?|Dumbledore|Merlin|Morgane|Flamel|Au dos se trouvait l’indice disant qui est Flamel.
+jedzenie-06|Comment sont les biscuits de Hagrid ?|Durs comme la pierre|Ils brillent|Les meilleurs de Poudlard|Pimentés|Par politesse, les invités les cachent dans leur poche.
+jedzenie-07|Quel est le dessert préféré de Harry ?|La tarte à la mélasse|La tarte aux pommes|La glace à la menthe|Le beignet|Il en sent l’odeur dans l’Amortentia.
+jedzenie-08|Quels bonbons Dumbledore adore-t-il ?|Les sorbets citron|Les bonbons à la menthe|La réglisse|Les caramels|Dans le premier chapitre, il en propose un à McGonagall. Elle refuse.
+jedzenie-09|Qu’est-il arrivé à la langue de Dudley après la praline des jumeaux ?|Elle a grandi de plus d’un mètre|Elle a changé de couleur|Elle s’est engourdie|Elle a disparu|La praline Longue Langue est tombée « par hasard » de la poche de Fred.
+jedzenie-10|En quoi change la crème spéciale des jumeaux ?|En canari|En grenouille|En citrouille|En lapin|Au bout d’un moment, les plumes tombent et c’est fini.
+jedzenie-11|Quelle boisson plus forte les sorciers adultes aiment-ils ?|Le whisky Pur Feu|La vodka de troll|Le rhum de dragon|Le nectar de Merlin|On n’en vend pas aux élèves, qui ont souvent essayé.
+jedzenie-12|Qui prépare les repas à Poudlard ?|Les elfes de maison|Les fantômes|Madame Pomfresh|Les chaudrons eux-mêmes|Les plats montent sur les tables directement des cuisines, sous la Grande Salle.
+jedzenie-13|Qui tient Les Trois Balais ?|Madame Rosmerta|Abelforth|Tom|Hannah Abbot|Ron rougit chaque fois qu’il la voit.
+jedzenie-14|Qui est derrière le comptoir de La Tête de Sanglier ?|Abelforth Dumbledore|Mondingus Fletcher|Madame Rosmerta|Ludo Verpey|C’est le frère du directeur. Il aime beaucoup les chèvres.
+jedzenie-15|Que se passe-t-il quand on mâche une Ballongomme du Bullard ?|Les bulles remplissent la pièce et n’éclatent pas pendant des jours|On se met à chanter|Les dents blanchissent|On s’envole|La mère de Neville donnait les emballages à son fils.
+jedzenie-16|Que peuvent faire les Suçacides ?|Trouer la langue|Changer la voix|Endormir|Donner le hoquet|Les jumeaux en ont donné un au petit Ron.
+jedzenie-17|Le chocolat aide après une rencontre avec un Détraqueur.|Le professeur Lupin en avait toujours sur lui.
+jedzenie-18|On vend en magasin de vraies dragées au goût d’herbe et de vomi.|La société Jelly Belly en produit depuis des années.
+jedzenie-19|Le petit déjeuner de Poudlard, c’est seulement du porridge au chaudron.|Il y a aussi du bacon, des œufs, des toasts, de la confiture et du jus de citrouille.
+jedzenie-20|La Bièraubeurre enivre facilement les elfes.|Winky l’a découvert après avoir perdu sa place.
+skrzaty-i-gobliny-01|Que faut-il donner à un elfe pour le libérer ?|Un vêtement|Une lettre|De l’argent|Une baguette|Voilà pourquoi son maître ne lui donne qu’une vieille taie d’oreiller.
+skrzaty-i-gobliny-02|Comment s’appelle l’elfe de la famille Black ?|Kreattur|Winky|Dobby|Hokey|Il avait son propre Horcruxe, dont personne ne savait rien.
+skrzaty-i-gobliny-03|Qui Winky servait-elle ?|La famille Croupton|Les Malefoy|Dumbledore|Fudge|On l’a libérée pour la punir, et cela lui a brisé le cœur.
+skrzaty-i-gobliny-04|Combien d’elfes au moins travaillent à Poudlard ?|Plus de cent|Dix|Trois|Vingt|C’est le plus grand nombre en un seul lieu de Grande-Bretagne.
+skrzaty-i-gobliny-05|Combien Dobby voulait-il gagner par semaine à Poudlard ?|Un Gallion|Dix Gallions|Une Mornille|Rien|Le directeur en proposait dix, mais l’elfe a marchandé à la baisse.
+skrzaty-i-gobliny-06|Quel vêtement Dobby préfère-t-il ?|Les chaussettes|Les chapeaux|Les cravates|Les chaussures|Il en porte deux différentes, car il pense que c’est l’usage.
+skrzaty-i-gobliny-07|Qui a mené les elfes à la bataille de Poudlard ?|Kreattur|Dobby|Winky|Rusard|Il appelait au combat au nom de Regulus.
+skrzaty-i-gobliny-08|Quel paiement le gobelin Gripsec voulait-il pour son aide ?|L’épée de Gryffondor|Une montagne de Gallions|Une baguette|Un dragon|Pour les gobelins, un objet appartient à celui qui l’a fait, pas à celui qui l’a acheté.
+skrzaty-i-gobliny-09|Qu’est-ce que les sorciers interdisent aux gobelins ?|De posséder des baguettes|D’entrer dans la banque|De parler anglais|De compter|C’était l’une des causes des anciennes révoltes de gobelins.
+skrzaty-i-gobliny-10|Qui est Graup, le demi-frère de Hagrid ?|Un géant|Un troll|Un gobelin|Un centaure|Pour un géant, il est petit : cinq mètres seulement.
+skrzaty-i-gobliny-11|Qu’est Hagrid par sa naissance ?|Un demi-géant|Un demi-troll|Un demi-gobelin|Un sorcier ordinaire|Sa mère était la géante Fridluva.
+skrzaty-i-gobliny-12|Quelle directrice d’école est elle aussi exceptionnellement grande ?|Madame Maxime|McGonagall|Ombrage|Rosmerta|Elle affirme qu’elle a seulement une forte ossature.
+skrzaty-i-gobliny-13|Que lisent les centaures dans les planètes ?|L’avenir|La météo|Le prix de l’avoine|Les secrets des autres|Mais le plus souvent ils disent juste : « Mars est brillante, cette nuit. »
+skrzaty-i-gobliny-14|Qu’était la grand-mère de Fleur Delacour ?|Une Vélane|Une géante|Une gobeline|Une sirène|Un cheveu de sa grand-mère est au cœur de la baguette de Fleur.
+skrzaty-i-gobliny-15|Pourquoi ne faut-il pas se réjouir de l’or des farfadets ?|Il disparaît au bout de quelques heures|Il brûle les mains|Il sent le poisson|Il est en chocolat|C’est avec cet or que Ludo Verpey a payé les jumeaux.
+skrzaty-i-gobliny-16|Qui vit au fond du lac de l’école et chante ?|Les êtres de l’eau|Les Kelpys|Les Inferi|Les Vélanes|Dumbledore parle leur langue.
+skrzaty-i-gobliny-17|Les elfes peuvent transplaner à Poudlard, mais pas les sorciers.|Les sorciers ont sous-estimé les elfes et l’ont payé cher.
+skrzaty-i-gobliny-18|Dans les films, Dobby était entièrement joué par une marionnette.|C’est un personnage numérique avec la voix de Toby Jones.
+skrzaty-i-gobliny-19|La plupart des elfes étaient ravis de l’idée de liberté d’Hermione.|Les elfes se sont vexés, et seul Dobby ramassait les bonnets.
+skrzaty-i-gobliny-20|Les fantômes ordinaires de Poudlard sont des gens qui ont eu peur de partir plus loin.|C’est Nick Quasi-Sans-Tête qui l’a expliqué à Harry.
+obsada-01|Qui jouait Harry Potter dans les films ?|=|Le producteur l’a repéré dans le public d’un théâtre.
+obsada-02|Qui jouait Hermione dans les films ?|=|Quand on l’a choisie, elle n’avait que dix ans.
+obsada-03|Qui jouait Severus Rogue dans les films ?|=|Rowling lui a confié le secret du personnage bien avant le dernier tome.
+obsada-04|Qui jouait Dumbledore dans les deux premiers films ?|=|Il est mort en octobre 2002, avant la sortie du deuxième film.
+obsada-05|Qui a repris Dumbledore à partir du troisième film ?|=|Il a avoué n’avoir lu que les scénarios, pas les livres.
+obsada-06|Qui jouait Lord Voldemort ?|=|On lui a enlevé le nez par ordinateur.
+obsada-07|Qui jouait Bellatrix Lestrange ?|=|Elle a remplacé Helen McCrory, qui a ensuite joué Narcissa.
+obsada-08|Qui jouait Sirius Black ?|=|David Thewlis jouait son ami Lupin.
+obsada-09|Quelle actrice était le professeur McGonagall ?|=|Elle avait déjà joué avec Radcliffe dans « David Copperfield ».
+obsada-10|Qui a joué Cedric Diggory, puis un vampire dans « Twilight » ?|=|Plus tard, il est aussi devenu Batman.
+obsada-11|Qui jouait Dolores Ombrage ?|=|Elle a ensuite été la reine Élisabeth II dans « The Crown ».
+obsada-12|Quel acteur a joué à la fois le professeur Flitwick et le gobelin Gripsec ?|=|Dans le premier film, Gripsec était Verne Troyer, avec la voix de Davis.
+obsada-13|Quel âge avait Shirley Henderson en jouant l’adolescente Mimi Geignarde ?|Plus de 35 ans|14 ans|18 ans|25 ans|C’est l’une des plus âgées à avoir joué une élève de Poudlard.
+obsada-14|Quelle actrice, grande fan des livres, jouait Luna Lovegood ?|=|Elle a remporté un casting ouvert parmi 15 000 filles.
+obsada-15|Quel parent de l’acteur de Voldemort a joué Tom Jedusor à onze ans dans le sixième film ?|=|C’est le neveu de Ralph Fiennes.
+obsada-16|Qui a joué Barty Croupton junior et aussi Doctor Who ?|=|Un tic nerveux de la langue trahissait son personnage.
+obsada-17|Les jumeaux James et Oliver Phelps sont naturellement roux.|Ils sont bruns et ont dû se teindre pour jouer Fred et George.
+obsada-18|Tom Felton a auditionné pour Harry et Ron avant de devenir Drago.|Au casting, il a fait semblant d’avoir lu les livres.
+obsada-19|Robbie Coltrane était le premier choix de J.K. Rowling pour Hagrid.|L’autrice n’a pas hésité une seconde.
+obsada-20|Robin Williams a refusé le rôle de Hagrid.|Il y tenait beaucoup, mais la production ne voulait que des acteurs britanniques et irlandais.
+filmy-01|Combien de films Harry Potter a-t-on tirés des sept tomes ?|Huit|Sept|Six|Neuf|Le dernier tome a été coupé en deux.
+filmy-02|Qui a réalisé les deux premiers films ?|=|Il avait tourné avant cela « Maman, j’ai raté l’avion ».
+filmy-03|Qui a réalisé « Le Prisonnier d’Azkaban » ?|=|Il a ensuite reçu deux Oscars de la réalisation : pour « Gravity » et « Roma ».
+filmy-04|Qui a réalisé le plus de films Potter ?|=|Quatre films, puis trois autres sur les animaux fantastiques.
+filmy-05|Qui a composé le célèbre thème d’Hedwige ?|=|Le même compositeur a écrit la musique de « Star Wars ».
+filmy-06|En quelle année le premier film est-il sorti ?|=|Il est arrivé dans les cinémas polonais en janvier 2002.
+filmy-07|En quelle année le dernier film est-il sorti ?|=|La saga a duré dix ans au cinéma.
+filmy-08|Quel film Potter a rapporté le plus ?|« Les Reliques de la Mort, partie 2 »|« À l’école des sorciers »|« La Coupe de Feu »|« L’Ordre du Phénix »|Plus de 1,3 milliard de dollars.
+filmy-09|Quel film de la série est le plus long ?|« La Chambre des secrets »|« L’Ordre du Phénix »|« La Coupe de Feu »|« Le Prince de sang-mêlé »|161 minutes, alors que le livre est l’un des plus courts.
+filmy-10|Quel chef opérateur polonais a filmé « L’Ordre du Phénix » ?|=|Il a aussi été nommé aux Oscars pour « La Chute du faucon noir ».
+filmy-11|Qui a écrit le scénario de sept des huit films ?|=|Il a dit à l’autrice que son personnage préféré était Hermione.
+filmy-12|Qui a produit toute la série de films ?|=|Son assistante a tiré le livre de l’étagère des textes sans importance.
+filmy-13|Quel célèbre réalisateur songeait à faire de Potter un film d’animation ?|=|Le studio a préféré un film en prises de vues réelles par livre.
+filmy-14|Quel farceur des livres manque dans les films, alors que ses scènes ont été tournées ?|Peeves|Dobby|Touffu|Buck|Le comique Rik Mayall le jouait, mais les scènes ont été coupées.
+filmy-15|Combien d’Oscars les huit films Harry Potter ont-ils remportés ?|Aucun|Un|Trois|Huit|Ils ont récolté douze nominations. Une chance digne de Neville.
+filmy-16|Dans quel célèbre studio a-t-on enregistré la musique du dernier film ?|=|C’est là qu’enregistraient les Beatles.
+filmy-17|J.K. Rowling a refusé le rôle de la mère de Harry dans le premier film.|C’est Geraldine Somerville qui a joué Lily.
+filmy-18|Aux États-Unis, le premier film a un autre titre qu’en Grande-Bretagne.|Les scènes où l’on nomme la pierre ont été tournées deux fois.
+filmy-19|Un seul homme a réalisé tous les films.|Il y a eu quatre réalisateurs : Columbus, Cuarón, Newell et Yates.
+filmy-20|« À l’école des sorciers » n’a dépassé le milliard de dollars que grâce à une ressortie en Chine.|C’était en 2020, presque vingt ans après la première.
+kulisy-01|Comment a-t-on fait au début les chandelles flottantes de la Grande Salle ?|On en a suspendu de vraies à des fils|On les a peintes au plafond|Des drones les portaient|C’étaient des ampoules|Les flammes brûlaient les fils, alors on les a faites ensuite par ordinateur.
+kulisy-02|De quoi Daniel Radcliffe a-t-il usé une soixantaine sur le tournage ?|De baguettes|De balais|De capes|De chaudrons|Il s’en servait comme de baguettes de batterie.
+kulisy-03|Combien de paires de lunettes de Harry a-t-on usées pendant les tournages ?|Environ 160|3|20|Environ 1000|En gros plan, elles n’avaient souvent pas de verres, à cause des reflets.
+kulisy-04|Pourquoi le Harry du film n’a-t-il pas les yeux verts ?|Les lentilles irritaient Radcliffe|Quelqu’un a oublié|Rowling a changé d’avis|Le vert disparaissait sur fond vert|L’autrice a accepté le bleu.
+kulisy-05|Qui doublait Hagrid dans les scènes montrant toute sa taille ?|Le rugbyman Martin Bayfield|Un volleyeur|Un lutteur de sumo|Un robot|Il mesurait 2,08 m et portait un costume rembourré à craquer.
+kulisy-06|Qu’est-ce qui jouait les vieux livres dans le bureau de Dumbledore ?|Des annuaires téléphoniques reliés|Des boîtes à chaussures|Des briques|Du polystyrène|On en a recouvert des centaines de faux cuir et de poussière.
+kulisy-07|Comment a-t-on créé l’extérieur de Poudlard pour les premiers films ?|Avec une immense maquette|Avec un vrai château|Uniquement par ordinateur|Avec des briques de jeu|La maquette au 1/24 se trouve aujourd’hui au studio près de Londres.
+kulisy-08|Quelle farce a-t-on faite à Radcliffe pendant la scène de nuit dans la Grande Salle ?|On a caché près de lui une machine à pets|On a lâché des fourmis|On a cousu son sac de couchage|On l’a arrosé d’eau|Elle était dans son sac de couchage, et Alan Rickman tenait la télécommande.
+kulisy-09|Quel fléau a frappé les enfants acteurs sur le tournage ?|Les poux|La varicelle|Des jambes cassées|L’allergie aux hiboux|Il a fallu beaucoup peigner.
+kulisy-10|Combien de Ford Anglia environ a-t-on détruites en tournant la scène du Saule cogneur ?|=|Le saule frappait pour de vrai, grâce à un système hydraulique.
+kulisy-11|Comment s’appelle le duo de graphistes auteur de « La Gazette du sorcier » et de la Carte du Maraudeur ?|=|Ce sont Miraphora Mina et Eduardo Lima.
+kulisy-12|Qui a conçu les décors des huit films ?|=|Il agrandissait Poudlard à mesure que les livres sortaient.
+kulisy-13|Qui est David Holmes, héros du film « The Boy Who Lived » ?|Le cascadeur de Radcliffe|Le frère de Radcliffe|Un monteur|Un cadreur|Il a eu un grave accident sur le tournage et se déplace en fauteuil roulant.
+kulisy-14|Que faisaient les jeunes acteurs entre les prises ?|Ils avaient de vrais cours|Ils cousaient les costumes|Ils dressaient des hiboux|Ils écrivaient le scénario|Il y avait au studio une vraie école avec des professeurs.
+kulisy-15|Quelle longueur faisait le devoir sur son personnage qu’Emma Watson a remis à Cuarón ?|16 pages|Une page|Trois mots|100 pages|Radcliffe a rendu une page et Grint rien du tout, car « Ron ne l’aurait pas fait ».
+kulisy-16|Pourquoi l’épilogue des « Reliques de la Mort » a-t-il été tourné deux fois ?|Le maquillage qui vieillissait n’a pas convaincu|Les bandes ont été perdues|Il pleuvait|On a changé d’acteurs|Les dernières prises datent de décembre 2010.
+kulisy-17|La nourriture sur les tables de la Grande Salle dans le premier film était vraie.|Sous les projecteurs, elle s’est vite mise à sentir.
+kulisy-18|Les films ont été tournés surtout à Hollywood.|Aux studios de Leavesden, près de Londres, dans une ancienne usine d’avions.
+kulisy-19|Emma Watson a porté de fausses dents pendant tout le premier film.|Elle ne les a mises qu’une fois, car elle avait du mal à parler avec.
+kulisy-20|Les lettres de Poudlard qui s’engouffrent chez les Dursley ont vraiment été imprimées sur papier.|Elles étaient fines et légères pour bien voltiger.
+plenery-01|Dans quelle gare de Londres y a-t-il un chariot planté dans le mur ?|=|La queue pour la photo est parfois plus longue que pour le train.
+plenery-02|Comment s’appelle le viaduc où passe le Poudlard Express dans les films ?|=|Il se trouve en Écosse et compte 21 arches.
+plenery-03|Près de quel château a-t-on tourné la première leçon de vol ?|Alnwick|Windsor|Édimbourg|Malbork|On peut aujourd’hui s’y inscrire à un entraînement sur balai.
+plenery-04|Quel établissement a prêté l’escalier où McGonagall accueille les première année ?|Christ Church, à Oxford|King’s College, à Cambridge|Eton|L’université d’Édimbourg|La salle à manger du college a servi de modèle à la Grande Salle.
+plenery-05|Quelle cathédrale a joué les couloirs de Poudlard ?|Celle de Gloucester|Celle de Westminster|Celle d’York|Celle de Canterbury|On a caché à la caméra les serrures et les interrupteurs modernes.
+plenery-06|Quel bâtiment de Londres a joué l’intérieur de la banque Gringotts ?|Australia House|La Banque d’Angleterre|L’hôtel de ville|Le British Museum|C’est le siège de la représentation diplomatique de l’Australie.
+plenery-07|Quel marché de Londres a joué les abords du Chaudron Baveur ?|=|L’entrée du pub se trouvait dans Bull’s Head Passage.
+plenery-08|Quel pont les Mangemorts détruisent-ils au début du sixième film ?|Le Millennium Bridge|Le Tower Bridge|Le London Bridge|Le Westminster Bridge|Dans le livre, le pont a un autre nom et il est imaginaire.
+plenery-09|Quelle gare anglaise a joué Pré-au-Lard dans le premier film ?|=|Elle se trouve sur une ligne historique du Yorkshire.
+plenery-10|Où a-t-on tourné la tombe de Dobby et la Chaumière aux Coquillages ?|Sur la plage de Freshwater West, au pays de Galles|En Cornouailles|À Brighton|Aux Hébrides|Les fans y laissent des cailloux, et autrefois aussi des chaussettes.
+plenery-11|Où a-t-on tourné la scène où Harry parle au serpent ?|Au zoo de Londres|À Chester|Dans un studio de Los Angeles|À Édimbourg|Le serpent du livre est un boa ; dans le film, c’était un python birman.
+plenery-12|Quelle bibliothèque a joué celle de Poudlard ?|La Bodléienne d’Oxford|La British Library de Londres|La Jagellonne de Cracovie|Celle de Trinity College à Dublin|Depuis des siècles, on n’y prête aucun livre, pas même aux rois.
+plenery-13|Quel village a « joué » Godric’s Hollow ?|=|On y trouve des maisons médiévales toutes de travers.
+plenery-14|Comment s’appelle la locomotive qui joue le Poudlard Express ?|=|On peut la voir au studio près de Londres.
+plenery-15|Dans quelle ville se trouve la tombe de Thomas Riddell, qui attire les fans ?|À Édimbourg|À Londres|À Dublin|À Porto|Au cimetière de Greyfriars, près des cafés où écrivait l’autrice.
+plenery-16|La maison des Dursley du premier film était une vraie maison du Berkshire.|Pour la suite, on a reconstruit le lotissement en studio.
+plenery-17|La librairie Lello de Porto a inspiré Poudlard.|Rowling a démenti : elle a vécu à Porto, mais n’y est jamais entrée.
+plenery-18|À King’s Cross, la voie 9¾ a été filmée entre les voies 4 et 5.|Les voies 9 et 10 avaient l’air trop ordinaires.
+plenery-19|Les plans extérieurs de la gare dans le deuxième film montrent sa voisine, St Pancras.|Elle a simplement l’air plus féerique.
+plenery-20|Poudlard existe vraiment et on peut le visiter en Écosse.|Le château est un assemblage de nombreux lieux, d’une maquette et d’images de synthèse.
+rowling-01|Qui a écrit les livres de Harry Potter ?|=|Joanne Rowling. Ses amis l’appellent Jo.
+rowling-02|Où Rowling a-t-elle eu l’idée de Harry ?|Dans un train en retard|À la plage|À l’école|Dans un avion|C’était en 1990, et le train de Manchester avait quatre heures de retard.
+rowling-03|Combien de maisons d’édition ont refusé le premier livre ?|Douze|Trois|Deux|Cinquante|Elles en dorment sans doute encore mal.
+rowling-04|Dans quelle ville Rowling a-t-elle terminé le premier livre ?|Édimbourg|Paris|Porto|Bristol|Elle écrivait dans des cafés, notamment au Nicolson’s.
+rowling-05|Sous quel pseudonyme Rowling écrit-elle des romans policiers ?|Robert Galbraith|Norbert Dragonneau|Agatha Lane|John Black|Le héros est le détective Cormoran Strike.
+rowling-06|D’où vient la lettre K dans J.K. Rowling ?|Du prénom de sa grand-mère Kathleen|Du mot « Kreattur »|De son mari|De son nom de jeune fille|Elle n’avait pas de deuxième prénom. L’éditeur a proposé des initiales.
+rowling-07|Dans quel pays Rowling a-t-elle enseigné l’anglais ?|Au Portugal|En Espagne|En Grèce|En Pologne|C’est là qu’elle a écrit les premiers chapitres.
+rowling-08|Quel proche du patron des éditions Bloomsbury l’a convaincu de publier le livre ?|Sa fille de huit ans|Sa femme|Sa belle-mère|Son fils étudiant|Elle a lu le premier chapitre et réclamé la suite.
+rowling-09|Qui était John Nettleship, considéré comme le modèle de Rogue ?|Le professeur de chimie de Rowling|Un président d’université|Un dentiste|Un entraîneur de tennis|Il a été plutôt surpris en l’apprenant.
+rowling-10|Quel personnage est, selon l’autrice, une caricature d’elle-même enfant ?|Hermione|Luna|Ginny|Mimi Geignarde|Elle aussi levait toujours la main.
+rowling-11|Dans quelle organisation de défense des droits humains Rowling a-t-elle travaillé ?|Amnesty International|Greenpeace|L’UNICEF|La Croix-Rouge|Elle s’occupait de l’Afrique francophone.
+rowling-12|Comment s’appelle la fondation de Rowling qui aide les enfants des orphelinats ?|=|D’après le sortilège qui donne de la lumière, bien sûr.
+rowling-13|Dans quel hôtel Rowling a-t-elle terminé le septième tome ?|Le Balmoral à Édimbourg|Le Ritz à Londres|Le Plaza à New York|Le Savoy à Londres|Elle a inscrit la date, le 11 janvier 2007, sur un buste en marbre de la chambre.
+rowling-14|Quel roman pour adultes est paru après Potter sous le vrai nom de Rowling ?|Une place à prendre|L’Appel du coucou|La Rebelle|Fascination|Il parle d’élections dans une petite ville, sans une once de magie.
+rowling-15|Comment s’appelle le conte de Rowling illustré par des enfants ?|L’Ickabog|Le Gruffalo|Conte d’un dragon|Coraline|Il est paru en ligne pendant la pandémie de 2020.
+rowling-16|Quelle voiture conduisait Sean Harris, l’ami d’école de Rowling ?|Une Ford Anglia turquoise|Une Mini rouge|Une Coccinelle jaune|Un taxi noir|C’est ainsi que la voiture des Weasley est arrivée dans le livre.
+rowling-17|Le premier livre est paru en 1997.|Le 26 juin exactement, chez Bloomsbury.
+rowling-18|Après l’école, Rowling a été admise à Oxford et a obtenu un diplôme de physique.|Oxford l’a refusée. Elle a étudié le français et les lettres classiques à Exeter.
+rowling-19|Les parents de Rowling se sont rencontrés dans un train au départ de King’s Cross.|Pas étonnant que le Poudlard Express parte justement de là.
+rowling-20|Rowling a écrit sa première histoire à six ans.|Elle parlait d’un lapin qui attrape la rougeole.
+ksiazki-i-przeklady-01|Combien de tomes compte la série principale ?|Sept|Cinq|Huit|Neuf|Le sept est le nombre le plus magique.
+ksiazki-i-przeklady-02|Qui a traduit la série en polonais ?|=|Il a inventé beaucoup de noms polonais très aimés, comme Zgredek pour Dobby.
+ksiazki-i-przeklady-03|Quel éditeur polonais publie Harry Potter ?|=|Une maison d’édition de Poznań.
+ksiazki-i-przeklady-04|En quelle année le premier livre est-il paru en polonais ?|=|Trois ans après la sortie britannique.
+ksiazki-i-przeklady-05|En combien de langues environ la série a-t-elle été traduite ?|Plus de 80|12|Une trentaine|Plus de 300|Il existe même des versions en latin et en grec ancien.
+ksiazki-i-przeklady-06|Combien d’exemplaires environ ont été vendus dans le monde ?|Plus de 600 millions|50 millions|6 milliards|10 millions|C’est la série de livres la plus vendue de l’histoire.
+ksiazki-i-przeklady-07|Combien d’exemplaires reliés comptait la première édition ?|Environ 500|Environ 50 000|10|Un million|Beaucoup sont allés à des bibliothèques, donc ceux qui restent n’ont pas de prix.
+ksiazki-i-przeklady-08|Combien a coûté en 2021 un exemplaire de la première édition du premier livre ?|Plus de 470 000 dollars|5 000 dollars|20 millions de dollars|300 dollars|Un record pour un roman moderne. Regarde donc au grenier.
+ksiazki-i-przeklady-09|Qui a peint la couverture de la première édition britannique ?|=|L’aquarelle originale a été vendue en 2024 pour 1,9 million de dollars.
+ksiazki-i-przeklady-10|Qui a créé les éditions illustrées aux scènes picturales ?|=|Il a illustré les cinq premiers livres, le dernier avec l’aide de Neil Packer.
+ksiazki-i-przeklady-11|Comment s’appelle Poudlard dans la version originale anglaise ?|Hogwarts|Beauxbatons|Hogsmeade|Pigwarts|« Poudlard » est une trouvaille du traducteur Jean-François Ménard, à partir de « pou du lard ».
+ksiazki-i-przeklady-12|Quel est, dans la version originale, le deuxième prénom de Tom Jedusor ?|Marvolo|Marvin|Marcel|Anthony|En français, c’est Elvis : « Tom Elvis Jedusor » est l’anagramme de « Je suis Voldemort ».
+ksiazki-i-przeklady-13|Qui a lu les premiers livres audio polonais de la série ?|=|Pour beaucoup de Polonais, cet acteur est la vraie voix de Poudlard.
+ksiazki-i-przeklady-14|Sous quel titre le premier livre est-il paru aux États-Unis ?|=|L’éditeur craignait que le mot « philosophe » fasse fuir les enfants.
+ksiazki-i-przeklady-15|Qui prête sa voix à Dumbledore dans les nouveaux livres audio à plusieurs voix ?|=|La série a démarré en novembre 2025 avec plus de 200 acteurs.
+ksiazki-i-przeklady-16|Combien d’exemplaires des « Reliques de la Mort » ont été vendus le premier jour aux États-Unis et au Royaume-Uni ?|Environ 11 millions|Environ 100 000|Environ un million|Environ 100 millions|Des gens en cape faisaient la queue toute la nuit devant les librairies.
+ksiazki-i-przeklady-17|En Grande-Bretagne, c’est Stephen Fry qui a lu les livres audio en anglais.|Aux États-Unis, c’était Jim Dale, qui a créé plus de 100 voix.
+ksiazki-i-przeklady-18|La traduction polonaise de la série est l’œuvre de sept traducteurs différents.|Toute la série principale a été traduite par Andrzej Polkowski.
+ksiazki-i-przeklady-19|Le livre le plus court de la série est le premier.|« À l’école des sorciers » compte 17 chapitres.
+ksiazki-i-przeklady-20|Dans la première édition, la baguette figure deux fois par erreur sur la liste des fournitures.|Cette bourde est aujourd’hui l’un des signes d’un exemplaire de valeur.
+fantastyczne-zwierzeta-01|Qui est le héros des « Animaux fantastiques » ?|Norbert Dragonneau|Albus Dumbledore|Jacob Kowalski|Rubeus Hagrid|C’est l’auteur du manuel que Harry utilisait à l’école.
+fantastyczne-zwierzeta-02|Qui a joué Norbert Dragonneau ?|=|Il avait déjà reçu un Oscar pour le rôle de Stephen Hawking.
+fantastyczne-zwierzeta-03|Dans quelle ville se passe le premier film sur Norbert Dragonneau ?|New York|Londres|Paris|Chicago|Nous sommes en 1926.
+fantastyczne-zwierzeta-04|Où Norbert va-t-il dans « Les Crimes de Grindelwald » ?|À Paris|À Rome|À Berlin|À Rio de Janeiro|Il y cherche Croyance et Tina.
+fantastyczne-zwierzeta-05|Que veut devenir Jacob Kowalski ?|Boulanger|Auror|Boxeur|Banquier|Il rêvait de beignets selon la recette de sa grand-mère polonaise.
+fantastyczne-zwierzeta-06|Comment s’appelle l’équivalent américain du ministère de la Magie ?|Le MACUSA|Le FBI|Le Magenmagot|Pré-au-Lard|C’est le Congrès magique des États-Unis d’Amérique.
+fantastyczne-zwierzeta-07|Comment les sorciers américains appellent-ils une personne sans magie ?|Un Non-Maj’|Un Moldu|Un Cracmol|Un Simplet|En anglais, c’est « No-Maj », abréviation de « no magic ».
+fantastyczne-zwierzeta-08|Qui a joué Dumbledore dans « Les Animaux fantastiques » ?|=|Dumbledore y enseigne encore la défense contre les forces du Mal.
+fantastyczne-zwierzeta-09|Qui a joué Grindelwald dans le troisième film ?|=|C’était le troisième acteur du rôle, après Farrell et Depp.
+fantastyczne-zwierzeta-10|Pourquoi Dumbledore ne pouvait-il pas combattre Grindelwald ?|Un pacte de sang les liait|Il avait peur des dragons|Il n’avait pas de baguette|Il l’avait promis à sa mère|Ils l’ont conclu jeunes, rêveurs et amoureux l’un de l’autre.
+fantastyczne-zwierzeta-11|Qui est Queenie Goldstein ?|Une Legilimens qui lit dans les pensées|La ministre de la Magie|Une éleveuse de dragons|Une élève de Poudlard|Elle est tombée amoureuse d’un Non-Maj’, alors que la loi l’interdisait.
+fantastyczne-zwierzeta-12|Qu’est-ce qui échappe à Norbert dans une banque au début du premier film ?|Un Niffleur|Un dragon|Un Zouwu|Un hippogriffe|Une banque pleine d’or, c’est le paradis du Niffleur.
+fantastyczne-zwierzeta-13|Pour quoi le premier film a-t-il reçu un Oscar ?|Les costumes|La musique|Les effets|Le scénario|Le premier et le seul Oscar de tout cet univers. La créatrice est Colleen Atwood.
+fantastyczne-zwierzeta-14|Qu’était Nagini autrefois, selon le deuxième film ?|Une femme frappée d’une malédiction|La reine des serpents|La sœur de Voldemort|Un dragon|Avec le temps, la malédiction l’a changée en serpent pour toujours.
+fantastyczne-zwierzeta-15|Combien de films « Les Animaux fantastiques » ont vu le jour ?|Trois|Deux|Cinq|Sept|On en prévoyait cinq, mais tout s’est arrêté après le troisième.
+fantastyczne-zwierzeta-16|Comment s’appelle l’école de magie américaine des sœurs Goldstein ?|=|Elle se dresse sur le mont Greylock et a aussi quatre maisons.
+fantastyczne-zwierzeta-17|L’action des films se passe bien des années avant la naissance de Harry.|Elle commence en 1926.
+fantastyczne-zwierzeta-18|Norbert Dragonneau a épousé Tina Goldstein.|Leur petit-fils Rolf est devenu le mari de Luna Lovegood.
+fantastyczne-zwierzeta-19|« Les Animaux fantastiques » s’inspire d’un roman sur les aventures de Norbert.|Le livre est un manuel sur les créatures, et les aventures ont été écrites directement pour le cinéma.
+fantastyczne-zwierzeta-20|La fin du troisième film se déroule au Bhoutan.|C’est là que le Qilin doit désigner le nouveau chef des sorciers.
+przeklete-dziecko-01|Qu’est-ce que « Harry Potter et l’Enfant maudit » ?|Une pièce de théâtre|Un huitième roman|Un jeu de société|Une comédie musicale sur glace|En librairie, on achète le texte de la pièce, pas un roman.
+przeklete-dziecko-02|Qui est le héros de la pièce avec Harry ?|Son fils Albus|Sa fille Lily|Hugo, le fils de Ron|Teddy Lupin|Albus Severus Potter a un nom lourd à porter et des prénoms encore plus lourds.
+przeklete-dziecko-03|Qui devient le meilleur ami d’Albus ?|Scorpius Malefoy|Rose Granger-Weasley|James Potter|Craig Bowker|Le fils de Drago est un rat de bibliothèque et un maître de l’humour pince-sans-rire.
+przeklete-dziecko-04|Dans quelle maison Albus est-il envoyé ?|Serpentard|Gryffondor|Serdaigle|Poufsouffle|Son père lui avait dit sur le quai qu’il ne fallait pas en avoir peur.
+przeklete-dziecko-05|Que volent les garçons pour changer le passé ?|Un Retourneur de Temps|La Baguette de Sureau|Une Pensine|La Carte du Maraudeur|La plupart des Retourneurs de Temps ont été détruits dans le cinquième tome, mais pas tous.
+przeklete-dziecko-06|Qui Albus et Scorpius veulent-ils sauver ?|Cedric Diggory|Sirius Black|Fred Weasley|Dumbledore|C’est le vieil Amos Diggory, malade, qui le demande.
+przeklete-dziecko-07|Qui est en réalité Delphi ?|La fille de Voldemort|La sœur de Cedric|La petite-fille de Slughorn|Une Auror|Sa mère est Bellatrix Lestrange.
+przeklete-dziecko-08|Dans quel théâtre de Londres la pièce est-elle jouée ?|=|La première a eu lieu à l’été 2016.
+przeklete-dziecko-09|Combien d’Olivier Awards la pièce a-t-elle remportés en 2017 ?|Neuf|Deux|Un|Vingt|Un record dans l’histoire de ces prix.
+przeklete-dziecko-10|Quel acteur des films a repris son rôle à Broadway ?|=|Depuis novembre 2025, il joue à nouveau Drago, adulte cette fois.
+przeklete-dziecko-11|Que demande-t-on au public après le spectacle ?|De garder l’histoire secrète|D’enregistrer une critique|De rendre la cape|De se taire pendant une heure|Le slogan de la campagne est #KeepTheSecrets.
+przeklete-dziecko-12|Qui a écrit le texte de la pièce ?|Jack Thorne|Tom Stoppard|J.K. Rowling seule|Steve Kloves|Il a imaginé l’histoire avec Rowling et John Tiffany.
+przeklete-dziecko-13|Qu’est-ce qui a changé dans le spectacle londonien à l’automne 2026 ?|Deux parties ont été réduites à une|On a ajouté des chansons|Il a déménagé dans un cinéma|L’action se passe en Pologne|Avant, il fallait venir deux fois ou passer la journée au théâtre.
+przeklete-dziecko-14|Quelle actrice a été la première Hermione adulte sur scène ?|=|Elle a reçu un Olivier Award pour ce rôle.
+przeklete-dziecko-15|Quel personnage vend des friandises dans le train et se révèle très dangereux ?|La sorcière au chariot|Madame Maxime|Madame Pomfresh|Stan Rocade|Ses Patacitrouilles peuvent exploser.
+przeklete-dziecko-16|Quelle fonction occupe Hermione dans la pièce ?|Ministre de la Magie|Directrice de Poudlard|Bibliothécaire|Guérisseuse|Harry travaille sous ses ordres.
+przeklete-dziecko-17|L’action commence là où finit l’épilogue du septième tome.|Sur la voie 9¾, dix-neuf ans après la bataille.
+przeklete-dziecko-18|Il n’y a pas d’illusions dans le spectacle, seulement des films.|Les illusions en direct sont sa marque de fabrique. Le public débat encore de leurs secrets.
+przeklete-dziecko-19|À Hambourg, la pièce a été jouée en allemand.|C’était la première version dans une autre langue que l’anglais.
+przeklete-dziecko-20|Dans la pièce, Ron est devenu professeur de potions.|Il tient le magasin de farces avec George.
+serial-01|Quelle chaîne est derrière la nouvelle série Harry Potter ?|=|C’est la chaîne de « Game of Thrones ».
+serial-02|Quand la série de HBO a-t-elle débuté ?|À Noël 2026|À Halloween 2025|Le 1er septembre 2024|Au Nouvel An 2022|Les deux premiers épisodes sont sortis le 25 décembre.
+serial-03|Qui joue Harry dans la série ?|=|On l’a choisi parmi des dizaines de milliers d’enfants.
+serial-04|Qui joue Hermione dans la série ?|=|Elle avait déjà joué dans la comédie musicale « Matilda ».
+serial-05|Qui joue Ron dans la série ?|=|On l’avait vu avant dans une publicité pour des pommes de terre.
+serial-06|Qui joue Dumbledore dans la série ?|=|Un Américain, chose rare dans une distribution britannique.
+serial-07|Qui joue Hagrid dans la série ?|=|On le connaît par la comédie « Shaun of the Dead ».
+serial-08|Qui joue Rogue dans la série ?|=|Il avait joué notamment dans « Gangs of London ».
+serial-09|Qui joue le professeur McGonagall dans la série ?|=|Elle compte deux nominations aux Oscars.
+serial-10|Quel acteur des films a retrouvé le même rôle dans la série ?|=|Il est de nouveau le professeur Flitwick.
+serial-11|Combien d’épisodes compte la première saison de la série de HBO ?|Huit|Six|Dix|Douze|Le dernier est prévu pour début février 2027.
+serial-12|Quel tome la première saison raconte-t-elle ?|À l’école des sorciers|La Chambre des secrets|Toute la série|L’histoire des parents de Harry|La deuxième saison doit raconter « La Chambre des secrets ».
+serial-13|Qui est la scénariste principale et showrunneuse de la série ?|=|Elle avait travaillé avant sur « Succession ».
+serial-14|Combien de jeunes acteurs environ se sont présentés pour les rôles principaux ?|40 000|400|5 000|2 millions|On cherchait des enfants de Grande-Bretagne et d’Irlande.
+serial-15|Qui est responsable de la musique de la série ?|=|Avec son équipe, Bleeding Fingers.
+serial-16|Qui double Harry dans la version polonaise de la série ?|=|Peralta est la voix de Ron.
+serial-17|La série a été tournée dans le même studio que les films.|À Leavesden, où l’on a construit un nouveau Poudlard de A à Z.
+serial-18|Ron est joué dans la série par le même acteur que dans les films.|Rupert Grint a déjà plus de 35 ans. Difficile de passer pour un première année.
+serial-19|L’actrice qui joue Ginny change dans la deuxième saison.|Bonnie Hill prend la suite de Gracie Cochrane.
+serial-20|L’action de la série se passe de nos jours, avec des smartphones.|C’est le début des années quatre-vingt-dix, comme dans les livres.
+powrot-do-hogwartu-01|Quel anniversaire du premier film « Retour à Poudlard » a-t-il fêté ?|Le 20e|Le 10e|Le 15e|Le 30e|Harry, Ron et Hermione se sont de nouveau retrouvés dans la salle commune.
+powrot-do-hogwartu-02|Quand « Retour à Poudlard » a-t-il été diffusé ?|Le 1er janvier 2022|Le 31 juillet 2020|Le 25 décembre 2026|Le 1er septembre 2017|Le programme idéal pour le canapé du Nouvel An.
+powrot-do-hogwartu-03|Qui a dit dans l’émission : « Je ne serai plus là, hélas, mais Hagrid, si » ?|=|Il est mort quelques mois plus tard, en octobre 2022.
+powrot-do-hogwartu-04|De qui la jeune Emma Watson était-elle entichée pendant le tournage ?|De Tom Felton|De Rupert Grint|De Robert Pattinson|De Daniel Radcliffe|Ils en ont parlé tous les deux. Ils sont restés amis.
+powrot-do-hogwartu-05|Quelle confusion de photos les auteurs de l’émission ont-ils faite ?|Ils ont montré Emma Roberts au lieu de Watson|Ils ont confondu Poudlard et Malbork|Ils ont montré un chat au lieu d’un hibou|Ils ont légendé Rogue comme Sirius|Les noms des jumeaux Phelps étaient inversés aussi. On a vite corrigé.
+powrot-do-hogwartu-06|Avant quel film Emma Watson a-t-elle pensé à quitter la série ?|« L’Ordre du Phénix »|« La Chambre des secrets »|« À l’école des sorciers »|Le dernier|La célébrité la dépassait. Rupert Grint a eu des doutes semblables.
+powrot-do-hogwartu-07|Qui présentait le jeu télévisé « Hogwarts Tournament of Houses » ?|=|Les quatre maisons se sont disputé la coupe en 2021.
+powrot-do-hogwartu-08|Quelle maison a gagné le « Hogwarts Tournament of Houses » ?|Poufsouffle|Gryffondor|Serpentard|Serdaigle|Les Poufsouffle attendaient cela depuis des années.
+powrot-do-hogwartu-09|Qui présentait le concours de pâtisserie « Wizards of Baking » ?|Les jumeaux Phelps|Daniel Radcliffe|Gordon Ramsay|Bonnie Wright|Les candidats pâtissaient dans les vrais décors des films.
+powrot-do-hogwartu-10|Quel est le titre original des mémoires de Tom Felton ?|Beyond the Wand|Always a Slytherin|My Broomstick and I|Draco’s Life|Il y parle de ses bêtises comme des moments difficiles.
+powrot-do-hogwartu-11|Quel prix de théâtre Daniel Radcliffe a-t-il reçu en 2024 ?|Un Tony|Un Oscar|Un Grammy|Un Emmy|Pour son rôle dans la comédie musicale « Merrily We Roll Along ».
+powrot-do-hogwartu-12|De qui a-t-on publié les journaux intimes en 2022, après sa mort ?|D’Alan Rickman|De Richard Harris|De Maggie Smith|De John Hurt|Il y expliquait entre autres pourquoi il n’avait pas abandonné le rôle de Rogue.
+powrot-do-hogwartu-13|Que font les fans le 1er septembre à King’s Cross ?|Ils comptent à rebours jusqu’au départ de 11 h|Ils distribuent des hiboux|Ils peignent les quais|Ils jouent aux échecs|C’est la fête « Back to Hogwarts ».
+powrot-do-hogwartu-14|Quel documentaire sur le cascadeur de Radcliffe est sorti en 2023 ?|« The Boy Who Lived »|« La Chute du balai »|« L’autre visage de Harry »|« Le Cascadeur »|Radcliffe en était le producteur.
+powrot-do-hogwartu-15|Que fait l’orchestre au « Harry Potter in Concert » ?|Il joue la musique du film en direct|Il chante des sortilèges|Il danse en costume|Il apprend au public à diriger|Le film passe sur grand écran, et on entend les dialogues.
+powrot-do-hogwartu-16|Comment s’appelle la série en huit parties sur les coulisses de la série de HBO ?|=|Avant elle, en avril 2026, est sorti le film « Finding Harry ».
+powrot-do-hogwartu-17|J.K. Rowling n’apparaît dans « Retour à Poudlard » que dans des images d’archives.|En tout, moins d’une demi-minute.
+powrot-do-hogwartu-18|« Retour à Poudlard » a été tourné à Los Angeles.|L’émission a été faite dans les décors d’origine, près de Londres.
+powrot-do-hogwartu-19|Maggie Smith et Michael Gambon sont morts après la diffusion de l’émission anniversaire.|Gambon est parti en 2023 et Smith en 2024.
+powrot-do-hogwartu-20|Radcliffe a écrit une lettre à son jeune successeur de la série.|Il lui a souhaité de s’amuser encore plus que lui.
+dodatki-i-gry-01|Quel recueil de contes Dumbledore a-t-il légué à Hermione ?|Les Contes de Beedle le Barde|Les Contes de Mamie Weasley|Les Légendes de Merlin|Histoires de Godric’s Hollow|Il est vraiment paru, en 2008.
+dodatki-i-gry-02|Combien de frères ont rencontré la Mort dans le conte le plus célèbre de Beedle ?|Trois|Deux|Sept|Quatre|Ce sont les frères Peverell, possesseurs des Reliques.
+dodatki-i-gry-03|Combien d’exemplaires manuscrits des « Contes » Rowling a-t-elle faits ?|Sept|Cent|Un|Treize|L’un d’eux a été vendu aux enchères, pour une bonne cause, près de 2 millions de livres.
+dodatki-i-gry-04|Qui est l’auteur fictif du « Quidditch à travers les âges » ?|Kennilworthy Whisp|Norbert Dragonneau|Bathilda Tourdesac|Gilderoy Lockhart|Hermione en a emprunté un exemplaire à la bibliothèque de l’école.
+dodatki-i-gry-05|À quoi ont servi les bénéfices des livres « Les Animaux fantastiques » et « Le Quidditch à travers les âges » ?|À des œuvres caritatives|À construire un château|À une nouvelle série|À protéger les hiboux|Les petits livres sont parus en 2001 pour Comic Relief.
+dodatki-i-gry-06|Dans quelle décennie se passe « Hogwarts Legacy » ?|Dans les années 1890|Dans les années 1990|Dans les années 1920|Au Moyen Âge|C’est cent ans avant Harry.
+dodatki-i-gry-07|Qui est directeur dans « Hogwarts Legacy » ?|=|Le directeur le moins aimé de l’histoire de l’école.
+dodatki-i-gry-08|En quelle année le jeu « Hogwarts Legacy » est-il sorti ?|=|Fin 2025, il s’en était vendu 40 millions.
+dodatki-i-gry-09|Quelle grande attraction de Poudlard manque dans « Hogwarts Legacy » ?|Les matchs de Quidditch|Les cachots|Pré-au-Lard|Les balais|Le directeur a annulé la saison après un accident. Le Quidditch a eu ensuite son propre jeu.
+dodatki-i-gry-10|Quel jeu permet de ne jouer que des matchs sur balai ?|Harry Potter: Quidditch Champions|Hogwarts Mystery|Wizards Unite|LEGO Harry Potter|Il est sorti en septembre 2024.
+dodatki-i-gry-11|Quel studio a créé « Wizards Unite », un jeu en plein air ?|=|Ce sont les auteurs de « Pokémon Go ». Le jeu a fermé en 2022.
+dodatki-i-gry-12|Combien de pièces environ compte le grand Poudlard LEGO de 2018 ?|Environ 6 000|Environ 500|Environ 50 000|Environ 1 500|6 020 exactement. Les figurines sont minuscules.
+dodatki-i-gry-13|Quel site de Rowling répartissait les fans entre les maisons ?|Pottermore|Hogwarts Online|MuggleBook|Hat.net|harrypotter.com l’a remplacé plus tard.
+dodatki-i-gry-14|À part ta maison, que révélait un test spécial de ce site ?|Ton Patronus|La date de ta mort|Ta potion|Ton dragon|Beaucoup de gens ont eu quelque chose de peu guerrier, comme une taupe.
+dodatki-i-gry-15|Comment s’appelle l’école de magie japonaise où les robes changent de couleur ?|=|Plus on en sait, plus elles deviennent dorées.
+dodatki-i-gry-16|Où se trouve l’école de magie Castelobruxo ?|Au Brésil|Au Portugal|En Russie|En Italie|Elle est cachée dans la jungle, et ses élèves excellent en botanique.
+dodatki-i-gry-17|Dans « Hogwarts Legacy », le joueur entre à l’école directement en cinquième année.|Le personnage développe en plus un don rare pour la magie ancienne.
+dodatki-i-gry-18|Les premiers sets LEGO Harry Potter ne sont sortis qu’après le dernier film.|Ils étaient en magasin dès 2001.
+dodatki-i-gry-19|Hermione Granger a traduit « Les Contes de Beedle le Barde » des runes.|C’est du moins ce que dit la page de titre.
+dodatki-i-gry-20|Il n’y a que trois écoles de magie dans cet univers.|Rowling a aussi décrit Ilvermorny, Uagadou, Mahoutokoro et Castelobruxo, et il y en a onze en tout.
+parki-01|Dans quelle ville des États-Unis a-t-on ouvert le premier parc avec Poudlard ?|Orlando|Las Vegas|New York|Los Angeles|Il a ouvert le 18 juin 2010.
+parki-02|Quelle société gère les parcs Harry Potter ?|=|On a aussi discuté avec Disney, mais sans résultat.
+parki-03|Comment s’appelle la zone Harry Potter de ces parcs ?|=|Magic Kingdom est un parc Disney.
+parki-04|Dans quelle ville japonaise y a-t-il un Poudlard ?|Osaka|Kyoto|Sapporo|Hiroshima|Il y a même un lac où le château se reflète.
+parki-05|Qu’est-ce qui circule entre les deux parcs d’Orlando ?|Le Poudlard Express|Le Magicobus|Une Ford Anglia|Le métro de Gringotts|La vue par la fenêtre change selon le sens.
+parki-06|Qui est assis sur le toit de Gringotts à Orlando et crache du feu ?|Un dragon|Un phénix|Une gargouille|Un Détraqueur|On sent vraiment la flamme sur le visage.
+parki-07|Quelles montagnes russes emmènent les visiteurs sur la moto de Hagrid ?|=|On peut s’asseoir sur la moto ou dans le side-car. Touffu attend en chemin.
+parki-08|Comment s’appelle le nouveau parc d’Orlando avec le ministère de la Magie ?|=|Il a ouvert le 22 mai 2025.
+parki-09|Quelle ville des années 1920 a-t-on recréée à Epic Universe ?|Paris|New York|Londres|Berlin|Le Métro-Floo emmène les visiteurs au ministère, à Londres.
+parki-10|Qui est jugé dans l’attraction « Battle at the Ministry » ?|Dolores Ombrage|Lucius Malefoy|Rita Skeeter|Voldemort|Évidemment, elle essaie de s’enfuir.
+parki-11|Quelle boisson des livres a fait un tabac dans les parcs ?|La Bièraubeurre|Le jus de citrouille|Le whisky Pur Feu|La potion de chance|Elle est sans alcool. On la trouve aussi glacée ou chaude.
+parki-12|Que font les baguettes interactives dans les parcs ?|Elles déclenchent des effets dans les vitrines|Elles ouvrent des casiers|Elles paient l’addition|Elles appellent le personnel|Une plaque au sol indique le geste à faire.
+parki-13|Dans quelle ville chinoise un parc avec Pré-au-Lard a-t-il ouvert en 2021 ?|Pékin|Hong Kong|Shanghai|Canton|C’est Universal Studios Beijing.
+parki-14|Quelle attraction du château emmène en vol au-dessus de Poudlard ?|=|Les bancs sont portés par un bras comme celui d’un robot d’usine automobile.
+parki-15|Quel temps fait-il sur les toits de Pré-au-Lard en Floride ?|Il y a toujours de la neige|Il pleut toujours|Il y a toujours du brouillard|Il y a toujours du vent|C’est de la fausse neige : à 35 degrés, impossible de faire autrement.
+parki-16|En quelle année Pré-au-Lard a-t-il ouvert à Hollywood ?|=|Avant, il y avait eu les versions de Floride et du Japon.
+parki-17|On peut entrer sur le Chemin de Traverse au parc d’Orlando.|L’entrée est cachée, comme dans le livre.
+parki-18|Disneyland Paris a aussi son parc avec Poudlard.|C’est Universal qui a acheté les droits pour les parcs.
+parki-19|Dans les boutiques des parcs, la baguette choisit son sorcier lors d’un petit spectacle.|Ollivander désigne une personne du groupe.
+parki-20|Le studio près de Londres est un parc d’attractions avec des montagnes russes.|C’est une exposition de vrais décors, costumes et accessoires.
+muzea-01|Que peut-on voir aux studios de Leavesden, près de Londres ?|De vrais décors de film|Seulement des affiches|Un château royal|Un zoo de hiboux|La Grande Salle, le Chemin de Traverse et la cabane de Hagrid y sont en permanence.
+muzea-02|En quelle année le studio près de Londres s’est-il ouvert aux visiteurs ?|=|Un an après la sortie du dernier film.
+muzea-03|Qu’y avait-il à Leavesden avant le studio ?|Un aérodrome et une usine d’avions|Un château|Une sucrerie|Un monastère|On y fabriquait des bombardiers et des chasseurs pendant la guerre.
+muzea-04|Quel héros de cinéma était à Leavesden avant Harry ?|=|En 1994, on l’a transformé en studio pour « GoldenEye ».
+muzea-05|Dans quelle ville d’Asie un deuxième studio a-t-il ouvert en 2023 ?|Tokyo|Shanghai|Singapour|Séoul|Il a été construit sur le site de l’ancien parc d’attractions Toshimaen.
+muzea-06|Où a-t-on annoncé un autre studio pour 2027 ?|Shanghai|Varsovie|Paris|Dubaï|Ce sera le troisième du genre, après Londres et Tokyo.
+muzea-07|Où en Pologne a-t-on pu voir « Harry Potter: The Exhibition » en 2025 ?|À Alvernia Planet, près de Cracovie|Au château du Wawel|À Malbork|Au Spodek de Katowice|Les dômes argentés de l’ancien studio ont eux-mêmes l’air magiques.
+muzea-08|Quelle bibliothèque a organisé l’exposition « A History of Magic » en 2017 ?|La British Library|La Bibliothèque vaticane|La Bibliothèque nationale de Varsovie|La Bibliothèque du Congrès américain|Des croquis de Rowling y côtoyaient de vrais livres de magie.
+muzea-09|La vraie pierre tombale de qui se trouvait à cette exposition ?|De Nicolas Flamel|De Merlin|De Nostradamus|De Copernic|À Paris, elle a servi un temps de planche à découper.
+muzea-10|Qu’y a-t-il aujourd’hui dans la maison de Nicolas Flamel à Paris ?|Un restaurant|Un musée Harry Potter|Un hôtel|Une banque|C’est l’une des plus vieilles maisons de la ville, datant de 1407.
+muzea-11|Où à Londres y a-t-il une statue de Harry sur un balai ?|À Leicester Square|Devant le palais de Buckingham|Sur le Tower Bridge|À Hyde Park|C’est sur cette place qu’avaient lieu les premières des films.
+muzea-12|Dans quelle ville une immense boutique Harry Potter a-t-elle ouvert en 2021 ?|New York|Tokyo|Berlin|Sydney|On y est accueilli par un gigantesque Fumseck.
+muzea-13|Que peut-on boire pendant la visite du studio ?|De la Bièraubeurre|Du Polynectar|Du whisky Pur Feu|Du jus de Mandragore|La moitié des visiteurs repart avec une moustache de mousse.
+muzea-14|Quelle est la pièce la plus célèbre à la fin de la visite près de Londres ?|La maquette de Poudlard|Le balai de Harry|Le trône de Voldemort|La cage d’Hedwige|Autour, la lumière passe du jour à la nuit.
+muzea-15|Comment s’appelle la galerie londonienne des graphistes des accessoires du film ?|=|On peut y voir de près « La Gazette » et les avis de recherche.
+muzea-16|Quel décor le studio a-t-il ajouté en 2019 ?|La banque Gringotts|La cuisine du Terrier|Azkaban|La salle de bains des préfets|Avec ses colonnes de marbre et un dragon au sous-sol.
+muzea-17|La visite du studio dure en moyenne plusieurs heures.|Les organisateurs parlent d’environ trois heures et demie.
+muzea-18|On trouve au studio la locomotive utilisée dans les films.|Avec un wagon et la voie 9¾.
+muzea-19|On peut toujours acheter son billet pour le studio près de Londres à la caisse.|Il faut réserver, souvent plusieurs semaines à l’avance.
+muzea-20|« Harry Potter: The Exhibition » est une exposition itinérante.|Outre la Pologne, elle est passée entre autres par la Hongrie et la République tchèque.

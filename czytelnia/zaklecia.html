@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Machnij i smyrgnij, czyli słownik dla początkujących | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Machnij i smyrgnij, czyli słownik dla początkujących</h1>
 <p class="lead">Co powiedzieć, żeby coś uniosło się, otworzyło albo przestało się na nas gniewać.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#zestaw-na-co-dzien">Zestaw na co dzień</a></li><li><a href="#zestaw-do-klotni">Zestaw do kłótni</a></li><li><a href="#trzy-ktorych-nie-wolno">Trzy, których nie wolno</a></li><li><a href="#zaklecie-z-najszczesliwszego-dnia">Zaklęcie z najszczęśliwszego dnia</a></li><li><a href="#czego-magia-nie-potrafi">Czego magia nie potrafi</a></li></ol></details>
 <article>
@@ -54,12 +54,13 @@
 <p>Z boginem idzie łatwiej: Riddikulus i trzeba go wyśmiać. Autorka zaprojektowała więc potwory, na które działają radość i śmiech. Całkiem rozsądna medycyna.</p>
 <h2 id="czego-magia-nie-potrafi">Czego magia nie potrafi</h2>
 <p>Nie zrobi obiadu z niczego. Zabrania tego Prawo Transmutacji Elementarnej Gampa, dlatego trójka w namiocie jadła grzyby i się kłóciła. Nie obudzi też zmarłych. Nie ma na to żadnego słowa, choć szukali go najwięksi.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Szóstoklasiści uczą się czarować bez mówienia. Hogwart latami uczył ich poprawnej wymowy, a potem kazał im się zamknąć.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Szóstoklasiści uczą się czarować bez mówienia. Hogwart latami uczył ich poprawnej wymowy, a potem kazał im się zamknąć.</p></aside>
 </article>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="nauczyciele.html"><small>Poprzedni</small>Rada pedagogiczna w składzie zagrożonym</a><a class="next" rel="next" href="trojka.html"><small>Następny</small>Trójka, która sama się nie prosiła</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/zaklecia.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/zaklecia.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/zaklecia.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/zaklecia.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/zaklecia.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

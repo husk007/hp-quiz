@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Pociąg spóźniony o cztery godziny | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Pociąg spóźniony o cztery godziny</h1>
 <p class="lead">Jak z awarii na trasie Manchester–Londyn zrobiło się siedem tomów. I dlaczego warto słuchać ośmiolatek.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#nie-miala-dlugopisu">Nie miała długopisu</a></li><li><a href="#porto-edynburg-kawiarnia">Porto, Edynburg, kawiarnia</a></li><li><a href="#dwanascie-razy-nie">Dwanaście razy nie</a></li><li><a href="#skad-ona-to-brala">Skąd ona to brała</a></li><li><a href="#a-po-potterze">A po Potterze</a></li></ol></details>
 <article>
@@ -38,7 +38,7 @@
 <h2 id="porto-edynburg-kawiarnia">Porto, Edynburg, kawiarnia</h2>
 <p>Studiowała francuski i filologię klasyczną w Exeter, stąd te wszystkie łacińskie zaklęcia. Potem pracowała w Amnesty International, przy sprawach Afryki. W końcu wyjechała do Portugalii uczyć angielskiego i zabrała ze sobą zeszyty z pierwszymi rozdziałami.</p>
 <p>Do Wielkiej Brytanii wróciła z malutką córką, bez pracy i z walizką notatek. Zamieszkała w Edynburgu. Pisała w kawiarniach, kiedy dziecko zasypiało w wózku. Obiegowa legenda mówi, że robiła to, bo nie miała ogrzewania. Autorka się z tego śmiała: do kawiarni chodzi się po kawę, której nie trzeba samemu parzyć.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Co znaczy K w J.K. Rowling? Kathleen, po babci. Drugiego imienia nie miała, ale wydawnictwo chciało dwóch inicjałów, żeby chłopcy nie zorientowali się, że książkę napisała kobieta.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Co znaczy K w J.K. Rowling? Kathleen, po babci. Drugiego imienia nie miała, ale wydawnictwo chciało dwóch inicjałów, żeby chłopcy nie zorientowali się, że książkę napisała kobieta.</p></aside>
 <h2 id="dwanascie-razy-nie">Dwanaście razy nie</h2>
 <p>Maszynopis odrzuciło dwunastu wydawców. Trzynasty był Bloomsbury, a tam o wszystkim zdecydowała Alice, ośmioletnia córka szefa. Dostała do przeczytania pierwszy rozdział, wróciła i zażądała następnego. To najkrótsza i najcelniejsza recenzja w dziejach literatury.</p>
 <p>Redaktor poradził jeszcze autorce, żeby znalazła sobie zwykłą pracę, bo na książkach dla dzieci nie da się zarobić. Premiera była 26 czerwca 1997 roku. O jego dalszych radach nic nam nie wiadomo.</p>
@@ -46,7 +46,7 @@
 <p>Z życia. Szkolny przyjaciel Sean woził ją turkusowym fordem anglią i wyciągał z nudnego miasteczka. Dokładnie takie auto wyciągnęło Harry’ego z Privet Drive.</p>
 <p>Nauczyciel chemii, John Nettleship, był surowy i miał długie włosy. Gdy usłyszał, że to na nim wzorowano Snape’a, mocno się zdziwił.</p>
 <p>Hermiona to sama autorka z dzieciństwa, trochę przerysowana: ręka zawsze w górze.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Ostatni tom kończyła w hotelu Balmoral. Datę, 11 stycznia 2007 roku, zapisała na marmurowym popiersiu w pokoju. My za ślad kubka na hotelowym stoliku dostajemy rachunek.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Ostatni tom kończyła w hotelu Balmoral. Datę, 11 stycznia 2007 roku, zapisała na marmurowym popiersiu w pokoju. My za ślad kubka na hotelowym stoliku dostajemy rachunek.</p></aside>
 <h2 id="a-po-potterze">A po Potterze</h2>
 <p>Napisała powieść dla dorosłych „Trafny wybór”, o wyborach w miasteczku, gdzie nikt nie umie czarować, choć niektórym by się przydało. W czasie pandemii wypuściła w internecie bajkę „Ikabog”, a ilustracje do niej narysowały dzieci.</p>
 <p>Kryminały o detektywie Cormoranie Strike’u podpisywała „Robert Galbraith” i przez chwilę nikt nie wiedział, że to ona. Ma też fundację pomagającą dzieciom opuścić domy dziecka. Nazywa się Lumos. Tak samo jak zaklęcie, które robi jedną rzecz: zapala światło.</p>
@@ -55,6 +55,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="next" rel="next" href="pokatna.html"><small>Następny</small>Pokątna: lista zakupów i lista ostrzeżeń</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/rowling.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/rowling.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/rowling.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/rowling.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/rowling.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

@@ -14,7 +14,7 @@ Lew, szkarłat, złoto, wieża i portret Grubej Damy. W klepsydrze punktowej prz
 
 Borsuk. Zwierzę, które zwykle śpi, ale zdenerwowane pogoni i niedźwiedzia. Puchoni mają pokój wspólny tuż obok kuchni, przytulny i ciepły, i nikomu się tym nie chwalą, bo są mili, a nie naiwni. Ich duch, Gruby Mnich, uważa, że każdemu należy się druga szansa. Dali szkole Cedrika Diggory’ego i wydali najmniej czarnoksiężników ze wszystkich domów.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jakie zwierzę ma w herbie Ravenclaw? Połowa stołu krzyknie, że kruk, bo tak jest w filmach. W książkach to orzeł. Można spokojnie zebrać zakłady.
 
 ## Ravenclaw: hasła brak, jest zagadka
@@ -31,7 +31,7 @@ Założyciel, Salazar Slytherin, pokłócił się z pozostałą trójką o to, k
 
 Uczciwie trzeba dodać, że nie każdy łotr pochodził stąd. Zdrajca Potterów nosił szkarłatny szalik Gryffindoru.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Punkty odejmuje się całemu domowi. Jedenastolatek spóźni się na eliksiry, a dwustu osobom ubywa rubinów. Pedagodzy mają na to określenie, ale nie nadaje się ono do Czytelni.
 
 ## Więc gdzie ty?

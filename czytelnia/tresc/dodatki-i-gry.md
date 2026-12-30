@@ -12,7 +12,7 @@ Rowling przygotowała siedem ręcznie pisanych egzemplarzy. Sześć rozdała oso
 
 „Fantastyczne zwierzęta i jak je znaleźć” to podręcznik Newta Skamandera. „Quidditch przez wieki” podpisał Kennilworthy Whisp. Obie ukazały się w 2001 roku, a zyski poszły na cele dobroczynne. Na marginesach pierwszej z nich Harry i Ron zostawili notatki, w tym jedną o akromantuli. Nie jest pochlebna.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Ile jest na świecie szkół magii? Większość wymieni trzy. Jest ich jedenaście. W japońskiej Mahoutokoro szaty zmieniają kolor wraz z postępami, a brazylijska Castelobruxo stoi w lesie deszczowym i słynie z zielarstwa.
 
 ## Rok w szkole bez Harry’ego
@@ -29,7 +29,7 @@ Twórcy „Pokémon Go” zrobili kiedyś „Wizards Unite”. Biegało się po 
 
 Kto woli siedzieć, ma LEGO. Pierwsze zestawy trafiły do sklepów już w 2001 roku. Wielki Hogwart z 2018 ma 6020 klocków. Rodzice twierdzą, że w dywanie jest ich więcej.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Na stronie Pottermore można było odkryć swojego patronusa. Ludzie czekali na lwa, orła albo jelenia. Sporo osób dostało kreta. Kret też odgoni dementora, tylko najpierw musi go znaleźć.
 
 ## Od czego zacząć

@@ -1,3 +1,5 @@
+@font-face{font-family:Almendra;src:url(../fonts/alegreya-cyrillic-wght-normal.woff2);font-weight:700;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Alegreya;src:url(../fonts/alegreya-cyrillic-wght-normal.woff2);font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Almendra;font-weight:700;src:url(../fonts/almendra-latin-ext-700-normal.woff2);font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F}
 @font-face{font-family:Almendra;font-weight:700;src:url(../fonts/almendra-latin-700-normal.woff2);font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:Alegreya;src:url(../fonts/alegreya-latin-ext-wght-normal.woff2);font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+2C60-2C7F}
@@ -256,3 +258,5 @@ html,body{overscroll-behavior-y:none}
 .solo>.actions{justify-content:center;margin-top:1.2rem}
 .q:focus{outline:none}
 #cel .record{background:#f0cf7d;border-radius:14px;padding:.7rem 1rem;margin:1rem 0 0;font-weight:800;text-align:center}#cel small{display:block;font-weight:600}
+.jezyk,.home .jezyk{display:flex;justify-content:flex-end;align-items:center;gap:.4rem;margin:0 0 .4rem}.wait .jezyk{justify-content:center;margin-top:.6rem}
+.jezyk select{width:auto;border:2px solid #a88c5f;border-radius:10px;padding:.3rem .5rem;background:#fff;color:var(--ink);font-size:1rem;font-weight:700}

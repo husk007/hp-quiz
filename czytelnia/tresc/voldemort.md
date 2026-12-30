@@ -10,7 +10,7 @@ Dumbledore odwiedził go, gdy Tom miał jedenaście lat. Chłopiec umiał już r
 
 Z liter „Tom Marvolo Riddle” da się ułożyć „I am Lord Voldemort”. Musiał nad tym długo siedzieć z ołówkiem. Większość ludzi boi się nawet wymówić to imię i mówi „Sam-Wiesz-Kto”. Mało który nastolatek wymyślił sobie ksywkę, która działała na kogoś dłużej niż do matury.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czego Voldemort bał się najbardziej? Śmierci. Nie Dumbledore’a i nie Harry’ego. Wszystko inne w siedmiu tomach jest skutkiem tego jednego lęku.
 
 ## Plan emerytalny
@@ -35,5 +35,5 @@ Lily Potter mogła uciec, a stanęła między nim a dzieckiem. Zaklęcie odbiło
 
 Voldemort uznał to za wypadek przy pracy. Przez kolejne lata lekceważył to samo w różnych postaciach: skrzata, matkę Dracona, człowieka, który kochał Lily od dziecka. Dumbledore powtarzał, że nie rozumie miłości i dlatego jej nie widzi. A co gorsza dla niego, nie zapisał sobie tego w notatkach.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Najgroźniejszy czarnoksiężnik świata przez siedemnaście lat próbował pokonać jednego chłopca. Miał armię, węża, dementorów i niezwyciężoną różdżkę. Chłopiec miał zaklęcie rozbrajające i dwoje przyjaciół.

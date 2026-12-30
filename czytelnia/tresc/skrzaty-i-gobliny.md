@@ -14,7 +14,7 @@ Hermiona założyła stowarzyszenie i zaczęła zostawiać w salonie czapki, że
 
 Miała słuszność i nikogo nie zapytała. Zdarza się to najlepszym. Czarodzieje jednak naprawdę nie doceniali skrzatów: nie zauważyli nawet, że umieją się teleportować tam, gdzie człowiek nie może. Voldemort też tego nie zauważył i kosztowało go to horkruks.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Ile skrzatów pracuje w Hogwarcie? Ponad sto, najwięcej w całym kraju. Uczniowie przez lata myśleli, że kolacja robi się sama. Podobno to przekonanie utrzymuje się także w niektórych domach mugoli.
 
 ## Gobliny: inna księgowość
@@ -39,5 +39,5 @@ Według goblinów rzecz należy na zawsze do tego, kto ją zrobił. Kupujący ty
 
 **Duchy** to ludzie, którzy bali się pójść dalej. Prawie Bezgłowy Nick mówił o tym Harry’emu ze wstydem.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W holu Ministerstwa stała złota fontanna: czarodziej, a wokół niego goblin, centaur i skrzat, wszyscy wpatrzeni w niego z zachwytem. Centaur wpatrzony z zachwytem w człowieka. Rzeźbiarz nigdy żadnego nie spotkał.

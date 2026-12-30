@@ -16,7 +16,7 @@ O każdej zmianie minister osobiście informuje premiera mugoli. Wychodzi mu z k
 
 Według „Przeklętego dziecka” ministrem zostaje w końcu Hermiona. Ktoś wreszcie przeczytał te wszystkie regulaminy.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jak brzmią trzy zasady teleportacji? Cel, wola, namysł. Uczniowie mieli własne wersje, które profesor McGonagall wolała nie słyszeć.
 
 ## Referat dziwnych rzeczy
@@ -41,5 +41,5 @@ Departament Tajemnic. Pracują w nim Niewymowni, którzy nie mówią, co robią.
 
 Nie powiedział wprost, o co chodzi. Podpowiedź: to nie są podatki.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Największy sekret świata, włamanie śmierciożerców, zdjęcia, zniszczony hol. Gazety napisały o tym dopiero, kiedy minister zobaczył Voldemorta na własne oczy, w kapciach, we własnym holu. Wcześniej uznawano, że problem nie wpłynął na właściwym formularzu.

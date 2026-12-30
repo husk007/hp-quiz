@@ -22,7 +22,7 @@ W kuchni wisi zegar z dziewięcioma wskazówkami, po jednej na osobę. Zamiast g
 
 **Ginny.** Najmłodsza i jedyna córka. Mistrzyni zaklęcia upiorogacek. Grała potem zawodowo w quidditcha w Harpiach z Holyhead, gdzie grają same kobiety. Miała sześciu starszych braci i to oni się jej bali.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czego Syriusz Black dowiedział się z gazety? „Prorok” wydrukował zdjęcie Weasleyów z Egiptu, dokąd pojechali za wygraną na loterii. Na ramieniu Rona siedział szczur bez palca. Tak zaczął się trzeci tom.
 
 ## Dział rozwoju produktu
@@ -33,7 +33,7 @@ Magiczne Dowcipy Weasleyów działają na Pokątnej 93. Hitem są Bombonierki Le
 
 W siódmym tomie George stracił ucho i natychmiast zaczął z tego żartować. Kilka miesięcy później stracił Freda. O tym nikt już nie żartuje. Ich urodziny są 1 kwietnia.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Rodzice, którym nie starcza na nową różdżkę dla syna, bez słowa przyjmują przy stole jeszcze jednego chłopca. A potem jego koleżankę. A potem połowę ruchu oporu.
 
 ## Co mają

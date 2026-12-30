@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Dziewięć swetrów i jeden zegar | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Dziewięć swetrów i jeden zegar</h1>
 <p class="lead">Portret rodziny, w której brakuje pieniędzy, miejsca i ciszy, a niczego więcej.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#dom-ktory-trzyma-sie-na-slowo-honoru">Dom, który trzyma się na słowo honoru</a></li><li><a href="#przeglad-rodziny">Przegląd rodziny</a></li><li><a href="#dzial-rozwoju-produktu">Dział rozwoju produktu</a></li><li><a href="#co-maja">Co mają</a></li></ol></details>
 <article>
@@ -42,12 +42,12 @@
 <p><b>Fred i George.</b> O nich niżej.</p>
 <p><b>Ron.</b> Ma osobny artykuł, z czego byłby dumny.</p>
 <p><b>Ginny.</b> Najmłodsza i jedyna córka. Mistrzyni zaklęcia upiorogacek. Grała potem zawodowo w quidditcha w Harpiach z Holyhead, gdzie grają same kobiety. Miała sześciu starszych braci i to oni się jej bali.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Czego Syriusz Black dowiedział się z gazety? „Prorok” wydrukował zdjęcie Weasleyów z Egiptu, dokąd pojechali za wygraną na loterii. Na ramieniu Rona siedział szczur bez palca. Tak zaczął się trzeci tom.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Czego Syriusz Black dowiedział się z gazety? „Prorok” wydrukował zdjęcie Weasleyów z Egiptu, dokąd pojechali za wygraną na loterii. Na ramieniu Rona siedział szczur bez palca. Tak zaczął się trzeci tom.</p></aside>
 <h2 id="dzial-rozwoju-produktu">Dział rozwoju produktu</h2>
 <p>Fred i George odeszli ze szkoły bez dyplomów, na miotłach, przy oklaskach i sztucznych ogniach. Kapitał na start dał im Harry: tysiąc galeonów z Turnieju Trójmagicznego.</p>
 <p>Magiczne Dowcipy Weasleyów działają na Pokątnej 93. Hitem są Bombonierki Lesera. Zjadasz jeden koniec cukierka i masz krwotok z nosa, więc nauczyciel cię wypuszcza. Zjadasz drugi i jesteś zdrowy. Testowali je na sobie, a potem na pierwszakach, dopóki Hermiona nie zagroziła, że napisze do ich matki. Uszy Dalekiego Zasięgu sprzedają się głównie młodszemu rodzeństwu.</p>
 <p>W siódmym tomie George stracił ucho i natychmiast zaczął z tego żartować. Kilka miesięcy później stracił Freda. O tym nikt już nie żartuje. Ich urodziny są 1 kwietnia.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>Rodzice, którym nie starcza na nową różdżkę dla syna, bez słowa przyjmują przy stole jeszcze jednego chłopca. A potem jego koleżankę. A potem połowę ruchu oporu.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>Rodzice, którym nie starcza na nową różdżkę dla syna, bez słowa przyjmują przy stole jeszcze jednego chłopca. A potem jego koleżankę. A potem połowę ruchu oporu.</p></aside>
 <h2 id="co-maja">Co mają</h2>
 <p>Malfoyowie mają dwór, pawie i skrytkę pełną złota. U Weasleyów trzeba przesunąć trzy krzesła, żeby otworzyć lodówkę, której i tak nie ma. Lecz kiedy Harry zagląda w zwierciadło pragnień, nie widzi dworu z pawiami, tylko rodzinę. Dostał ją w pakiecie ze swetrem.</p>
 </article>
@@ -55,6 +55,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="muzea.html"><small>Poprzedni</small>Proszę nie dotykać różdżek</a><a class="next" rel="next" href="czara-ognia.html"><small>Następny</small>Turniej, na który nikt się nie zapisał</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/weasleyowie.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/weasleyowie.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/weasleyowie.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/weasleyowie.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/weasleyowie.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

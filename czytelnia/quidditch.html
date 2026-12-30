@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Sport, w którym można wygrać i przegrać jednocześnie | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Sport, w którym można wygrać i przegrać jednocześnie</h1>
 <p class="lead">Siedmiu graczy, cztery piłki, siedemset fauli i pewien Polak z Grodziska.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#zasady-dla-tych-ktorzy-przyszli-po-kielbaske">Zasady dla tych, którzy przyszli po kiełbaskę</a></li><li><a href="#wygrac-i-przegrac">Wygrać i przegrać</a></li><li><a href="#historia-od-ptaka-do-pilki">Historia: od ptaka do piłki</a></li><li><a href="#gryffindor-i-spolka">Gryffindor i spółka</a></li><li><a href="#koncowy-gwizdek">Końcowy gwizdek</a></li></ol></details>
 <article>
@@ -37,7 +37,7 @@
 <p>Uważny czytelnik zapyta w tym miejscu, po co w takim razie reszta drużyny. Reszta drużyny też czasem pyta.</p>
 <h2 id="wygrac-i-przegrac">Wygrać i przegrać</h2>
 <p>Finał mistrzostw świata z 1994 roku. Bułgaria przegrywa z Irlandią o 160 punktów. Wiktor Krum widzi znicz, łapie go i kończy mecz. Wynik: 170 do 160 dla Irlandii. Krum miał znicz w ręce, krew na twarzy i przegrany finał. Uznał, że lepiej skończyć po swojemu, niż czekać, aż będzie gorzej. Fred i George postawili dokładnie na taki wynik. Zapłacono im złotem, które rano zniknęło.</p>
-<aside class="ramka"><b>Do rzucenia przy stole</b><p>Czy w quidditchu jest coś polskiego? Jest. Zmylające nurkowanie Kruma nazywa się Zwód Wrońskiego, po Józefie Wrońskim z drużyny Gobliny z Grodziska. Kibice z Grodziska powinni o tym mówić częściej.</p></aside>
+<aside class="ramka"><b>Z karty czekoladowej żaby</b><p>Czy w quidditchu jest coś polskiego? Jest. Zmylające nurkowanie Kruma nazywa się Zwód Wrońskiego, po Józefie Wrońskim z drużyny Gobliny z Grodziska. Kibice z Grodziska powinni o tym mówić częściej.</p></aside>
 <h2 id="historia-od-ptaka-do-pilki">Historia: od ptaka do piłki</h2>
 <p>Znicz był kiedyś ptakiem. Złoty znikacz, malutki i szybki, miał pecha, że dało się na niego polować w trakcie meczu. Gdy zostało ich mało, objęto je ochroną, a zastąpiła je metalowa kulka ze skrzydłami. Piękny przykład ekologii w sporcie, wprowadzony raptem po paru stuleciach.</p>
 <p>Istnieje siedemset rodzajów fauli. Wszystkie popełniono w jednym meczu, w finale z 1473 roku. Wśród nich zamiana zawodnika w inne stworzenie. Sędzia miał ciężki dzień.</p>
@@ -46,7 +46,7 @@
 <p>Harry trafił do drużyny na pierwszym roku, najmłodszy szukający od stu lat. Złamał zakaz latania i zamiast kary dostał od McGonagall miotłę Nimbus 2000. Kto mówi, że nauczyciele nie mają słabości, ten nie widział jej przy tabeli ligi.</p>
 <p>Kapitan Oliver Wood budził zawodników przed świtem i rysował im strzałki, aż zasypiali na siedząco. Po szkole grał w rezerwie Zjednoczonych z Puddlemere. Latać uczyła pani Hooch, kobieta o żółtych oczach jastrzębia i gwizdku, którego nikt nie słuchał.</p>
 <p>Ron kibicuje Armatom z Chudley. Ostatnie mistrzostwo zdobyły w 1892 roku. Motto klubu z „Zwyciężymy” zmieniono na „Trzymajmy kciuki i miejmy nadzieję”. Kibice reprezentacji Polski kiwają teraz głowami ze zrozumieniem.</p>
-<aside class="ramka"><b>Absurd poziomu 100</b><p>W prawdziwym życiu też się w to gra. Biega się z kijem między nogami, znicza przypina się do spodenek neutralnej osobie, która ucieka. Sport nazywa się od 2022 roku quadball, ma mistrzostwa świata i zupełnie poważnych sędziów.</p></aside>
+<aside class="ramka"><b>Prosto z „Żonglera”</b><p>W prawdziwym życiu też się w to gra. Biega się z kijem między nogami, znicza przypina się do spodenek neutralnej osobie, która ucieka. Sport nazywa się od 2022 roku quadball, ma mistrzostwa świata i zupełnie poważnych sędziów.</p></aside>
 <h2 id="koncowy-gwizdek">Końcowy gwizdek</h2>
 <p>Mówią, że to sport bez sensu, bo jeden złapany znicz jest wart piętnaście goli. Być może. Ale istnieje też sport, w którym dwadzieścia dwie osoby przez półtorej godziny biegają za jedną piłką i wychodzi zero do zera. I nikt tam nawet nie lata.</p>
 </article>
@@ -54,6 +54,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="komnata-tajemnic.html"><small>Poprzedni</small>Awaria hydrauliki z wężem w roli głównej</a><a class="next" rel="next" href="mroczne-istoty.html"><small>Następny</small>Kto siedzi w szafie</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/quidditch.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/quidditch.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/quidditch.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/quidditch.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/quidditch.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>
