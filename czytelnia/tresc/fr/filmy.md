@@ -10,7 +10,7 @@ On a choisi **Chris Columbus**, l’auteur de « Maman, j’ai raté l’avion �
 
 **Mike Newell** a tourné « La Coupe de feu » et fut le premier Britannique dans ce fauteuil. **David Yates** a pris la suite avec « L’Ordre du Phénix » et ne l’a plus rendu. Quatre films, puis encore trois sur les animaux de Norbert.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Y a-t-il eu un Polonais derrière la caméra d’un de ces films ? Oui. « L’Ordre du Phénix » a été photographié par Sławomir Idziak, l’homme de « La Chute du faucon noir » et de « La Double Vie de Véronique ».
 
 ## Huit petites notes

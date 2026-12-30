@@ -22,7 +22,7 @@ In der Küche hängt eine Uhr mit neun Zeigern, einem für jede Person. Statt St
 
 **Ginny.** Die Jüngste und die einzige Tochter. Meisterin des Flederwichtfluchs. Später spielte sie Profi-Quidditch bei den Holyhead Harpies, wo nur Frauen spielen. Sie hatte sechs ältere Brüder, und es waren die Brüder, die Angst vor ihr hatten.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Was erfuhr Sirius Black aus der Zeitung? Der „Prophet“ druckte ein Foto der Weasleys in Ägypten, wohin sie mit ihrem Lotteriegewinn gereist waren. Auf Rons Schulter saß eine Ratte, der eine Zehe fehlte. So begann der dritte Band.
 
 ## Abteilung Produktentwicklung

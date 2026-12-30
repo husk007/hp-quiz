@@ -16,7 +16,7 @@ Wilkołak rzuca się na ludzi, ale zwierząt nie zaczepia. Trójka przyjaciół 
 
 Co miesiąc szli tunelem pod wierzbą bijącą do Wrzeszczącej Chaty. Mieszkańcy Hogsmeade słyszeli wycie i uznali, że w domu straszy. Dumbledore nie zaprzeczał. Plotka wychodzi taniej niż ogrodzenie.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czy James Potter był prefektem? Nie, prefektem był Lupin, choć i tak nikogo nie upilnował. James został za to prefektem naczelnym. Nikt w to nie wierzył, a najmniej sam James.
 
 ## Ten piąty

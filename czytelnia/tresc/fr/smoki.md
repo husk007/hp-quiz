@@ -12,7 +12,7 @@ L’élevage de dragons est illégal depuis 1709. Tu comprendras pourquoi quand 
 
 Préviens Charlie Weasley. Il travaille avec les dragons en Roumanie et a des amis qui viendront la nuit, sur des balais. Il suffit de monter la caisse sur la plus haute tour du château. En redescendant, n’oublie pas la cape d’invisibilité. Harry et Hermione l’ont oubliée.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Combien y a-t-il de races pures de dragons ? Dix. Qui en cite quatre connaît toutes celles du tournoi. Qui en cite dix est Charlie.
 
 ## Un atlas pour le salon

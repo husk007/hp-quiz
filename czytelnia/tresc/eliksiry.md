@@ -14,7 +14,7 @@ Slughorn tłumaczył to wyraźnie: miłości nie da się uwarzyć. Wychodzi zaur
 
 **Veritaserum.** Trzy krople i mówisz prawdę. Snape zagroził nim Harry’emu. My mamy odpowiednik w postaci cioci pytającej przy obiedzie, kiedy ślub.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Co to jest bezoar? Kamień z żołądka kozy, ratuje przed większością trucizn. Snape zapytał o to na pierwszej lekcji, Harry nie wiedział. Pięć lat później wepchnął bezoar Ronowi do gardła i uratował mu życie. Czasem warto słuchać nawet nielubianych nauczycieli.
 
 ## Płynne szczęście

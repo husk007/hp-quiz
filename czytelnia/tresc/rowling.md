@@ -14,7 +14,7 @@ Studiowała francuski i filologię klasyczną w Exeter, stąd te wszystkie łaci
 
 Do Wielkiej Brytanii wróciła z malutką córką, bez pracy i z walizką notatek. Zamieszkała w Edynburgu. Pisała w kawiarniach, kiedy dziecko zasypiało w wózku. Obiegowa legenda mówi, że robiła to, bo nie miała ogrzewania. Autorka się z tego śmiała: do kawiarni chodzi się po kawę, której nie trzeba samemu parzyć.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Co znaczy K w J.K. Rowling? Kathleen, po babci. Drugiego imienia nie miała, ale wydawnictwo chciało dwóch inicjałów, żeby chłopcy nie zorientowali się, że książkę napisała kobieta.
 
 ## Dwanaście razy nie

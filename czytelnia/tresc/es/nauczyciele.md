@@ -18,7 +18,7 @@ La prof. Trelawney anuncia cada año la muerte de un alumno. Hasta ahora ninguno
 
 Cabe señalar que dos profecías de Trelawney fueron auténticas y ambas cambiaron el destino del mundo. La profesora no recuerda ninguna. La sustituyó un tiempo el centauro Firenze, que daba clase en un aula convertida en bosque, sobre la hierba. Su lección se puede resumir así: las estrellas lo saben, pero no lo dicen.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > Pregunta por el nombre completo del director. Albus Percival Wulfric Brian Dumbledore. Todo el mundo llega hasta Wulfric y nadie se espera a Brian.
 
 ## Punto tercero: vacante

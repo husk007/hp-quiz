@@ -14,7 +14,7 @@ Hermione fundó una asociación y empezó a dejar gorros en la sala común para 
 
 Tenía razón y no le preguntó a nadie. Les pasa a los mejores. Pero es verdad que los magos infravaloraban a los elfos: ni siquiera se dieron cuenta de que saben aparecerse donde un humano no puede. Voldemort tampoco se dio cuenta, y le costó un horrocrux.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuántos elfos trabajan en Hogwarts? Más de cien, más que en ningún otro sitio del país. Los alumnos creyeron durante años que la cena se hacía sola. Dicen que esa creencia también se mantiene en algunas casas muggles.
 
 ## Duendes: otra contabilidad

@@ -12,7 +12,7 @@ Une araignée grande comme un cheval, qui sait parler. Aragog a été élevé pa
 
 Une Ford Anglia sauvage les a sauvés. Aujourd’hui encore, Ron ne boit pas son thé si quelque chose marche au plafond.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel animal passe pour le plus dangereux du monde ? Beaucoup de spécialistes citent le Nundu, un léopard d’Afrique de l’Est de taille gigantesque. Il se déplace sans bruit, répand des maladies par son haleine et n’a jamais été vaincu par moins de cent sorciers à la fois.
 
 ## Moremplis : XXXXX

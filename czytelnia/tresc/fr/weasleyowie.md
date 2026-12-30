@@ -22,7 +22,7 @@ Dans la cuisine est accrochée une horloge à neuf aiguilles, une par personne. 
 
 **Ginny.** La plus jeune et la seule fille. Championne du maléfice de Chauve-Furie. Elle a ensuite joué au Quidditch en professionnelle chez les Harpies de Holyhead, une équipe entièrement féminine. Elle avait six frères aînés, et c’étaient eux qui avaient peur d’elle.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Qu’est-ce que Sirius Black a appris par le journal ? « La Gazette » a publié une photo des Weasley en Égypte, où ils étaient partis grâce au gros lot d’une loterie. Sur l’épaule de Ron, il y avait un rat à qui il manquait un doigt. C’est ainsi qu’a commencé le troisième tome.
 
 ## Développement des produits

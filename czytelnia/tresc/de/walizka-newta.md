@@ -8,7 +8,7 @@ Zollkontrolle, New York, 1926. Mr Scamander hat einen braunen Koffer mit einem V
 
 **Der Bowtruckle.** Ein grünes Zweiglein mit Augen und langen Fingern. In der Natur bewacht er Bäume, aus denen man Zauberstäbe machen kann. Pickett ist Newts Tasche lieber, und Trennungen fallen ihm schwer. Er kann Schlösser öffnen. Einmal hätte Newt ihn beinahe gegen eine Information eingetauscht, und der Kleine sprach mehrere Szenen lang nicht mit ihm.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Woraus sind Tarnumhänge? Aus dem Haar des Demiguise. Das ist ein sanftes, silbernes Äffchen, das verschwinden und die nächste Zukunft vorhersehen kann. Wenn du es fangen willst, musst du etwas tun, was du selbst nicht von dir erwartest.
 
 ## Größe nach Bedarf

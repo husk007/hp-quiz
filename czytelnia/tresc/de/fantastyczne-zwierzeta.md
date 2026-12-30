@@ -8,7 +8,7 @@ Jacob ist ein No-Maj. So nennt man in Amerika die Muggel. Veteran, Arbeiter in e
 
 Queenies Schwester Tina arbeitete als Aurorin beim MACUSA, dem amerikanischen Gegenstück zum Ministerium. Sie versucht, Newt zu verhaften. Später heiratet sie ihn. Jede Beziehung fängt anders an.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Der einzige Oscar für Filme aus der Welt von Harry Potter. Wofür? Für die Kostüme in „Phantastische Tierwesen“. Colleen Atwood bekam ihn. Die acht Filme mit Harry gewannen keinen.
 
 ## Zweiter Film: Paris

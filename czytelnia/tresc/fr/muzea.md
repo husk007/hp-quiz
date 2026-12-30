@@ -10,7 +10,7 @@ Au bout du parcours se trouve la maquette de Poudlard. Autour d’elle, la lumi�
 
 Deux conseils pratiques. Réserve ton billet à l’avance, car on n’en vend pas à l’entrée. Et réserve du temps : une visite dure en moyenne trois heures et demie, sans compter la boutique. Il faut compter la boutique.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Où se trouvent les autres studios de ce genre ? À Tokyo, depuis 2023, à la place de l’ancien parc d’attractions Toshimaen. Les troisièmes sont annoncés pour 2027 à Shanghai.
 
 ## La bibliothèque qui a exposé une pierre tombale

@@ -12,7 +12,7 @@ Nad stołami wiszą świece, a nad nimi sufit, który pokazuje niebo na zewnątr
 
 W tej samej książce jest też informacja, że w Hogwarcie nie można się teleportować. Hermiona powtarza to od siedmiu tomów. Nie działa tu również elektronika, w powietrzu jest za dużo magii. Telewizor zwariowałby po minucie. Rodzice zaczynają teraz pytać o wolne miejsca.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Co znaczy motto szkoły „Draco dormiens nunquam titillandus”? Nigdy nie łaskocz śpiącego smoka. Inne szkoły mają na sztandarze wiedzę i honor. Ta ma wskazówkę, która naprawdę może się przydać.
 
 ## Drzwi, drzwi, drzwi

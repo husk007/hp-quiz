@@ -10,7 +10,7 @@ They picked **Chris Columbus**, the man behind “Home Alone”. He knew how to 
 
 **Mike Newell** made “The Goblet of Fire” and was the first Brit in that chair. **David Yates** took over with “The Order of the Phoenix” and never gave it back. Four films, and then three more about Newt’s animals.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Was there ever a Pole behind the camera on one of the films? There was. “The Order of the Phoenix” was shot by Sławomir Idziak, the man of “Black Hawk Down” and “The Double Life of Véronique”.
 
 ## Eight little notes

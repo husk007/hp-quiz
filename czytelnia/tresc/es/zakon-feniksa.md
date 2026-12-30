@@ -16,7 +16,7 @@ De las fechas avisan unos galeones falsos que se calientan en el bolsillo. Hermi
 
 Harry vive también su primer beso, con Cho Chang, bajo el muérdago. Luego se lo describió a sus amigos con una sola palabra: «húmedo». Ella lloraba. Ron cree que no se pueden sentir tantas cosas a la vez, porque uno reventaría. Hermione le contesta que sus emociones caben en una cucharilla de té.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > La profecía sobre un niño nacido a finales de julio encajaba con dos chicos. El otro era Neville, nacido un día antes que Harry. Voldemort eligió él mismo, y el resto ya lo conocéis. Casi lo conocéis.
 
 ## La casa que grita

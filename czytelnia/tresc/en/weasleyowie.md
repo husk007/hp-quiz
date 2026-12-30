@@ -22,7 +22,7 @@ In the kitchen hangs a clock with nine hands, one for each person. Instead of ho
 
 **Ginny.** The youngest and the only daughter. Mistress of the Bat-Bogey Hex. She later played Quidditch professionally for the Holyhead Harpies, an all-women team. She had six older brothers, and they were the ones who were scared of her.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What did Sirius Black learn from the newspaper? The “Prophet” printed a photo of the Weasleys in Egypt, where they’d gone with their prize draw winnings. On Ron’s shoulder sat a rat with a missing toe. That’s how book three began.
 
 ## Product development

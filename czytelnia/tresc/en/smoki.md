@@ -12,7 +12,7 @@ Breeding dragons has been illegal since 1709. You’ll notice why when the baby 
 
 Get in touch with Charlie Weasley. He works with dragons in Romania and has friends who’ll come at night on broomsticks. You just have to carry the crate up to the castle’s highest tower. On your way down don’t forget the Invisibility Cloak. Harry and Hermione did.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > How many pure breeds of dragon are there? Ten. Anyone who can name four knows all the ones from the tournament. Anyone who can name ten is Charlie.
 
 ## An atlas for the living room

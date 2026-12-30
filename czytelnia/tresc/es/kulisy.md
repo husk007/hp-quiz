@@ -12,7 +12,7 @@ Harry gastó unos 160 pares de gafas y unas 60 varitas. Lo de las gafas lo enten
 
 Para la escena del sauce se destrozaron catorce Ford Anglia. El árbol era una máquina de verdad, con sistema hidráulico, y pegaba en serio. En algún lugar de Inglaterra vive un coleccionista de Ford antiguos que aún no puede ver la segunda película.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Por qué el Harry de las películas no tiene los ojos verdes? Porque las lentillas le irritaban los ojos a Radcliffe. La autora aceptó el azul, con tal de que se parecieran a los de su madre. Luego a la pequeña Lily la interpretó una niña de ojos marrones. Casi salió bien.
 
 ## La escala impresiona

@@ -12,7 +12,7 @@ Para los papeles principales se presentaron unos cuarenta mil niños. A Harry lo
 
 Daniel Radcliffe le escribió una carta a su sucesor. Le deseó que se lo pasara aún mejor que él. Poca gente en el mundo puede mandar una carta así y saber de qué habla.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué actor de las películas ha vuelto a su antiguo papel? Warwick Davis. Vuelve a ser el profesor Flitwick. Veinticinco años en el mismo puesto, algo nunca visto en estos tiempos.
 
 ## La sala de profesores después de la reforma

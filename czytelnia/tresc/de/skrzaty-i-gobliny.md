@@ -14,7 +14,7 @@ Hermine gründete einen Bund und ließ im Gemeinschaftsraum Mützen liegen, dami
 
 Sie hatte recht und hat niemanden gefragt. Das passiert den Besten. Die Zauberer haben die Elfen allerdings wirklich unterschätzt: Sie haben nicht einmal bemerkt, dass Elfen dort apparieren können, wo Menschen es nicht können. Auch Voldemort hat es nicht bemerkt, und es kostete ihn einen Horkrux.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie viele Elfen arbeiten in Hogwarts? Über hundert, mehr als irgendwo sonst im Land. Die Schüler dachten jahrelang, das Abendessen mache sich von allein. Diese Überzeugung soll sich auch in manchen Muggelhaushalten halten.
 
 ## Kobolde: eine andere Buchhaltung

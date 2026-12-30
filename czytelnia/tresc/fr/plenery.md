@@ -12,7 +12,7 @@ Le train passe sur le viaduc de Glenfinnan. Il a 21 arches et se dresse là depu
 
 Dans le premier film, la gare de Pré-au-Lard était jouée par Goathland, dans le Yorkshire. D’habitude, un train historique s’y arrête, et l’on peut acheter du thé sur le quai. Aucun Détraqueur n’a été signalé.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Où a été tourné le premier cours de vol ? Au château d’Alnwick. On y donne encore des cours de balai aux visiteurs. Personne ne s’est envolé pour l’instant, mais tout le monde repart content.
 
 ## Un château en pièces détachées

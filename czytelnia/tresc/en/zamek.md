@@ -12,7 +12,7 @@ Candles hang above the tables, and above them a ceiling that shows the sky outsi
 
 The same book also says that you can’t Apparate at Hogwarts. Hermione has been repeating that for seven volumes. Electronics don’t work here either, there’s too much magic in the air. A television would go mad within a minute. This is where parents start asking about vacancies.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What does the school motto “Draco dormiens nunquam titillandus” mean? Never tickle a sleeping dragon. Other schools have knowledge and honour on their banner. This one has advice that might really come in useful.
 
 ## Doors, doors, doors

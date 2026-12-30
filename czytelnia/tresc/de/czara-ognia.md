@@ -20,7 +20,7 @@ Man hat eine Stunde unter Wasser, um das zu finden, was man am meisten vermissen
 
 Hermine kam mit Viktor Krum. Bis er sie fragte, dauerte es lange, denn erst saß er tagelang in der Bibliothek und wusste nicht, wie er anfangen soll. Da bemerkte Ron, dass Hermine ein Mädchen ist. Er hatte dafür dreieinhalb Jahre gebraucht, was sie auf der Treppe recht laut kommentierte.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wer hat in diesem Band eigentlich das Finale der Weltmeisterschaft gewonnen? Irland. Krum fing den Schnatz für Bulgarien und verlor trotzdem. Zum Spiel kamen die Weasleys mithilfe eines alten Stiefels.
 
 ## Presse und Gewerkschaften

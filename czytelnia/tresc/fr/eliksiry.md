@@ -14,7 +14,7 @@ Slughorn l’a bien expliqué : l’amour ne se prépare pas dans un chaudron. O
 
 **Veritaserum.** Trois gouttes et tu dis la vérité. Rogue en a menacé Harry. Nous avons un équivalent : la tante qui demande à table à quand le mariage.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Qu’est-ce qu’un bézoard ? Une pierre tirée de l’estomac d’une chèvre, qui sauve de la plupart des poisons. Rogue a posé la question au premier cours, Harry ne savait pas. Cinq ans plus tard, il a enfoncé un bézoard dans la gorge de Ron et lui a sauvé la vie. Il est parfois utile d’écouter même les professeurs qu’on n’aime pas.
 
 ## La chance liquide

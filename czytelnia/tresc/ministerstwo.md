@@ -16,7 +16,7 @@ O każdej zmianie minister osobiście informuje premiera mugoli. Wychodzi mu z k
 
 Według „Przeklętego dziecka” ministrem zostaje w końcu Hermiona. Ktoś wreszcie przeczytał te wszystkie regulaminy.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jak brzmią trzy zasady teleportacji? Cel, wola, namysł. Uczniowie mieli własne wersje, które profesor McGonagall wolała nie słyszeć.
 
 ## Referat dziwnych rzeczy

@@ -12,7 +12,7 @@ Pociąg jedzie po wiadukcie Glenfinnan. Ma 21 łuków i stoi tam od ponad stu la
 
 W pierwszym filmie stację Hogsmeade zagrało Goathland w Yorkshire. Zwykle zatrzymuje się tam kolejka zabytkowa, a na peronie można kupić herbatę. Dementorów nie stwierdzono.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Gdzie nakręcono pierwszą lekcję latania? Na zamku Alnwick. Nadal prowadzą tam zajęcia z miotły dla zwiedzających. Nikt jeszcze nie odleciał, ale wszyscy wychodzą zadowoleni.
 
 ## Zamek z klocków

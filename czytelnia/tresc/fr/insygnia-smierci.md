@@ -18,7 +18,7 @@ Des mois de pluie, des champignons au dîner et un médaillon qui distille dans 
 
 Une biche argentée a montré le chemin de l’épée. À qui était-elle, Harry ne l’apprendra que lorsqu’il sera trop tard pour dire merci.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Que fait Harry de la Baguette de Sureau ? Dans le film, il la casse et la jette. Dans le livre, il s’en sert d’abord pour réparer sa vieille baguette, puis la rend au tombeau de Dumbledore. C’est plus raisonnable, mais moins beau sur grand écran.
 
 ## Un cambriolage avec des bons côtés

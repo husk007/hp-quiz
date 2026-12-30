@@ -12,7 +12,7 @@ In Polen erschien das Buch im Jahr 2000 bei Media Rodzina, einem Verlag aus Pose
 
 Wer so eine Reihe übersetzt, hat es schwer. Man schreibt über eine Sache aus dem ersten Band und weiß nicht, dass sie im sechsten entscheidend wird. Die Autorin verrät nichts, die Termine drängen, und unter dem Fenster warten Leser in Umhängen. Am Ende jedes Bandes erklärte Polkowski in einem kleinen Wörterbuch, woher was kommt. Viele Polen haben daraus mehr Englisch gelernt als in der Schule.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie heißt Voldemort in Frankreich mit zweitem Vornamen? Elvis. Aus Tom Elvis Jedusor wird „Je suis Voldemort“. Der gefährlichste schwarze Magier des Jahrhunderts trägt den Namen des Königs des Rock ’n’ Roll.
 
 ## Ausflug durch die Wörterbücher

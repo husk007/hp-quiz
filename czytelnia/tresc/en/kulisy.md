@@ -12,7 +12,7 @@ Harry got through about 160 pairs of glasses and some 60 wands. The glasses we u
 
 Fourteen Ford Anglias were wrecked for the willow scene. The tree was a real machine on hydraulics and it really hit. Somewhere in England lives a collector of old Fords who still can’t watch the second film.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Why doesn’t Harry have green eyes in the films? Because the lenses irritated Radcliffe’s eyes. The author agreed to blue, as long as they resembled his mother’s. Then the little Lily in the film was played by a girl with brown ones. So close.
 
 ## The scale is impressive

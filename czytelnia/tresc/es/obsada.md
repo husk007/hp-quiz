@@ -10,7 +10,7 @@ Se ofrece trabajo para diez años. Requisitos: once años, gafas bienvenidas, re
 
 Tom Felton probó suerte como Harry y como Ron. En la prueba preguntaron a los niños por su parte favorita del libro. No lo había leído, así que repitió lo que dijo el chico de al lado. El director lo caló enseguida y le dio a Draco.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuántos años tenía la actriz que interpretó a la adolescente Myrtle la Llorona? Shirley Henderson pasaba de los treinta y cinco. La alumna más mayor de Hogwarts, y la única a la que nadie le pidió el carné.
 
 ## El hombre que lo sabía

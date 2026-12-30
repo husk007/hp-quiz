@@ -14,7 +14,7 @@ Les Moldus ne voient pas les Détraqueurs, mais les sentent tout autant. Dudley 
 
 L’autrice a reconnu avoir décrit ainsi sa propre dépression. Pas la tristesse, mais l’absence de tout sentiment et la certitude que cela restera ainsi. C’est pour cela que c’est si juste. Et c’est pour cela que ce qui aide est important : de la lumière, un bon souvenir, quelqu’un à côté de soi et, pour commencer, un morceau de chocolat.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Demande qui, parmi les convives, verrait les Sombrals, et change aussitôt de sujet. Seuls ceux qui ont vu la mort les voient. Harry ne les a remarqués qu’après Cedric.
 
 ## Le Sombral : une réputation injuste

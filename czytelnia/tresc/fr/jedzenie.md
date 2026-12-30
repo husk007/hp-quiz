@@ -16,7 +16,7 @@
 
 Qui préfère un endroit avec une ambiance trouvera La Tête de Sanglier. On y a lavé les verres pour la dernière fois il y a longtemps. Derrière le bar se tient Abelforth Dumbledore, frère du directeur et ami des chèvres.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel est le dessert préféré de Harry ? La tarte à la mélasse. Plus tard, il en sentait l’odeur dans le philtre d’amour. Le chemin du cœur passait bel et bien par l’estomac.
 
 ## Cuisine maison

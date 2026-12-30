@@ -18,7 +18,7 @@ Un Rapeltout. Il devient rouge quand tu as oublié quelque chose. Il ne dit pas 
 
 Un Scrutoscope. Il prévient qu’une personne indigne de confiance est tout près. Harry l’a cru cassé, car il sifflait sans arrêt dans le dortoir, et l’a enveloppé dans une vieille chaussette de l’oncle Vernon. Dans ce même dortoir vivait le rat de Ron. Le Scrutoscope a eu raison toute l’année.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quelle forme doit avoir un Portoloin ? Aucune en particulier. Une botte, un journal, une coupe, un pneu. On choisit exprès des déchets, pour que les Moldus ne les ramassent pas. À partir d’aujourd’hui, vous regarderez autrement les bottes abandonnées.
 
 ## Objet 5 : bassine avec brume

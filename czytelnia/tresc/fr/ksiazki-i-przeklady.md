@@ -12,7 +12,7 @@ En Pologne, le livre est paru en 2000 chez Media Rodzina, un éditeur de Poznań
 
 Traduire une telle série n’est pas facile. On écrit une chose dans le premier tome sans savoir qu’elle sera capitale dans le sixième. L’autrice ne dit rien, les délais pressent, et sous la fenêtre attendent des lecteurs en cape. À la fin des tomes, Polkowski ajoutait un petit lexique qui expliquait d’où venait chaque chose. Beaucoup de Polonais y ont appris plus d’anglais qu’à l’école.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel est le deuxième prénom de Voldemort en France ? Elvis. Tom Elvis Jedusor donne « Je suis Voldemort ». Le mage noir le plus dangereux du siècle porte le prénom du roi du rock and roll.
 
 ## Une excursion dans les dictionnaires

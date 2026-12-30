@@ -10,7 +10,7 @@ Ten years of work on offer. Requirements: aged eleven, glasses welcome, good wit
 
 Tom Felton tried out for Harry and for Ron. At the audition the children were asked about their favourite bit of the book. He hadn’t read it, so he repeated what the boy next to him had said. The director saw right through him and cast him as Draco.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > How old was the actress who played teenage Moaning Myrtle? Shirley Henderson was over thirty-five. The oldest pupil at Hogwarts, and the only one nobody asked for ID.
 
 ## The man who knew

@@ -24,7 +24,7 @@ Bilius stammt von einem Onkel, der angeblich den Grimm sah und am nächsten Tag 
 
 Ron ist der Sechste von sieben und bekommt alles gebraucht. Den Zauberstab hat er von Charlie, die Ratte von Percy und die Komplexe vom ganzen Rest. Trotzdem steigt er aufs Schachbrett und lässt sich schlagen, weil es sein muss. Im sechsten Jahr hütet er die Tore von Gryffindor, und Slytherin singt ein Lied über ihn. Am Ende der Saison singt es Gryffindor.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie heißt Hermine mit zweitem Namen? Jean. Das wissen wir aus Dumbledores Testament. Früher sagte die Autorin Jane, aber Jane ist auch der zweite Name von Dolores Umbridge.
 
 ## Hermine Jean Granger

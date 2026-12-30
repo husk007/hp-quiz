@@ -8,7 +8,7 @@ Customs check, New York, 1926. Mr Scamander has a brown suitcase with a catch th
 
 **The Bowtruckle.** A green twig with eyes and long fingers. In the wild it guards trees suitable for wands. Pickett prefers Newt’s pocket and has separation issues. He can pick locks. Newt once almost handed him over in exchange for information, and the little one didn’t speak to him for several scenes.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What are Invisibility Cloaks made of? The hair of a Demiguise. It’s a gentle, silvery ape that can vanish and foresee the immediate future. If you want to catch one, you have to do something you don’t expect of yourself.
 
 ## Size as required

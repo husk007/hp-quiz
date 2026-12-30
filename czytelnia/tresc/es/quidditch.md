@@ -12,7 +12,7 @@ El lector atento preguntará en este punto para qué sirve entonces el resto del
 
 Final del Mundial de 1994. Bulgaria pierde contra Irlanda por 160 puntos. Viktor Krum ve la snitch, la atrapa y termina el partido. Resultado: 170 a 160 para Irlanda. Krum tenía la snitch en la mano, sangre en la cara y una final perdida. Decidió que era mejor acabar a su manera que esperar a que empeorara. Fred y George habían apostado justo por ese resultado. Les pagaron con un oro que por la mañana había desaparecido.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Hay algo polaco en el quidditch? Lo hay. El picado engañoso de Krum se llama Amago de Wronski, por Józef Wroński, de los Goblins de Grodzisk. Los aficionados de Grodzisk deberían contarlo más a menudo.
 
 ## Historia: del pájaro a la pelota

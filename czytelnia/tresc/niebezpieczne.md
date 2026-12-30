@@ -12,7 +12,7 @@ Pająk wielkości konia, umie mówić. Aragoga wychował Hagrid jeszcze jako ucz
 
 Uratował ich dziki ford anglia. Ron do tej pory nie pije herbaty, jeśli coś chodzi po suficie.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jakie zwierzę uchodzi za najgroźniejsze na świecie? Wielu specjalistów wskazuje nundu, wschodnioafrykańskiego lamparta gigantycznych rozmiarów. Porusza się bez szelestu, oddechem roznosi zarazę i nigdy nie pokonało go mniej niż stu czarodziejów naraz.
 
 ## Śmierciotula: XXXXX

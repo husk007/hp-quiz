@@ -16,7 +16,7 @@ The minister informs the Muggle prime minister of every change in person. He ste
 
 According to “The Cursed Child”, Hermione becomes minister in the end. Finally somebody has read all those regulations.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What are the three rules of Apparition? Destination, Determination, Deliberation. The pupils had their own versions, which Professor McGonagall preferred not to hear.
 
 ## The office for odd things

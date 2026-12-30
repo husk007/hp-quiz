@@ -16,7 +16,7 @@ Die Termine melden falsche Galleonen, die in der Tasche heiß werden. Hermine er
 
 Harry erlebt auch seinen ersten Kuss, mit Cho Chang, unter dem Mistelzweig. Seinen Freunden beschrieb er ihn danach mit einem Wort: „feucht“. Sie weinte. Ron meint, so viel auf einmal könne niemand fühlen, der würde ja explodieren. Hermine antwortet, seine Gefühlswelt passe auf einen Teelöffel.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Die Prophezeiung über ein Kind, das Ende Juli geboren wird, passte auf zwei Jungen. Der andere war Neville, einen Tag vor Harry geboren. Voldemort wählte selbst, und den Rest kennt ihr. Fast.
 
 ## Das Haus, das schreit

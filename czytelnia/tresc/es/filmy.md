@@ -10,7 +10,7 @@ Se eligió a **Chris Columbus**, el de «Solo en casa». Sabía trabajar con ni�
 
 **Mike Newell** rodó «El cáliz de fuego» y fue el primer británico en esa silla. **David Yates** tomó el relevo con «La Orden del Fénix» y ya no lo soltó. Cuatro películas, y después otras tres sobre los animales de Newt.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Hubo algún polaco detrás de la cámara en alguna de las películas? Lo hubo. «La Orden del Fénix» la fotografió Sławomir Idziak, el de «Black Hawk derribado» y «La doble vida de Verónica».
 
 ## Ocho notitas

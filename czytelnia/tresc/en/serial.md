@@ -12,7 +12,7 @@ About forty thousand children applied for the leading roles. Harry is played by 
 
 Daniel Radcliffe wrote his successor a letter. He wished him an even better time than he’d had himself. Few people in the world can send a letter like that and know what they’re writing about.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Which actor from the films came back to his old role? Warwick Davis. He’s Professor Flitwick again. Twenty-five years in one job, unheard of these days.
 
 ## The staffroom after refurbishment

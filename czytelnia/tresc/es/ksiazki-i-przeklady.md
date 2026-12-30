@@ -12,7 +12,7 @@ En Polonia el libro salió en el año 2000, en Media Rodzina, una editorial de P
 
 El traductor de una serie así lo tiene difícil. Escribe sobre algo del primer libro sin saber que en el sexto resultará clave. La autora no suelta prenda, los plazos aprietan y bajo la ventana esperan lectores con capa. Al final de cada tomo Polkowski añadía un glosario y explicaba de dónde venía cada cosa. Muchos polacos aprendieron con él más inglés que en el colegio.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuál es el segundo nombre de Voldemort en Francia? Elvis. Con Tom Elvis Jedusor se forma «Je suis Voldemort». El mago tenebroso más peligroso del siglo lleva el nombre del rey del rock and roll.
 
 ## Una excursión por los diccionarios

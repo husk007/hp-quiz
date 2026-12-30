@@ -12,7 +12,7 @@ Au-dessus des tables flottent des bougies et, au-dessus d’elles, un plafond qu
 
 Ce même livre précise aussi qu’on ne peut pas transplaner à Poudlard. Hermione le répète depuis sept tomes. L’électronique n’y marche pas non plus, il y a trop de magie dans l’air. Un téléviseur deviendrait fou au bout d’une minute. C’est ici que les parents demandent s’il reste des places.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Que signifie la devise de l’école, « Draco dormiens nunquam titillandus » ? Ne chatouillez jamais un dragon qui dort. D’autres écoles ont sur leur bannière le savoir et l’honneur. Celle-ci a un conseil qui peut vraiment servir.
 
 ## Des portes, des portes, des portes

@@ -14,7 +14,7 @@ Muggles can’t see Dementors but feel them just the same. Dudley said later tha
 
 The author admitted that this was how she described her own depression. Not sadness, but the lack of any feeling at all and the certainty that it’ll stay that way. That’s why it works so well. And that’s why it matters what helps: light, a good memory, somebody beside you and a bit of chocolate to begin with.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Ask who here would be able to see Thestrals, and change the subject at once. Only those who’ve seen death can see them. Harry noticed them only after Cedric.
 
 ## Thestral: an undeserved reputation

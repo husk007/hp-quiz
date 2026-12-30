@@ -8,7 +8,7 @@ Jacob jest niemagiem. Tak w Ameryce mówi się na mugoli. Weteran, robotnik z fa
 
 Siostra Queenie, Tina, pracowała jako aurorka w MACUSA, amerykańskim odpowiedniku Ministerstwa. Próbuje Newta aresztować. Potem za niego wychodzi. Każdy związek zaczyna się inaczej.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jedyny Oscar dla filmów ze świata Harry’ego Pottera. Za co? Za kostiumy do „Fantastycznych zwierząt”. Dostała go Colleen Atwood. Osiem filmów z Harrym nie zdobyło żadnego.
 
 ## Drugi film: Paryż

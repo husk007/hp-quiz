@@ -10,7 +10,7 @@ Wybrano **Chrisa Columbusa**, twórcę „Kevina samego w domu”. Umiał pracow
 
 **Mike Newell** nakręcił „Czarę Ognia” i był pierwszym Brytyjczykiem na tym krześle. **David Yates** przejął „Zakon Feniksa” i już nie oddał. Cztery filmy, a potem trzy kolejne o zwierzętach Newta.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czy w którymś z filmów za kamerą stał Polak? Stał. „Zakon Feniksa” sfotografował Sławomir Idziak, ten od „Helikoptera w ogniu” i „Podwójnego życia Weroniki”.
 
 ## Osiem nutek

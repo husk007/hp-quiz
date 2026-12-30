@@ -10,7 +10,7 @@ Man wählte **Chris Columbus**, den Macher von „Kevin allein zu Haus“. Er ko
 
 **Mike Newell** drehte „Der Feuerkelch“ und war der erste Brite auf diesem Stuhl. **David Yates** übernahm mit „Der Orden des Phönix“ und gab ihn nicht mehr her. Vier Filme und danach noch drei über Newts Tiere.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Stand bei einem der Filme ein Pole hinter der Kamera? Ja. „Der Orden des Phönix“ wurde von Sławomir Idziak fotografiert, dem Mann von „Black Hawk Down“ und „Die zwei Leben der Veronika“.
 
 ## Acht kleine Noten

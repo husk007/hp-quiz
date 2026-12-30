@@ -12,7 +12,7 @@ Manche Türen gehen auf, wenn man höflich bittet. Andere sind eine Wand, die so
 
 Im selben Buch steht auch, dass man in Hogwarts nicht apparieren kann. Das wiederholt Hermine seit sieben Bänden. Auch Elektronik funktioniert hier nicht, es ist zu viel Magie in der Luft. Ein Fernseher würde nach einer Minute verrückt werden. An dieser Stelle fragen Eltern nach freien Plätzen.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Was bedeutet das Schulmotto „Draco dormiens nunquam titillandus“? Kitzle nie einen schlafenden Drachen. Andere Schulen haben Wissen und Ehre auf der Fahne. Diese hat einen Hinweis, den man wirklich brauchen kann.
 
 ## Türen, Türen, Türen

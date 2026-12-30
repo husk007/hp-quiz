@@ -12,7 +12,7 @@ Rowling przygotowała siedem ręcznie pisanych egzemplarzy. Sześć rozdała oso
 
 „Fantastyczne zwierzęta i jak je znaleźć” to podręcznik Newta Skamandera. „Quidditch przez wieki” podpisał Kennilworthy Whisp. Obie ukazały się w 2001 roku, a zyski poszły na cele dobroczynne. Na marginesach pierwszej z nich Harry i Ron zostawili notatki, w tym jedną o akromantuli. Nie jest pochlebna.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Ile jest na świecie szkół magii? Większość wymieni trzy. Jest ich jedenaście. W japońskiej Mahoutokoro szaty zmieniają kolor wraz z postępami, a brazylijska Castelobruxo stoi w lesie deszczowym i słynie z zielarstwa.
 
 ## Rok w szkole bez Harry’ego

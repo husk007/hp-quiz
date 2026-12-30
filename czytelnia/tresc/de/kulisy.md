@@ -12,7 +12,7 @@ Harry verbrauchte etwa 160 Brillen und rund 60 Zauberstäbe. Die Brillen versteh
 
 Für die Szene mit der Weide wurden vierzehn Ford Anglia zerstört. Der Baum war eine echte Maschine mit Hydraulik und schlug wirklich zu. Irgendwo in England lebt ein Sammler alter Fords, der den zweiten Teil bis heute nicht ansehen kann.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Warum hat Harry im Film keine grünen Augen? Weil die Linsen Radcliffes Augen reizten. Die Autorin war mit Blau einverstanden, solange sie denen der Mutter ähneln. Dann spielte im Film ein Mädchen mit braunen Augen die kleine Lily. Fast hätte es geklappt.
 
 ## Die Größe macht Eindruck

@@ -16,7 +16,7 @@ Each correction breaks something else. Once Ron and Hermione’s marriage disapp
 
 They’re helped by Delphi, a girl with blue tips to her hair. It turns out she’s the daughter of Voldemort and Bellatrix. Fans read that sentence several times over, and some are still reading it.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Which harmless character from the books turns out to be terrifying here? The lady with the sweet trolley. She makes sure nobody gets off the train before Hogwarts, and she throws exploding pasties. She’s worked there since the 1830s, and she’s had enough.
 
 ## The grown-ups

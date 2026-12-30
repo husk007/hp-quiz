@@ -18,7 +18,7 @@ Monate voller Regen, Pilze zum Mittagessen und ein Medaillon, das einem die schl
 
 Den Weg zum Schwert zeigte eine silberne Hirschkuh. Wessen, erfährt Harry erst, wenn es für ein Dankeschön zu spät ist.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Was macht Harry mit dem Elderstab? Im Film zerbricht er ihn und wirft ihn weg. Im Buch repariert er damit erst seinen alten Zauberstab und bringt ihn dann in Dumbledores Grab zurück. Vernünftiger, sieht nur auf der großen Leinwand schlechter aus.
 
 ## Ein Einbruch mit Extras

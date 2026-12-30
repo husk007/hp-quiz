@@ -12,7 +12,7 @@ W gabinecie dyrektora Harry ogląda wspomnienia o Voldemorcie. Merope Gaunt, bie
 
 Za to dobrze liczył. Uznał, że siedem to najbardziej magiczna liczba, i postanowił podzielić na tyle duszę: sześć horkruksów, a siódma część w nim. Jeden z nich, pierścień Marvola, Dumbledore już zniszczył. Zapłacił za to czarną, martwą dłonią.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Skąd nazwa Książę Półkrwi? Matka Snape’a nazywała się z domu Prince, czyli książę, a ojciec był mugolem. Nastolatek wymyślił sobie pseudonim i zapisał go w zeszycie. Kto nie robił tego samego, niech pierwszy rzuci piórnikiem.
 
 ## Tymczasem wśród żywych

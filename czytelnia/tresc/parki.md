@@ -14,7 +14,7 @@ Na dachu Banku Gringotta siedzi smok i co kilkanaście minut zieje prawdziwym og
 
 Oba parki łączy Ekspres Hogwart. Widok za oknem jest inny w jedną i w drugą stronę, więc trzeba przejechać się dwa razy. Potrzebny jest też bilet do obu parków. Czarodzieje może nie znają się na elektronice, ale na sprzedaży owszem.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Która kolejka w Orlando jest najbardziej oblegana przez fanów? Motocykl Hagrida. Siada się na siodełku albo w przyczepie, Hagrid gada z głośnika, po drodze czeka Puszek, a potem jest fragment, w którym jedzie się do tyłu. Hagrid twierdzi, że tak miało być.
 
 ## Ruszające się ławki

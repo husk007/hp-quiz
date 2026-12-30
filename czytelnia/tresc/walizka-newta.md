@@ -8,7 +8,7 @@ Kontrola celna, Nowy Jork, 1926 rok. Pan Skamander ma brązową walizkę z klamr
 
 **Nieśmiałek.** Zielony patyczek z oczami i długimi palcami. W naturze pilnuje drzew nadających się na różdżki. Pickett woli kieszeń Newta i ma problem z rozstaniami. Potrafi otwierać zamki. Newt raz omal nie oddał go w zamian za informację i mały nie odzywał się do niego przez kilka scen.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Z czego są peleryny niewidki? Z włosów demimoza. To łagodna, srebrna małpka, która umie znikać i przewidywać najbliższą przyszłość. Jeżeli chcesz ją złapać, musisz zrobić coś, czego sam się po sobie nie spodziewasz.
 
 ## Rozmiar według potrzeb

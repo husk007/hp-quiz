@@ -12,7 +12,7 @@ Hodowla smoków jest nielegalna od 1709 roku. Zauważysz to, kiedy maluch w tydz
 
 Zadzwoń po Charliego Weasleya. Pracuje przy smokach w Rumunii i ma kolegów, którzy przylecą nocą na miotłach. Trzeba tylko wnieść skrzynię na najwyższą wieżę zamku. Schodząc, nie zapomnij peleryny niewidki. Harry i Hermiona zapomnieli.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Ile jest czystych ras smoków? Dziesięć. Kto wymieni cztery, zna wszystkie z turnieju. Kto wymieni dziesięć, jest Charliem.
 
 ## Atlas do salonu

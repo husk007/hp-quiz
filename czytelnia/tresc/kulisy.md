@@ -12,7 +12,7 @@ Harry zużył około 160 par okularów i jakieś 60 różdżek. Okulary rozumiem
 
 Do sceny z wierzbą zniszczono czternaście fordów anglia. Drzewo było prawdziwą maszyną na siłownikach i biło naprawdę. Gdzieś w Anglii żyje kolekcjoner starych fordów, który do dziś nie może oglądać drugiej części.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Dlaczego filmowy Harry nie ma zielonych oczu? Bo soczewki drażniły Radcliffe’owi oczy. Autorka zgodziła się na niebieskie, byle przypominały oczy matki. Potem w filmie małą Lily zagrała dziewczynka o brązowych. Prawie wyszło.
 
 ## Skala robi wrażenie

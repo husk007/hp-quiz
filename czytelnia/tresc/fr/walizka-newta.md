@@ -8,7 +8,7 @@ Contrôle de douane, New York, 1926. Mr Dragonneau a une valise marron dont le f
 
 **Le Botruc.** Une brindille verte avec des yeux et de longs doigts. Dans la nature, il garde les arbres dont on fait les baguettes. Pickett préfère la poche de Norbert et vit mal les séparations. Il sait ouvrir les serrures. Norbert a failli un jour l’échanger contre un renseignement, et le petit ne lui a plus parlé pendant plusieurs scènes.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > En quoi sont faites les capes d’invisibilité ? En poils de Demiguise. C’est un petit singe argenté et doux, qui sait disparaître et prévoir l’avenir immédiat. Si tu veux l’attraper, tu dois faire quelque chose que tu n’attends pas de toi-même.
 
 ## La taille selon les besoins

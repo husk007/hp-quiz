@@ -14,7 +14,7 @@ On the roof of Gringotts bank sits a dragon that breathes real fire every ten mi
 
 The two parks are linked by the Hogwarts Express. The view from the window is different in each direction, so you have to ride it twice. You also need a ticket for both parks. Wizards may not understand electronics, but they certainly understand sales.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Which ride in Orlando is most besieged by fans? Hagrid’s motorbike. You sit on the saddle or in the sidecar, Hagrid talks from a loudspeaker, Fluffy is waiting on the way, and then there’s a stretch that you ride backwards. Hagrid claims it was meant to be like that.
 
 ## Moving benches

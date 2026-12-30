@@ -16,7 +16,7 @@ Bienvenue au ministère de la Magie. Veuillez composer le 62442 dans la cabine t
 
 D’après « L’Enfant maudit », c’est Hermione qui finit ministre. Quelqu’un a enfin lu tous ces règlements.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quelles sont les trois règles du transplanage ? Destination, détermination, décision. Les élèves avaient leurs propres versions, que le professeur McGonagall préférait ne pas entendre.
 
 ## Le service des choses bizarres

@@ -18,7 +18,7 @@ Months of rain, mushrooms for dinner and a locket that drips the worst thoughts 
 
 The way to the sword was shown by a silver doe. Whose, Harry will only learn when it’s too late to say thank you.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What does Harry do with the Elder Wand? In the film he snaps it and throws it away. In the book he first uses it to mend his own old wand and then returns it to Dumbledore’s tomb. More sensible, but it doesn’t look as good on a big screen.
 
 ## A break-in with extras

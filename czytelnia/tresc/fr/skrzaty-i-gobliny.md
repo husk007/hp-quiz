@@ -14,7 +14,7 @@ Hermione a fondé une association et s’est mise à laisser des bonnets dans la
 
 Elle avait raison et n’avait demandé l’avis de personne. Cela arrive aux meilleurs. Mais il est vrai que les sorciers sous-estimaient les elfes : ils n’avaient même pas remarqué qu’ils savent transplaner là où un humain ne le peut pas. Voldemort non plus ne l’a pas remarqué, et cela lui a coûté un Horcruxe.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Combien d’elfes travaillent à Poudlard ? Plus de cent, plus que partout ailleurs dans le pays. Pendant des années, les élèves ont cru que le dîner se faisait tout seul. Cette croyance subsisterait aussi dans certaines maisons de Moldus.
 
 ## Les gobelins : une autre comptabilité

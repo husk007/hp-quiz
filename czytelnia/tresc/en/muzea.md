@@ -10,7 +10,7 @@ At the end of the route stands the model of Hogwarts. The light around it change
 
 Two practical tips. Book your ticket in advance, because you can’t buy one at the door. And set time aside: the average visit takes about three and a half hours, not counting the shop. You should count the shop.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Where’s the other studio like this? In Tokyo, since 2023, on the site of the old Toshimaen amusement park. A third has been announced for 2027 in Shanghai.
 
 ## The library that exhibited a tombstone

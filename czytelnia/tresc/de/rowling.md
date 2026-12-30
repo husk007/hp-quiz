@@ -14,7 +14,7 @@ Sie studierte Französisch und Altphilologie in Exeter, daher all die lateinisch
 
 Nach Großbritannien kam sie mit einer winzigen Tochter, ohne Arbeit und mit einem Koffer voller Notizen zurück. Sie zog nach Edinburgh. Geschrieben hat sie in Cafés, wenn das Kind im Wagen einschlief. Der Legende nach tat sie das, weil sie keine Heizung hatte. Die Autorin lachte darüber: Ins Café geht man wegen des Kaffees, den man nicht selbst kochen muss.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wofür steht das K in J.K. Rowling? Für Kathleen, nach der Großmutter. Einen zweiten Vornamen hatte sie nicht, aber der Verlag wollte zwei Initialen, damit die Jungs nicht merken, dass eine Frau das Buch geschrieben hat.
 
 ## Zwölfmal nein

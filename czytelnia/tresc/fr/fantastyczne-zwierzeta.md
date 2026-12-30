@@ -8,7 +8,7 @@ Jacob est un Non-Maj’. C’est ainsi qu’on appelle les Moldus en Amérique. 
 
 La sœur de Queenie, Tina, travaillait comme Auror au MACUSA, l’équivalent américain du ministère. Elle essaie d’arrêter Norbert. Plus tard, elle l’épouse. Chaque couple commence à sa façon.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Le seul Oscar des films du monde de Harry Potter. Pour quoi ? Pour les costumes des « Animaux fantastiques ». C’est Colleen Atwood qui l’a reçu. Les huit films avec Harry n’en ont gagné aucun.
 
 ## Deuxième film : Paris

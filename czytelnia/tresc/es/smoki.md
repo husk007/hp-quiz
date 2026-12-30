@@ -12,7 +12,7 @@ Criar dragones es ilegal desde 1709. Lo entenderás cuando la cría triplique su
 
 Avisa a Charlie Weasley. Trabaja con dragones en Rumanía y tiene amigos que vendrán de noche en escoba. Solo hay que subir la caja a la torre más alta del castillo. Al bajar, no te olvides la capa invisible. Harry y Hermione se la olvidaron.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuántas razas puras de dragones hay? Diez. Quien nombre cuatro conoce todas las del torneo. Quien nombre diez es Charlie.
 
 ## Un atlas para el salón

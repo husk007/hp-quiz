@@ -20,7 +20,7 @@ En las películas la interpretaron sobre todo machos, porque son más blancos y 
 
 **Los gatos de la señora Figg.** Son muchos. La vecina de los Dursley le enseñaba sus fotos a Harry, y él lo consideraba un castigo. Resultó que lo vigilaba a petición de Dumbledore, y los gatos con ella.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué animal de esta historia no era un animal? Scabbers. Vivió doce años con los Weasley, primero con Percy y luego con Ron. Una rata corriente vive tres. Nadie echó cuentas.
 
 ## Sección de los demás

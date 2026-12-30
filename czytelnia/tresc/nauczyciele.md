@@ -18,7 +18,7 @@ Prof. Trelawney co roku ogłasza śmierć jednego z uczniów. Dotychczas żaden 
 
 Należy zaznaczyć, że dwie przepowiednie Trelawney były prawdziwe i obie zmieniły losy świata. Profesor żadnej z nich nie pamięta. Zastępował ją centaur Firenzo, którego lekcje odbywały się w sali zmienionej w las, na trawie. Jego wykład można streścić tak: gwiazdy wiedzą, ale nie powiedzą.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Zapytaj o pełne nazwisko dyrektora. Albus Percival Wulfric Brian Dumbledore. Wszyscy dochodzą do Wulfrica i nikt nie spodziewa się Briana.
 
 ## Punkt trzeci: wakat

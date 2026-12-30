@@ -14,7 +14,7 @@ Slughorn hat es deutlich erklärt: Liebe lässt sich nicht brauen. Heraus kommt 
 
 **Veritaserum.** Drei Tropfen, und du sagst die Wahrheit. Snape drohte Harry damit. Unser Gegenstück ist die Tante, die beim Essen fragt, wann denn geheiratet wird.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Was ist ein Bezoar? Ein Stein aus dem Magen einer Ziege, der vor den meisten Giften rettet. Snape fragte danach in der ersten Stunde, Harry wusste es nicht. Fünf Jahre später stopfte er Ron einen Bezoar in den Hals und rettete ihm das Leben. Manchmal lohnt es sich, sogar unbeliebten Lehrern zuzuhören.
 
 ## Flüssiges Glück

@@ -12,7 +12,7 @@ In Poland the book came out in 2000, from Media Rodzina, a publisher in Poznań.
 
 A translator of a series like this has a hard time. They write about something in book one without knowing that in book six it’ll turn out to be crucial. The author won’t tell, the deadlines press and readers in cloaks are waiting under the window. At the end of each volume Polkowski added a glossary explaining where everything came from. Many Poles learned more English from it than at school.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What’s Voldemort’s middle name in France? Elvis. Tom Elvis Jedusor rearranges into “Je suis Voldemort”. The most dangerous dark wizard of the century is named after the king of rock and roll.
 
 ## A tour of the dictionaries

@@ -14,7 +14,7 @@ En el tejado del banco Gringotts hay un dragón que cada diez minutos o así ech
 
 Los dos parques los une el expreso de Hogwarts. El paisaje de la ventanilla es distinto a la ida y a la vuelta, así que hay que subirse dos veces. También hace falta una entrada para los dos parques. Puede que los magos no entiendan de electrónica, pero de ventas, desde luego que sí.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué atracción de Orlando es la más asediada por los fans? La moto de Hagrid. Te sientas en el sillín o en el sidecar, Hagrid habla por un altavoz, por el camino espera Fluffy, y luego hay un tramo en el que se va marcha atrás. Hagrid asegura que tenía que ser así.
 
 ## Bancos que se mueven

@@ -12,7 +12,7 @@ Der Zug fährt über das Glenfinnan-Viadukt. Es hat 21 Bögen und steht dort sei
 
 Im ersten Film spielte Goathland in Yorkshire den Bahnhof Hogsmeade. Normalerweise hält dort eine Museumsbahn, und auf dem Bahnsteig kann man Tee kaufen. Dementoren wurden nicht festgestellt.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wo wurde die erste Flugstunde gedreht? Auf Schloss Alnwick. Dort gibt es für Besucher immer noch Besenunterricht. Weggeflogen ist noch niemand, aber alle gehen zufrieden.
 
 ## Ein Schloss zum Zusammensetzen

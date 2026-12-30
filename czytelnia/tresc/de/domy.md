@@ -14,7 +14,7 @@ Löwe, Scharlachrot, Gold, ein Turm und das Porträt der Fetten Dame. Im Stunden
 
 Ein Dachs. Ein Tier, das meistens schläft, aber wenn man es reizt, verjagt es sogar einen Bären. Die Hufflepuffs haben ihren Gemeinschaftsraum gleich neben der Küche, gemütlich und warm, und sie erzählen es niemandem, denn sie sind nett, nicht naiv. Ihr Geist, der Fette Mönch, findet, dass jeder eine zweite Chance verdient. Sie schenkten der Schule Cedric Diggory und brachten von allen Häusern die wenigsten schwarzen Magier hervor.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welches Tier hat Ravenclaw im Wappen? Der halbe Tisch wird rufen: ein Rabe, denn so ist es in den Filmen. In den Büchern ist es ein Adler. Die Wetteinsätze kann man in Ruhe einsammeln.
 
 ## Ravenclaw: kein Passwort, dafür ein Rätsel

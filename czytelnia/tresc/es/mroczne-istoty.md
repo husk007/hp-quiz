@@ -14,7 +14,7 @@ Los muggles no ven a los dementores, pero los sienten igual. Dudley dijo despué
 
 La autora reconoció que así describió su propia depresión. No la tristeza, sino la falta de cualquier sentimiento y la certeza de que siempre será así. Por eso funciona tan bien. Y por eso importa lo que ayuda: la luz, un buen recuerdo, alguien al lado y un trozo de chocolate para empezar.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > Pregunta quién de los presentes vería thestrals y cambia de tema enseguida. Solo los ven quienes han visto la muerte. Harry no los vio hasta después de lo de Cedric.
 
 ## Thestral: una fama injusta

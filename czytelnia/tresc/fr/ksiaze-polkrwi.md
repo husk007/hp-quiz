@@ -12,7 +12,7 @@ Dans le bureau du directeur, Harry regarde des souvenirs sur Voldemort. Merope G
 
 En revanche, il comptait bien. Il a jugé que sept était le nombre le plus magique et a décidé de diviser son âme en autant de parts : six Horcruxes, et la septième part en lui. L’un d’eux, la bague d’Elvis Gaunt, Dumbledore l’avait déjà détruit. Il l’a payé d’une main noire et morte.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > D’où vient le nom de Prince de Sang-Mêlé ? La mère de Rogue s’appelait Prince de son nom de jeune fille, et son père était un Moldu. Un adolescent s’est inventé un surnom et l’a écrit dans son cahier. Que celui qui n’a jamais fait pareil jette la première trousse.
 
 ## Pendant ce temps, chez les vivants

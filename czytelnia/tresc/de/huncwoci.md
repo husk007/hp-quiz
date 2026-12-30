@@ -16,7 +16,7 @@ Ein Werwolf fällt Menschen an, aber Tiere lässt er in Ruhe. Die drei Freunde z
 
 Jeden Monat gingen sie durch den Tunnel unter der Peitschenden Weide zur Heulenden Hütte. Die Leute in Hogsmeade hörten das Heulen und beschlossen, dass es im Haus spukt. Dumbledore widersprach nicht. Ein Gerücht ist billiger als ein Zaun.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > War James Potter Vertrauensschüler? Nein, das war Lupin, auch wenn er niemanden im Griff hatte. James wurde dafür Schulsprecher. Niemand konnte es glauben, am wenigsten James selbst.
 
 ## Der Fünfte

@@ -12,7 +12,7 @@ El tren pasa por el viaducto de Glenfinnan. Tiene 21 arcos y lleva allí más de
 
 En la primera película, la estación de Hogsmeade fue Goathland, en Yorkshire. Normalmente para allí un tren histórico, y en el andén se puede comprar té. No se han detectado dementores.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Dónde se rodó la primera clase de vuelo? En el castillo de Alnwick. Todavía dan allí clases de escoba para visitantes. Nadie se ha ido volando aún, pero todos salen contentos.
 
 ## Un castillo por piezas

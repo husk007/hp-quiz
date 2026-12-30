@@ -12,7 +12,7 @@ Für die Hauptrollen meldeten sich etwa vierzigtausend Kinder. Harry spielt Domi
 
 Daniel Radcliffe schrieb seinem Nachfolger einen Brief. Er wünschte ihm, dass er noch mehr Spaß hat als er selbst. Kaum jemand auf der Welt kann so einen Brief schicken und wissen, wovon er schreibt.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welcher Schauspieler aus den Filmen kehrte in seine alte Rolle zurück? Warwick Davis. Er ist wieder Professor Flitwick. Fünfundzwanzig Jahre auf derselben Stelle, heutzutage unerhört.
 
 ## Das Lehrerzimmer nach der Renovierung

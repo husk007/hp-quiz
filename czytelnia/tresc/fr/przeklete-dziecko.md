@@ -16,7 +16,7 @@ Chaque correction abîme autre chose. Une fois, c’est le mariage de Ron et Her
 
 Delphi, une fille aux pointes de cheveux bleues, les aide. On découvre qu’elle est la fille de Voldemort et de Bellatrix. Les fans ont lu cette phrase plusieurs fois, et certains la lisent encore.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel personnage inoffensif des livres se révèle ici terrifiant ? La dame au chariot de friandises. Elle veille à ce que personne ne descende du train avant Poudlard et lance des feuilletés explosifs. Elle y travaille depuis les années 1830 et elle en a assez.
 
 ## Les adultes

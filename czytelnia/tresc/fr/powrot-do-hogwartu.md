@@ -16,7 +16,7 @@ Robbie Coltrane disait que la génération suivante montrera ces films à ses en
 
 Michael Gambon est parti un an plus tard, et Maggie Smith en 2024. Tous deux un 27 septembre.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quelle gaffe les auteurs ont-ils commise ? Ils ont montré la photo d’une petite fille avec un serre-tête à oreilles de souris, en la présentant comme Emma Watson. C’était Emma Roberts, une tout autre actrice. Les jumeaux Phelps, eux, ont vu leurs prénoms inversés. Cela ne les a pas étonnés du tout.
 
 ## Qui n’était pas là

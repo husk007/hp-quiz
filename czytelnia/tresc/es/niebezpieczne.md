@@ -12,7 +12,7 @@ Una araña del tamaño de un caballo que sabe hablar. A Aragog lo crio Hagrid cu
 
 Los salvó un Ford Anglia salvaje. Ron todavía no se toma el té si algo anda por el techo.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué animal pasa por ser el más peligroso del mundo? Muchos especialistas señalan al nundu, un leopardo de África oriental de tamaño gigantesco. Se mueve sin ruido, contagia enfermedades con el aliento y nunca lo han vencido menos de cien magos a la vez.
 
 ## Letifold: XXXXX

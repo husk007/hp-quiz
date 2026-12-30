@@ -18,7 +18,7 @@ Remus Lupin lleva la túnica remendada; en el tren ahuyenta a un dementor y desp
 
 Después le enseña durante horas el patronus. Una vez al mes se pone enfermo. Entonces Snape le manda a la clase una redacción sobre hombres lobo, por pura amabilidad. Hermione la hizo a conciencia y enseguida lo supo todo. No se lo dijo a nadie.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cómo se abre «El monstruoso libro de los monstruos»? Hay que acariciarle el lomo. Toda la clase había atado sus ejemplares con cinturones, cuerda y cinta. Hagrid se extrañó de verdad de que a nadie se le hubiera ocurrido acariciarlo.
 
 ## Un hipogrifo ante el tribunal

@@ -16,7 +16,7 @@ Les dates sont annoncées par de faux Gallions qui chauffent dans la poche. Herm
 
 Harry connaît aussi son premier baiser, avec Cho Chang, sous le gui. Il l’a ensuite décrit à ses amis en un seul mot : « humide ». Elle pleurait. Ron pense qu’on ne peut pas ressentir autant de choses à la fois, on exploserait. Hermione lui répond que toute la gamme de ses émotions tient dans une cuillère à café.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > La prophétie sur l’enfant né fin juillet correspondait à deux garçons. Le second était Neville, né la veille de Harry. C’est Voldemort lui-même qui a choisi, et vous connaissez la suite. Enfin, presque.
 
 ## La maison qui crie

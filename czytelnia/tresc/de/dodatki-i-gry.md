@@ -12,7 +12,7 @@ Rowling fertigte sieben handgeschriebene Exemplare an. Sechs verschenkte sie an 
 
 „Phantastische Tierwesen und wo sie zu finden sind“ ist das Lehrbuch von Newt Scamander. „Quidditch im Wandel der Zeiten“ stammt laut Umschlag von Kennilworthy Whisp. Beide erschienen 2001, der Erlös ging an wohltätige Zwecke. Am Rand des ersten haben Harry und Ron Notizen hinterlassen, darunter eine über die Acromantula. Sie ist nicht schmeichelhaft.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie viele Zauberschulen gibt es auf der Welt? Die meisten nennen drei. Es sind elf. Im japanischen Mahoutokoro wechseln die Umhänge mit den Fortschritten die Farbe, und das brasilianische Castelobruxo steht im Regenwald und ist für seine Kräuterkunde berühmt.
 
 ## Ein Schuljahr ohne Harry

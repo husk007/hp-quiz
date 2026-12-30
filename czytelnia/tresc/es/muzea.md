@@ -10,7 +10,7 @@ Al final del recorrido está la maqueta de Hogwarts. A su alrededor la luz pasa 
 
 Dos consejos prácticos. Reserva la entrada con antelación, porque en la puerta no la venden. Y reserva tiempo: la visita media dura unas tres horas y media, sin contar la tienda. Hay que contar la tienda.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Dónde hay otros estudios así? En Tokio, desde 2023, en el lugar del antiguo parque de atracciones Toshimaen. Los terceros se han anunciado para 2027 en Shanghái.
 
 ## La biblioteca que expuso una lápida

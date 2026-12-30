@@ -16,7 +16,7 @@ Un loup-garou se jette sur les humains, mais laisse les animaux tranquilles. Ses
 
 Chaque mois, ils prenaient le tunnel sous le Saule cogneur jusqu’à la Cabane hurlante. Les habitants de Pré-au-Lard entendaient des hurlements et en ont conclu que la maison était hantée. Dumbledore n’a pas démenti. Une rumeur coûte moins cher qu’une clôture.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > James Potter était-il préfet ? Non, le préfet était Lupin, même s’il n’a jamais tenu personne. James, lui, est devenu préfet-en-chef. Personne n’y croyait, et James encore moins que les autres.
 
 ## Le cinquième

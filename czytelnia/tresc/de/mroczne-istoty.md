@@ -14,7 +14,7 @@ Muggel sehen Dementoren nicht, spüren sie aber genauso. Dudley sagte hinterher,
 
 Die Autorin gab zu, dass sie so ihre eigene Depression beschrieben hat. Keine Traurigkeit, sondern das Fehlen jedes Gefühls und die Gewissheit, dass es so bleibt. Darum wirkt es so gut. Und darum ist wichtig, was hilft: Licht, eine gute Erinnerung, jemand an deiner Seite und fürs Erste ein Stück Schokolade.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Frag, wer von den Anwesenden Thestrale sehen würde, und wechsle sofort das Thema. Nur wer den Tod gesehen hat, kann sie sehen. Harry bemerkte sie erst nach Cedric.
 
 ## Thestral: zu Unrecht verrufen

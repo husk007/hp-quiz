@@ -14,7 +14,7 @@ Verteidigung gegen die dunklen Künste unterrichtet Gilderoy Lockhart. Er hat f�
 
 Seine Bücher schildern wahre Taten. Nur eben fremde. Er spürte die Helden auf, schrieb ihre Geschichten mit und löschte ihnen das Gedächtnis. Den Gedächtniszauber konnte er wirklich, was sich zu seinem Unglück bestätigte, als er ihn mit Rons kaputtem Zauberstab wirkte.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > In diesem Band feiert der Fast Kopflose Nick seinen Todestag. Den wievielten? Den fünfhundertsten. Auf der Feier gab es eine Torte in Form eines Grabsteins und verdorbenen Lachs, damit die Geister wenigstens ein bisschen Geschmack spüren.
 
 ## Ein Trank mit Katzenhaar

@@ -18,7 +18,7 @@ Meses de lluvia, setas para comer y un guardapelo que destila en la cabeza los p
 
 El camino a la espada lo mostró una cierva plateada. De quién era, Harry no lo sabrá hasta que sea demasiado tarde para dar las gracias.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué hace Harry con la Varita de Saúco? En la película la parte y la tira. En el libro primero arregla con ella su vieja varita y luego la devuelve a la tumba de Dumbledore. Más sensato, pero queda peor en pantalla grande.
 
 ## Un robo con ventajas

@@ -14,7 +14,7 @@ Auf dem Dach der Bank Gringotts sitzt ein Drache und speit etwa alle zehn Minute
 
 Beide Parks verbindet der Hogwarts-Express. Die Aussicht aus dem Fenster ist in jeder Richtung anders, also muss man zweimal fahren. Man braucht auch eine Karte für beide Parks. Zauberer verstehen vielleicht nichts von Elektronik, vom Verkaufen aber schon.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welche Achterbahn in Orlando wird von Fans am meisten belagert? Hagrids Motorrad. Man sitzt auf dem Sattel oder im Beiwagen, Hagrid redet aus dem Lautsprecher, unterwegs wartet Fluffy, und dann kommt ein Stück, auf dem man rückwärts fährt. Hagrid behauptet, das müsse so sein.
 
 ## Bänke, die sich bewegen

@@ -12,7 +12,7 @@ Rowling made seven handwritten copies. Six she gave to people connected with Pot
 
 “Fantastic Beasts and Where to Find Them” is Newt Scamander’s textbook. “Quidditch Through the Ages” is signed by Kennilworthy Whisp. Both came out in 2001, and the profits went to charity. In the margins of the first, Harry and Ron left notes, including one about the Acromantula. It isn’t flattering.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > How many schools of magic are there in the world? Most people will name three. There are eleven. At Mahoutokoro in Japan the robes change colour as you make progress, and Castelobruxo in Brazil stands in the rainforest and is famous for Herbology.
 
 ## A year at school without Harry

@@ -20,7 +20,7 @@ Sur les dragons, on peut lire à la bibliothèque. Sur la façon d’inviter que
 
 Hermione est venue avec Viktor Krum. Il avait mis longtemps à l’inviter, car il passait d’abord des journées entières à la bibliothèque sans savoir comment commencer. C’est alors que Ron s’est aperçu que Hermione était une fille. Cela lui avait pris trois ans et demi, ce qu’elle a commenté dans l’escalier, assez fort.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Qui a gagné, au fait, la finale de la Coupe du Monde dans ce tome ? L’Irlande. Krum a attrapé le Vif d’or pour la Bulgarie et il a perdu quand même. Les Weasley sont allés au match grâce à une vieille botte.
 
 ## Presse et syndicats

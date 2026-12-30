@@ -14,7 +14,7 @@ Estudió francés y filología clásica en Exeter, de ahí tantos hechizos en la
 
 Volvió al Reino Unido con una hija pequeñísima, sin trabajo y con una maleta de apuntes. Se instaló en Edimburgo. Escribía en cafeterías mientras la niña dormía en el cochecito. La leyenda dice que lo hacía porque no tenía calefacción. La autora se reía de eso: a una cafetería se va por el café que no tienes que hacer tú.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué significa la K de J.K. Rowling? Kathleen, por su abuela. No tenía segundo nombre, pero la editorial quería dos iniciales para que los chicos no notaran que el libro lo había escrito una mujer.
 
 ## Doce veces no

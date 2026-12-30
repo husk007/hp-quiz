@@ -14,7 +14,7 @@ Obrony przed czarną magią uczy Gilderoy Lockhart. Pięć razy zdobył nagrodę
 
 Jego książki opisują prawdziwe czyny. Tyle że cudze. Znajdował bohaterów, spisywał ich historie i kasował im pamięć. Zaklęcie Zapomnienia naprawdę umiał, co na jego nieszczęście się potwierdziło, gdy rzucił je złamaną różdżką Rona.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Prawie Bezgłowy Nick obchodzi w tym tomie rocznicę śmierci. Którą? Pięćsetną. Na przyjęciu był tort w kształcie nagrobka i zepsuty łosoś, żeby duchy mogły poczuć choć trochę smaku.
 
 ## Eliksir z kocim włosem

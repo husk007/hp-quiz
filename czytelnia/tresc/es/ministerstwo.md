@@ -16,7 +16,7 @@ De cada cambio informa el ministro en persona al primer ministro muggle. Le sale
 
 Según «El legado maldito», al final la ministra es Hermione. Por fin alguien se ha leído todos esos reglamentos.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuáles son las tres reglas de la aparición? Destino, decisión y desenvoltura. Los alumnos tenían sus propias versiones, que la profesora McGonagall prefería no oír.
 
 ## Sección de cosas raras

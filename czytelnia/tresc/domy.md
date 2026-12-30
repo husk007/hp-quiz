@@ -14,7 +14,7 @@ Lew, szkarłat, złoto, wieża i portret Grubej Damy. W klepsydrze punktowej prz
 
 Borsuk. Zwierzę, które zwykle śpi, ale zdenerwowane pogoni i niedźwiedzia. Puchoni mają pokój wspólny tuż obok kuchni, przytulny i ciepły, i nikomu się tym nie chwalą, bo są mili, a nie naiwni. Ich duch, Gruby Mnich, uważa, że każdemu należy się druga szansa. Dali szkole Cedrika Diggory’ego i wydali najmniej czarnoksiężników ze wszystkich domów.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jakie zwierzę ma w herbie Ravenclaw? Połowa stołu krzyknie, że kruk, bo tak jest w filmach. W książkach to orzeł. Można spokojnie zebrać zakłady.
 
 ## Ravenclaw: hasła brak, jest zagadka

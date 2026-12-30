@@ -12,7 +12,7 @@ Rowling a préparé sept exemplaires écrits à la main. Elle en a offert six à
 
 « Les Animaux fantastiques » est le manuel de Norbert Dragonneau. « Le Quidditch à travers les âges » est signé Kennilworthy Whisp. Tous deux sont parus en 2001, et les bénéfices sont allés à des œuvres. Dans les marges du premier, Harry et Ron ont laissé des notes, dont une sur l’Acromentule. Elle n’est pas flatteuse.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Combien y a-t-il d’écoles de magie dans le monde ? La plupart en citeront trois. Il y en a onze. Dans l’école japonaise Mahoutokoro, les robes changent de couleur avec les progrès, et la brésilienne Castelobruxo se dresse dans la forêt tropicale et est réputée pour la botanique.
 
 ## Une année d’école sans Harry

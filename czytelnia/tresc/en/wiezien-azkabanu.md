@@ -18,7 +18,7 @@ Remus Lupin has patched robes; on the train he drives off a Dementor and then ha
 
 Then he spends hours teaching him the Patronus. Once a month he’s ill. That’s when Snape sets the class an essay on werewolves, out of pure kindness. Hermione wrote hers properly and knew everything at once. She told nobody.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > How do you open “The Monster Book of Monsters”? You stroke its spine. The whole class had tied up their copies with belts, string and tape. Hagrid was genuinely surprised that nobody had thought of stroking.
 
 ## A Hippogriff in court

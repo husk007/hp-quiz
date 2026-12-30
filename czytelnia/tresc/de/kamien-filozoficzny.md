@@ -12,7 +12,7 @@ Im Zoo plauderte Harry mit einer Boa constrictor. Die Schlange war höflich, die
 
 Am Ende wurde die Sendung persönlich zugestellt. Der Bote war über zwei Meter groß, nahm die Tür samt Angeln heraus und überreichte Harry eine leicht plattgesessene Torte. Dudley bekam von ihm ein Ringelschwänzchen. Hagrid erklärte, er habe ein ganzes Schwein geplant, aber der Junge sei schon so ähnlich gewesen, dass nicht mehr viel zu tun blieb.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wer ist im ersten Band eine echte historische Person? Nicolas Flamel. Er war ein Pariser Schreiber und starb 1418. Jedenfalls offiziell.
 
 ## Schulordnung, Kurzfassung

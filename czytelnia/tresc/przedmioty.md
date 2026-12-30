@@ -18,7 +18,7 @@ Przypominajka. Robi się czerwona, gdy o czymś zapomnisz. Nie mówi, o czym. Ne
 
 Fałszoskop. Ostrzega, że w pobliżu jest ktoś niegodny zaufania. Harry uznał, że się zepsuł, bo gwizdał bez przerwy w sypialni, i zawinął go w starą skarpetę wuja Vernona. W tej samej sypialni mieszkał szczur Rona. Fałszoskop miał rację przez cały rok.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jaki kształt musi mieć świstoklik? Żaden. But, gazeta, puchar, opona. Celowo wybiera się śmieci, żeby mugole ich nie podnosili. Od dziś patrzycie na porzucone buty inaczej.
 
 ## Pozycja 5: misa z mgłą

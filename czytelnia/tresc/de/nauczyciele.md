@@ -18,7 +18,7 @@ Prof. Trelawney verkündet jedes Jahr den Tod eines Schülers. Bisher ist an der
 
 Festzuhalten ist, dass zwei Prophezeiungen Trelawneys echt waren und beide das Schicksal der Welt verändert haben. Die Professorin erinnert sich an keine davon. Vertreten wurde sie vom Zentauren Firenze, dessen Unterricht in einem zum Wald umgebauten Raum stattfand, im Gras. Sein Vortrag lässt sich so zusammenfassen: Die Sterne wissen es, aber sie sagen es nicht.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Frag nach dem vollen Namen des Schulleiters. Albus Percival Wulfric Brian Dumbledore. Bis Wulfric kommen alle, mit Brian rechnet niemand.
 
 ## Punkt drei: offene Stelle

@@ -10,7 +10,7 @@ Dumbledore visited him when Tom was eleven. The boy could already hurt children 
 
 The letters of “Tom Marvolo Riddle” can be rearranged into “I am Lord Voldemort”. He must have sat over it for a long time with a pencil. Most people are afraid even to say the name and call him “You-Know-Who”. Few teenagers have made up a nickname that worked on anyone longer than until the end of school.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What was Voldemort most afraid of? Death. Not Dumbledore and not Harry. Everything else in the seven books follows from that one fear.
 
 ## A pension plan

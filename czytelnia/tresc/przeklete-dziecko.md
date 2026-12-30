@@ -16,7 +16,7 @@ Każda poprawka psuje coś innego. Raz znika małżeństwo Rona i Hermiony. Raz 
 
 Pomaga im Delphi, dziewczyna z niebieskimi końcówkami włosów. Okazuje się, że to córka Voldemorta i Bellatriks. Fani czytali to zdanie po kilka razy i niektórzy czytają je do dziś.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Która niewinna postać z książek okazuje się tu przerażająca? Pani z wózkiem ze słodyczami. Pilnuje, żeby nikt nie wysiadł z pociągu przed Hogwartem, i rzuca wybuchającymi pasztecikami. Pracuje tam od 1830 roku i ma dość.
 
 ## Dorośli

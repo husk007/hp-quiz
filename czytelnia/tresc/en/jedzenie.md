@@ -16,7 +16,7 @@ Please take your seats. The menu of the wizarding world, annotated by somebody w
 
 If you prefer somewhere with atmosphere, there’s the Hog’s Head. The glasses there were last washed a long time ago. Behind the bar stands Aberforth Dumbledore, the headmaster’s brother and a lover of goats.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What’s Harry’s favourite pudding? Treacle tart. Later he could smell it in the love potion. The way to the heart really did go through the stomach.
 
 ## Home cooking

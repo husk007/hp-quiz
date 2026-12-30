@@ -24,7 +24,7 @@ Bilius comes from an uncle who is said to have seen the Grim and died the next d
 
 Ron is the sixth of seven and gets everything second-hand. He has Charlie’s wand, Percy’s rat and a complex from all the rest. Even so, he steps onto the chessboard and lets himself be taken, because that’s what’s needed. In sixth year he keeps goal for Gryffindor, and Slytherin sings a song about him. By the end of the season it’s Gryffindor singing it.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What’s Hermione’s middle name? Jean. We know it from Dumbledore’s will. The author used to say it was Jane, but Jane is also the middle name of Dolores Umbridge.
 
 ## Hermione Jean Granger

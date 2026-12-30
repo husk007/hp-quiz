@@ -12,7 +12,7 @@ A spider the size of a horse that can talk. Hagrid raised Aragog while he was st
 
 They were saved by a wild Ford Anglia. To this day Ron won’t drink his tea if something’s walking on the ceiling.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Which animal is considered the most dangerous in the world? Many experts point to the nundu, an East African leopard of gigantic size. It moves without a sound, spreads disease with its breath and has never been beaten by fewer than a hundred wizards at once.
 
 ## Lethifold: XXXXX

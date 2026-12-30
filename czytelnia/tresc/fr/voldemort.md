@@ -10,7 +10,7 @@ Dumbledore lui a rendu visite quand Tom avait onze ans. Le garçon savait déjà
 
 Avec les lettres de « Tom Elvis Jedusor », on peut former « Je suis Voldemort ». Il a dû y passer un long moment, un crayon à la main. La plupart des gens ont peur même de prononcer ce nom et disent « Tu-Sais-Qui ». Peu d’adolescents se sont inventé un surnom qui ait fait de l’effet au-delà du baccalauréat.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > De quoi Voldemort avait-il le plus peur ? De la mort. Ni de Dumbledore ni de Harry. Tout le reste, dans les sept tomes, découle de cette seule peur.
 
 ## Un plan de retraite

@@ -24,7 +24,7 @@ Bilius, c’est pour un oncle qui aurait vu le Sinistros et serait mort le lende
 
 Ron est le sixième de sept enfants et tout lui vient de quelqu’un. Il a la baguette de Charlie, le rat de Percy et un complexe qui vient de tous les autres. Pourtant, il monte sur l’échiquier et se laisse prendre, parce qu’il le faut. En sixième année, il garde les buts de Gryffondor, et Serpentard chante une chanson sur lui. À la fin de la saison, c’est Gryffondor qui la chante.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel est le deuxième prénom de Hermione ? Jean. On le sait par le testament de Dumbledore. Autrefois, l’autrice disait Jane, mais Jane est aussi le deuxième prénom de Dolores Ombrage.
 
 ## Hermione Jean Granger

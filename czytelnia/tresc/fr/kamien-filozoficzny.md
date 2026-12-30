@@ -12,7 +12,7 @@ Au zoo, Harry a bavardé avec un boa constrictor. Le serpent était poli, la vit
 
 Finalement, le courrier a été remis en main propre. Le livreur mesurait plus de deux mètres, il a sorti la porte avec ses gonds et a offert à Harry un gâteau sur lequel il s’était un peu assis. Dudley, lui, a reçu une queue de cochon. Hagrid a expliqué qu’il visait un cochon entier, mais que le garçon y ressemblait déjà tellement qu’il ne restait pas grand-chose à faire.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Qui, dans le premier tome, est un vrai personnage historique ? Nicolas Flamel. C’était un écrivain public parisien, mort en 1418. Officiellement, du moins.
 
 ## Le règlement de l’école, version courte

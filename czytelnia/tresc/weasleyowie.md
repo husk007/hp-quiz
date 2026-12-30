@@ -22,7 +22,7 @@ W kuchni wisi zegar z dziewięcioma wskazówkami, po jednej na osobę. Zamiast g
 
 **Ginny.** Najmłodsza i jedyna córka. Mistrzyni zaklęcia upiorogacek. Grała potem zawodowo w quidditcha w Harpiach z Holyhead, gdzie grają same kobiety. Miała sześciu starszych braci i to oni się jej bali.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Czego Syriusz Black dowiedział się z gazety? „Prorok” wydrukował zdjęcie Weasleyów z Egiptu, dokąd pojechali za wygraną na loterii. Na ramieniu Rona siedział szczur bez palca. Tak zaczął się trzeci tom.
 
 ## Dział rozwoju produktu

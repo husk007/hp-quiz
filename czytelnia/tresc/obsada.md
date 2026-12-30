@@ -10,7 +10,7 @@ Dam pracę na dziesięć lat. Wymagania: jedenaście lat, okulary mile widziane,
 
 Tom Felton próbował sił jako Harry i jako Ron. Na przesłuchaniu zapytano dzieci o ulubiony fragment książki. Nie czytał, więc powtórzył to samo co chłopak obok. Reżyser zobaczył go na wylot i dał mu Dracona.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Ile lat miała aktorka, która zagrała nastoletnią Jęczącą Martę? Shirley Henderson była po trzydziestce piątce. Najstarsza uczennica w Hogwarcie i jedyna, której nikt nie poprosił o legitymację.
 
 ## Człowiek, który wiedział

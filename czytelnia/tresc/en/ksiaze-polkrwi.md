@@ -12,7 +12,7 @@ In the headmaster’s study Harry watches memories about Voldemort. Merope Gaunt
 
 He was good at sums, though. He decided that seven was the most powerfully magical number and resolved to split his soul into that many parts: six Horcruxes, with the seventh part inside him. One of them, Marvolo’s ring, Dumbledore had already destroyed. He paid for it with a black, dead hand.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Where does the name Half-Blood Prince come from? Snape’s mother’s maiden name was Prince, and his father was a Muggle. A teenager made up a nickname and wrote it in his exercise book. Let whoever never did the same throw the first pencil case.
 
 ## Meanwhile, among the living

@@ -10,7 +10,7 @@ Offre d’emploi pour dix ans. Profil : onze ans, lunettes bienvenues, bonne ré
 
 Tom Felton a tenté sa chance pour Harry et pour Ron. À l’audition, on a demandé aux enfants leur passage préféré du livre. Il ne l’avait pas lu, alors il a répété ce qu’avait dit son voisin. Le réalisateur l’a percé à jour et lui a donné Drago.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel âge avait l’actrice qui jouait l’adolescente Mimi Geignarde ? Shirley Henderson avait plus de trente-cinq ans. L’élève la plus âgée de Poudlard, et la seule à qui personne n’a demandé sa carte.
 
 ## L’homme qui savait

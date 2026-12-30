@@ -12,7 +12,7 @@ Im Büro des Schulleiters sieht Harry Erinnerungen über Voldemort. Merope Gaunt
 
 Dafür konnte er gut rechnen. Er fand, sieben sei die magischste Zahl, und beschloss, seine Seele in ebenso viele Teile zu zerlegen: sechs Horkruxe und der siebte Teil in ihm. Einen davon, Vorlosts Ring, hatte Dumbledore schon zerstört. Er bezahlte es mit einer schwarzen, toten Hand.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Woher kommt der Name Halbblutprinz? Snapes Mutter hieß mit Mädchennamen Prince, also Prinz, und der Vater war ein Muggel. Ein Teenager dachte sich einen Spitznamen aus und schrieb ihn ins Heft. Wer das nie getan hat, werfe das erste Federmäppchen.
 
 ## Unterdessen bei den Lebenden

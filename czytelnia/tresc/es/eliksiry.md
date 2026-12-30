@@ -14,7 +14,7 @@ Slughorn lo explicó con claridad: el amor no se puede cocinar. Lo que sale es u
 
 **Veritaserum.** Tres gotas y dices la verdad. Snape amenazó a Harry con él. Nosotros tenemos un equivalente: la tía que pregunta en la comida para cuándo la boda.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué es un bezoar? Una piedra del estómago de una cabra que salva de la mayoría de los venenos. Snape lo preguntó en la primera clase y Harry no lo sabía. Cinco años después le metió a Ron un bezoar en la garganta y le salvó la vida. A veces conviene escuchar incluso a los profesores que no te gustan.
 
 ## Suerte líquida

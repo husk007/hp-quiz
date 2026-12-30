@@ -12,7 +12,7 @@ En el zoo, Harry charló con una boa constrictor. La serpiente fue educada, el c
 
 Al final la carta se entregó en mano. El mensajero medía más de dos metros, arrancó la puerta con bisagras y todo y le dio a Harry una tarta un poco aplastada, porque se había sentado encima. A Dudley le tocó un rabo de cerdo. Hagrid explicó que quería un cerdo entero, pero que el chico ya se parecía tanto que quedaba poco por hacer.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Quién en el primer libro es un personaje histórico real? Nicolas Flamel. Fue un escribano de París y murió en 1418. Al menos oficialmente.
 
 ## El reglamento del colegio, versión corta

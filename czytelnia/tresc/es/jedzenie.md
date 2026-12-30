@@ -16,7 +16,7 @@ Pasen a la mesa. La carta del mundo mágico, comentada por alguien que lo ha pro
 
 Quien prefiera un local con ambiente encontrará Cabeza de Puerco. Los vasos se lavaron allí por última vez hace mucho. En la barra está Aberforth Dumbledore, hermano del director y amante de las cabras.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuál es el postre favorito de Harry? La tarta de melaza. Después olía su aroma en la poción de amor. El camino al corazón pasaba, en efecto, por el estómago.
 
 ## Cocina casera

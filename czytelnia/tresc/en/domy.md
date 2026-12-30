@@ -14,7 +14,7 @@ A lion, scarlet, gold, a tower and the portrait of the Fat Lady. Rubies trickle 
 
 A badger. An animal that mostly sleeps but, when annoyed, will chase off even a bear. Hufflepuffs have a common room right beside the kitchens, cosy and warm, and they don’t boast about it to anyone, because they’re kind, not naive. Their ghost, the Fat Friar, believes everyone deserves a second chance. They gave the school Cedric Diggory and produced the fewest dark wizards of any house.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What animal is on the Ravenclaw crest? Half the table will shout that it’s a raven, because that’s how it is in the films. In the books it’s an eagle. You can calmly collect your winnings.
 
 ## Ravenclaw: no password, just a riddle

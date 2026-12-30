@@ -20,7 +20,7 @@ Sobre dragones se puede leer en la biblioteca. Sobre cómo invitar a alguien a u
 
 Hermione llegó con Viktor Krum. Tardó mucho en invitarla, porque primero se pasó días enteros en la biblioteca sin saber cómo empezar. Entonces Ron se dio cuenta de que Hermione era una chica. Le costó tres años y medio, cosa que ella comentó en la escalera en voz bastante alta.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Quién ganó en realidad la final del Mundial en este libro? Irlanda. Krum atrapó la snitch para Bulgaria y aun así perdió. Los Weasley llegaron al partido gracias a una bota vieja.
 
 ## Prensa y sindicatos

@@ -12,7 +12,7 @@ W zoo Harry porozmawiał sobie z wężem boa. Wąż był uprzejmy, szyba zniknę
 
 W końcu przesyłkę doręczono osobiście. Kurier miał ponad dwa metry, wyjął drzwi z zawiasami i wręczył Harry’emu lekko przysiadnięty tort. Dudley dostał od niego świński ogon. Hagrid tłumaczył, że planował całą świnię, ale chłopak był już tak podobny, że niewiele zostało do zrobienia.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Kto w pierwszym tomie jest prawdziwą postacią historyczną? Nicolas Flamel. Był paryskim skrybą i zmarł w 1418 roku. Przynajmniej oficjalnie.
 
 ## Regulamin szkoły, wersja skrócona

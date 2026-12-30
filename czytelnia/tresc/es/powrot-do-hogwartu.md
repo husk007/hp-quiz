@@ -16,7 +16,7 @@ Robbie Coltrane decía que la siguiente generación enseñará estas películas 
 
 Michael Gambon se fue un año después, y Maggie Smith en 2024. Los dos, un 27 de septiembre.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué metedura de pata tuvieron los autores? Enseñaron la foto de una niña con una diadema de orejas de ratón y pusieron que era Emma Watson. Era Emma Roberts, una actriz completamente distinta. A los gemelos Phelps les cambiaron los nombres. A ellos no les sorprendió nada.
 
 ## Quién no estaba

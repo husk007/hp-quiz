@@ -8,7 +8,7 @@ Jacob is a No-Maj. That’s what Muggles are called in America. A war veteran an
 
 Queenie’s sister, Tina, used to work as an Auror at MACUSA, the American version of the Ministry. She tries to arrest Newt. Later she marries him. Every relationship starts differently.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > The only Oscar for films from the world of Harry Potter. What for? The costumes in “Fantastic Beasts”. Colleen Atwood got it. The eight films with Harry won none.
 
 ## Film two: Paris

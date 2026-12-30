@@ -18,7 +18,7 @@ Le prof. Trelawney annonce chaque année la mort d’un élève. Jusqu’ici, pe
 
 Il faut noter que deux prophéties de Trelawney étaient authentiques, et que toutes deux ont changé le destin du monde. Elle ne se souvient d’aucune. Elle a été remplacée un temps par le centaure Firenze, dont les cours avaient lieu dans une salle changée en forêt, sur l’herbe. Sa leçon se résume ainsi : les étoiles savent, mais elles ne diront rien.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Demande le nom complet du directeur. Albus Perceval Wulfric Brian Dumbledore. Tout le monde arrive jusqu’à Wulfric, et personne ne s’attend à Brian.
 
 ## Point trois : poste vacant

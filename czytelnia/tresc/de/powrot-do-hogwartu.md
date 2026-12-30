@@ -16,7 +16,7 @@ Robbie Coltrane sprach davon, dass die nächste Generation diese Filme ihren Kin
 
 Michael Gambon ging ein Jahr später, Maggie Smith 2024. Beide am 27. September.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welche Panne ist den Machern passiert? Sie zeigten das Foto eines kleinen Mädchens mit Mausohren-Haarreif und schrieben Emma Watson darunter. Es war Emma Roberts, eine ganz andere Schauspielerin. Den Phelps-Zwillingen vertauschte man die Namen. Das hat die beiden überhaupt nicht gewundert.
 
 ## Wer nicht da war

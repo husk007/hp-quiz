@@ -8,7 +8,7 @@ Control de aduanas, Nueva York, 1926. El señor Scamander lleva una maleta marr�
 
 **El bowtruckle.** Un palito verde con ojos y dedos largos. En la naturaleza vigila los árboles que sirven para hacer varitas. Pickett prefiere el bolsillo de Newt y lleva mal las separaciones. Sabe abrir cerraduras. Una vez Newt estuvo a punto de entregarlo a cambio de información, y el pequeño dejó de hablarle durante varias escenas.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿De qué se hacen las capas invisibles? De pelo de demiguise. Es un monito plateado y tranquilo que sabe desaparecer y prever el futuro inmediato. Si quieres atraparlo, tienes que hacer algo que ni tú te esperes de ti.
 
 ## Talla según las necesidades

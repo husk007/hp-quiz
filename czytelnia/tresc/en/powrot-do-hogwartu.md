@@ -16,7 +16,7 @@ Robbie Coltrane said that the next generation would show these films to their ch
 
 Michael Gambon died a year later, and Maggie Smith in 2024. Both on 27 September.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What blunder did the makers commit? They showed a photo of a little girl with a Minnie Mouse headband and captioned it Emma Watson. It was Emma Roberts, a different actress altogether. The Phelps twins had their names swapped. They weren’t in the least surprised.
 
 ## Who wasn’t there

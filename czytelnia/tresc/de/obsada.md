@@ -10,7 +10,7 @@ Biete Arbeit für zehn Jahre. Voraussetzungen: elf Jahre alt, Brille willkommen,
 
 Tom Felton versuchte es als Harry und als Ron. Beim Vorsprechen fragte man die Kinder nach ihrer Lieblingsstelle im Buch. Er hatte es nicht gelesen, also wiederholte er, was der Junge neben ihm gesagt hatte. Der Regisseur durchschaute ihn und gab ihm Draco.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie alt war die Schauspielerin, die die jugendliche Maulende Myrte spielte? Shirley Henderson war über fünfunddreißig. Die älteste Schülerin in Hogwarts und die einzige, die niemand nach dem Ausweis fragte.
 
 ## Der Mann, der es wusste

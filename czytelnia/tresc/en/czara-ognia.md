@@ -20,7 +20,7 @@ You can read up on dragons in the library. On inviting someone to a ball you can
 
 Hermione came with Viktor Krum. It took him a long time to ask, because first he sat in the library for days on end and didn’t know how to begin. That was when Ron noticed that Hermione was a girl. It had taken him three and a half years, on which she commented on the stairs, rather loudly.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Who actually won the World Cup final in this book? Ireland. Krum caught the Snitch for Bulgaria and still lost. The Weasleys got to the match by means of an old boot.
 
 ## The press and the trade unions

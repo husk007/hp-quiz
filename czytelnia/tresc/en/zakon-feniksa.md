@@ -16,7 +16,7 @@ Meeting times are announced by fake Galleons that grow hot in your pocket. Hermi
 
 Harry also has his first kiss, with Cho Chang, under the mistletoe. He later described it to his friends in one word: “wet”. She was crying. Ron believes nobody can feel that many things at once, they’d explode. Hermione replies that he has the emotional range of a teaspoon.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > The prophecy about a child born at the end of July fitted two boys. The other was Neville, born the day before Harry. Voldemort made the choice himself, and you know the rest. You nearly know it.
 
 ## The house that screams

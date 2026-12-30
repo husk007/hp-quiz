@@ -12,7 +12,7 @@ Drachenzucht ist seit 1709 verboten. Warum, merkst du, wenn das Kleine in einer 
 
 Melde dich bei Charlie Weasley. Er arbeitet in Rumänien mit Drachen und hat Freunde, die nachts auf Besen kommen. Man muss nur die Kiste auf den höchsten Turm des Schlosses tragen. Vergiss beim Hinuntergehen den Tarnumhang nicht. Harry und Hermine haben ihn vergessen.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie viele reine Drachenrassen gibt es? Zehn. Wer vier nennt, kennt alle aus dem Turnier. Wer zehn nennt, ist Charlie.
 
 ## Atlas fürs Wohnzimmer

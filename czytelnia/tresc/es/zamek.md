@@ -12,7 +12,7 @@ Sobre las mesas flotan velas, y sobre las velas hay un techo que muestra el ciel
 
 En ese mismo libro pone también que en Hogwarts uno no se puede aparecer. Hermione lo repite desde hace siete tomos. Aquí tampoco funciona la electrónica, hay demasiada magia en el aire. Un televisor se volvería loco al minuto. En este punto los padres empiezan a preguntar si quedan plazas.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué significa el lema del colegio, «Draco dormiens nunquam titillandus»? Nunca le hagas cosquillas a un dragón dormido. Otros colegios llevan en el estandarte el saber y el honor. Este lleva un consejo que puede servir de verdad.
 
 ## Puertas, puertas, puertas

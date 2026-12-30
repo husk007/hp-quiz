@@ -18,7 +18,7 @@ Remus Lupin trägt geflickte Umhänge, vertreibt im Zug einen Dementor und verte
 
 Danach bringt er ihm stundenlang den Patronus bei. Einmal im Monat ist er krank. Dann gibt Snape der Klasse einen Aufsatz über Werwölfe auf, aus reiner Freundlichkeit. Hermine schrieb ihn ordentlich und wusste sofort alles. Sie sagte es niemandem.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie öffnet man „Das Monsterbuch der Monster“? Man muss ihm über den Rücken streichen. Die ganze Klasse hatte ihre Exemplare mit Gürteln, Schnur und Klebeband zugebunden. Hagrid war ehrlich überrascht, dass niemand ans Streicheln gedacht hatte.
 
 ## Ein Hippogreif vor Gericht

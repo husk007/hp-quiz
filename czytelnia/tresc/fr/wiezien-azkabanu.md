@@ -18,7 +18,7 @@ Remus Lupin porte des robes rapiécées, chasse un Détraqueur dans le train, pu
 
 Ensuite, il lui enseigne pendant des heures le Patronus. Une fois par mois, il est malade. Rogue donne alors à la classe un devoir sur les loups-garous, par pure gentillesse. Hermione l’a fait sérieusement et a tout compris aussitôt. Elle ne l’a dit à personne.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Comment ouvre-t-on « Le Monstrueux Livre des monstres » ? Il faut lui caresser le dos. Toute la classe avait ligoté ses exemplaires avec des ceintures, de la ficelle et du ruban adhésif. Hagrid était sincèrement étonné que personne n’ait pensé aux caresses.
 
 ## Un Hippogriffe devant le tribunal

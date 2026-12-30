@@ -12,7 +12,7 @@ The train crosses the Glenfinnan Viaduct. It has 21 arches and has stood there f
 
 In the first film Hogsmeade station was played by Goathland in Yorkshire. Normally a heritage railway stops there, and you can buy tea on the platform. No Dementors have been reported.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Where was the first flying lesson filmed? At Alnwick Castle. They still run broomstick lessons there for visitors. Nobody has flown away yet, but everybody leaves happy.
 
 ## A castle in kit form

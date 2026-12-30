@@ -14,7 +14,7 @@ Hermione founded a society and began leaving hats in the common room, so that th
 
 She was right, and she hadn’t asked anyone. It happens to the best of us. But wizards really did underrate the elves: they never even noticed that elves can Apparate where a human can’t. Voldemort didn’t notice either, and it cost him a Horcrux.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > How many elves work at Hogwarts? Over a hundred, more than anywhere else in the country. For years the pupils thought that supper made itself. This belief is said to persist in some Muggle homes too.
 
 ## Goblins: a different kind of bookkeeping

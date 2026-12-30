@@ -10,7 +10,7 @@ Dumbledore besuchte ihn, als Tom elf war. Der Junge konnte schon Kindern wehtun,
 
 Aus den Buchstaben von „Tom Vorlost Riddle“ lässt sich „ist Lord Voldemort“ legen. Darüber muss er lange mit dem Bleistift gesessen haben. Die meisten Leute fürchten sich sogar, den Namen auszusprechen, und sagen „Du-weißt-schon-wer“. Kaum ein Teenager hat sich einen Spitznamen ausgedacht, der länger wirkte als bis zum Schulabschluss.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wovor hatte Voldemort am meisten Angst? Vor dem Tod. Nicht vor Dumbledore und nicht vor Harry. Alles andere in den sieben Bänden folgt aus dieser einen Angst.
 
 ## Altersvorsorge

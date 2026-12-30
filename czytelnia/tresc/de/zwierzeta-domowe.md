@@ -20,7 +20,7 @@ In den Filmen spielten sie vor allem Männchen, weil die weißer und leichter si
 
 **Die Katzen von Mrs Figg.** Es sind viele. Die Nachbarin der Dursleys zeigte Harry Fotos von ihnen, und er hielt das für eine Strafe. Es stellte sich heraus, dass sie auf Dumbledores Bitte auf ihn aufpasste, und die Katzen mit ihr.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welches Tier in dieser Geschichte war gar kein Tier? Krätze. Zwölf Jahre lebte er bei den Weasleys, erst bei Percy, dann bei Ron. Eine gewöhnliche Ratte lebt drei Jahre. Niemand hat nachgerechnet.
 
 ## Abteilung Sonstige

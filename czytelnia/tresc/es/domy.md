@@ -14,7 +14,7 @@ Un león, escarlata, oro, una torre y el retrato de la Señora Gorda. En el relo
 
 Un tejón. Un animal que casi siempre duerme, pero que enfadado echa hasta a un oso. Los Hufflepuff tienen la sala común justo al lado de la cocina, acogedora y calentita, y no presumen de ello, porque son amables, no ingenuos. Su fantasma, el Fraile Gordo, cree que todo el mundo merece una segunda oportunidad. Dieron al colegio a Cedric Diggory y son la casa de la que han salido menos magos tenebrosos.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué animal hay en el escudo de Ravenclaw? Media mesa gritará que un cuervo, porque así sale en las películas. En los libros es un águila. Ya puedes recoger las apuestas con calma.
 
 ## Ravenclaw: sin contraseña, con acertijo

@@ -18,7 +18,7 @@ A Remembrall. It turns red when you’ve forgotten something. It doesn’t say w
 
 A Sneakoscope. It warns that somebody untrustworthy is nearby. Harry decided it was broken, because it never stopped whistling in the dormitory, and wrapped it in one of Uncle Vernon’s old socks. In that same dormitory lived Ron’s rat. The Sneakoscope was right all year.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What shape does a Portkey have to be? None in particular. A boot, a newspaper, a cup, a tyre. Rubbish is chosen on purpose, so that Muggles won’t pick it up. From today you’ll look at abandoned boots differently.
 
 ## Item 5: basin with mist

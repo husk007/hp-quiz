@@ -16,7 +16,7 @@ O terminach informują fałszywe galeony, które robią się gorące w kieszeni.
 
 Harry przeżywa też pierwszy pocałunek, z Cho Chang, pod jemiołą. Opisał go potem przyjaciołom jednym słowem: „mokry”. Płakała. Ron uważa, że nie da się czuć tylu rzeczy naraz, bo człowiek by pękł. Hermiona odpowiada mu, że skala jego uczuć mieści się w łyżeczce od herbaty.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Przepowiednia o dziecku urodzonym pod koniec lipca pasowała do dwóch chłopców. Drugim był Neville, urodzony dzień przed Harrym. Voldemort wybrał sam, a resztę znacie. Prawie znacie.
 
 ## Dom, który krzyczy

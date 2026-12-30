@@ -10,7 +10,7 @@ Am Ende des Rundgangs steht das Modell von Hogwarts. Das Licht ringsum wechselt 
 
 Zwei praktische Tipps. Buch die Karte im Voraus, denn am Eingang bekommst du keine. Und plan Zeit ein: Ein Besuch dauert im Schnitt etwa dreieinhalb Stunden, den Laden nicht mitgerechnet. Den Laden muss man mitrechnen.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wo steht das zweite Studio dieser Art? In Tokio, seit 2023, auf dem Gelände des früheren Freizeitparks Toshimaen. Das dritte ist für 2027 in Schanghai angekündigt.
 
 ## Die Bibliothek, die einen Grabstein ausstellte

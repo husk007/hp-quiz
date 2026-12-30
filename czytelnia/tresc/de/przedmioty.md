@@ -18,7 +18,7 @@ Ein Erinnermich. Es wird rot, wenn du etwas vergessen hast. Es sagt nicht, was. 
 
 Ein Spickoskop. Es warnt, dass jemand in der Nähe ist, dem man nicht trauen kann. Harry hielt es für kaputt, weil es im Schlafsaal ununterbrochen pfiff, und wickelte es in eine alte Socke von Onkel Vernon. Im selben Schlafsaal wohnte Rons Ratte. Das Spickoskop hatte das ganze Jahr recht.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welche Form muss ein Portschlüssel haben? Keine bestimmte. Stiefel, Zeitung, Pokal, Reifen. Man nimmt absichtlich Müll, damit Muggel ihn nicht aufheben. Ab heute seht ihr herumliegende Stiefel mit anderen Augen.
 
 ## Position 5: Schale mit Nebel

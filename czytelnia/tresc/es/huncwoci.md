@@ -16,7 +16,7 @@ Un hombre lobo ataca a las personas, pero no se mete con los animales. Sus tres 
 
 Cada mes iban por el túnel del sauce boxeador hasta la Casa de los Gritos. Los vecinos de Hogsmeade oían aullidos y decidieron que la casa estaba embrujada. Dumbledore no lo desmintió. Un rumor sale más barato que una valla.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Fue prefecto James Potter? No, el prefecto era Lupin, aunque no logró controlar a nadie. A cambio, James fue Premio Anual. Nadie se lo creía, y el que menos, el propio James.
 
 ## El quinto

@@ -18,7 +18,7 @@ Miesiące deszczu, grzybów na obiad i medalionu, który sączy do głowy najgor
 
 Drogę do miecza pokazała srebrna łania. Czyja, tego Harry dowie się dopiero, kiedy będzie za późno na podziękowania.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Co Harry robi z Czarną Różdżką? W filmie łamie ją i wyrzuca. W książce naprawia nią najpierw swoją starą różdżkę, a potem oddaje ją do grobu Dumbledore’a. Rozsądniej, tylko gorzej wygląda na dużym ekranie.
 
 ## Włamanie z plusami

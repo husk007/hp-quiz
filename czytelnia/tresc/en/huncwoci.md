@@ -16,7 +16,7 @@ A werewolf attacks people but doesn’t bother animals. His three friends drew a
 
 Every month they went down the tunnel under the Whomping Willow to the Shrieking Shack. The people of Hogsmeade heard howling and decided the house was haunted. Dumbledore didn’t deny it. A rumour is cheaper than a fence.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Was James Potter a prefect? No, the prefect was Lupin, though he never kept anyone in line anyway. James became Head Boy instead. Nobody could believe it, least of all James himself.
 
 ## The fifth one

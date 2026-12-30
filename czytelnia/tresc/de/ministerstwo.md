@@ -16,7 +16,7 @@ Drinnen fliegen Papierflieger herum. Das sind Dienstmitteilungen. Früher trugen
 
 Laut „Das verwunschene Kind“ wird am Ende Hermine Ministerin. Endlich hat jemand all diese Vorschriften gelesen.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Wie lauten die drei Regeln des Apparierens? Ziel, Wille, Bedacht. Die Schüler hatten eigene Fassungen, die Professor McGonagall lieber nicht hörte.
 
 ## Das Referat für seltsame Dinge

@@ -16,7 +16,7 @@ Jede Korrektur macht etwas anderes kaputt. Einmal verschwindet die Ehe von Ron u
 
 Ihnen hilft Delphi, eine junge Frau mit blauen Haarspitzen. Es stellt sich heraus, dass sie die Tochter von Voldemort und Bellatrix ist. Fans haben diesen Satz mehrmals gelesen, und manche lesen ihn bis heute.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welche harmlose Figur aus den Büchern ist hier plötzlich furchterregend? Die Dame mit dem Süßigkeitenwagen. Sie passt auf, dass niemand vor Hogwarts aus dem Zug steigt, und wirft explodierende Pasteten. Sie arbeitet dort seit den 1830er-Jahren und hat genug.
 
 ## Die Erwachsenen

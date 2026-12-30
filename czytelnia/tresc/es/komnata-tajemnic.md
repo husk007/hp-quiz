@@ -14,7 +14,7 @@ Defensa Contra las Artes Oscuras la enseña Gilderoy Lockhart. Ha ganado cinco v
 
 Sus libros describen hazañas auténticas. Solo que ajenas. Buscaba a los héroes, anotaba sus historias y les borraba la memoria. El encantamiento desmemorizante se le daba bien de verdad, como se comprobó, por desgracia para él, cuando lo lanzó con la varita rota de Ron.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > En este libro Nick Casi Decapitado celebra su aniversario de muerte. ¿Cuál? El quinientos. En la fiesta había una tarta con forma de lápida y salmón podrido, para que los fantasmas notaran al menos un poco de sabor.
 
 ## Una poción con pelo de gato

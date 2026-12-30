@@ -14,7 +14,7 @@ Slughorn explained it clearly: love can’t be brewed. What you get is infatuati
 
 **Veritaserum.** Three drops and you tell the truth. Snape threatened Harry with it. Our equivalent is an aunt who asks over dinner when the wedding is.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What’s a bezoar? A stone from a goat’s stomach that saves you from most poisons. Snape asked about it in the first lesson, and Harry didn’t know. Five years later he shoved a bezoar down Ron’s throat and saved his life. Sometimes it’s worth listening even to teachers you dislike.
 
 ## Liquid luck

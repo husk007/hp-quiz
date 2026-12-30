@@ -12,7 +12,7 @@ En el despacho del director, Harry ve recuerdos sobre Voldemort. Mérope Gaunt, 
 
 En cambio, contaba bien. Pensó que el siete es el número más mágico y decidió dividir su alma en otras tantas partes: seis horrocruxes, y la séptima parte en él. Uno de ellos, el anillo de Sorvolo, ya lo había destruido Dumbledore. Lo pagó con una mano negra y muerta.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿De dónde viene el nombre de Príncipe Mestizo? La madre de Snape se apellidaba Prince, es decir, príncipe, y el padre era muggle. Un adolescente se inventó un apodo y lo escribió en el cuaderno. Quien no haya hecho lo mismo, que tire el primer estuche.
 
 ## Mientras tanto, entre los vivos

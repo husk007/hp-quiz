@@ -16,7 +16,7 @@ Robbie Coltrane mówił o tym, że następne pokolenie pokaże te filmy swoim dz
 
 Michael Gambon odszedł rok później, a Maggie Smith w 2024 roku. Oboje 27 września.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jaką wpadkę zaliczyli twórcy? Pokazali zdjęcie małej dziewczynki w opasce z mysimi uszami i podpisali je jako Emmę Watson. To była Emma Roberts, zupełnie inna aktorka. Bliźniakom Phelpsom zamieniono imiona. Ich nie zdziwiło to wcale.
 
 ## Kogo nie było

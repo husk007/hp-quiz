@@ -14,7 +14,7 @@ Elle a étudié le français et les lettres classiques à Exeter, d’où toutes
 
 Elle est rentrée en Grande-Bretagne avec une toute petite fille, sans travail, et avec une valise de notes. Elle s’est installée à Édimbourg. Elle écrivait dans des cafés quand l’enfant s’endormait dans la poussette. La légende dit que c’était faute de chauffage. L’autrice en riait : on va au café pour le café qu’on n’a pas à préparer soi-même.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Que veut dire le K de J.K. Rowling ? Kathleen, comme sa grand-mère. Elle n’avait pas de deuxième prénom, mais l’éditeur voulait deux initiales pour que les garçons ne remarquent pas que le livre était écrit par une femme.
 
 ## Douze fois non

@@ -12,7 +12,7 @@ Eine Spinne, groß wie ein Pferd, die sprechen kann. Aragog zog Hagrid noch als 
 
 Gerettet hat sie ein wilder Ford Anglia. Ron trinkt bis heute keinen Tee, wenn etwas an der Decke entlangläuft.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Welches Tier gilt als das gefährlichste der Welt? Viele Fachleute nennen den Nundu, einen ostafrikanischen Leoparden von riesiger Größe. Er bewegt sich lautlos, verbreitet mit seinem Atem Seuchen und wurde noch nie von weniger als hundert Zauberern zugleich besiegt.
 
 ## Letifold: XXXXX

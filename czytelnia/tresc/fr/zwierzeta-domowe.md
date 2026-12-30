@@ -20,7 +20,7 @@ Dans les films, elle est jouée surtout par des mâles, plus blancs et plus lég
 
 **Les chats de Mrs Figg.** Il y en a beaucoup. La voisine des Dursley montrait leurs photos à Harry, qui y voyait une punition. On a appris qu’elle veillait sur lui à la demande de Dumbledore, et les chats avec elle.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel animal de cette histoire n’était pas un animal ? Croûtard. Il a vécu douze ans chez les Weasley, d’abord avec Percy, puis avec Ron. Un rat ordinaire vit trois ans. Personne n’a compté.
 
 ## Rayon divers

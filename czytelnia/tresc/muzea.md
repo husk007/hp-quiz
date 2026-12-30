@@ -10,7 +10,7 @@ Na końcu trasy jest makieta Hogwartu. Światło zmienia się wokół niej z dni
 
 Dwie rady praktyczne. Zarezerwuj bilet z wyprzedzeniem, bo przy wejściu go nie kupisz. I zarezerwuj czas: przeciętna wizyta trwa około trzech i pół godziny, nie licząc sklepu. Sklep trzeba liczyć.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Gdzie jest drugie takie studio? W Tokio, od 2023 roku, na miejscu dawnego lunaparku Toshimaen. Trzecie zapowiedziano na 2027 rok w Szanghaju.
 
 ## Biblioteka, w której wystawiono nagrobek

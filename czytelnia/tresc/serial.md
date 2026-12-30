@@ -12,7 +12,7 @@ Do głównych ról zgłosiło się około czterdziestu tysięcy dzieci. Harry’
 
 Daniel Radcliffe napisał do swojego następcy list. Życzył mu, żeby bawił się jeszcze lepiej niż on. Mało kto na świecie może wysłać taki list i wiedzieć, o czym pisze.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Który aktor z filmów wrócił do dawnej roli? Warwick Davis. Znów jest profesorem Flitwickiem. Dwadzieścia pięć lat na jednym etacie, w dzisiejszych czasach niespotykane.
 
 ## Pokój nauczycielski po remoncie

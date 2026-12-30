@@ -18,7 +18,7 @@ Una recordadora. Se pone roja cuando has olvidado algo. No dice qué. Neville la
 
 Un chivatoscopio. Avisa de que cerca hay alguien que no es de fiar. Harry pensó que se había estropeado, porque silbaba sin parar en el dormitorio, y lo envolvió en un calcetín viejo de tío Vernon. En ese mismo dormitorio vivía la rata de Ron. El chivatoscopio tuvo razón todo el curso.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué forma debe tener un traslador? Ninguna en especial. Una bota, un periódico, una copa, un neumático. Se eligen trastos a propósito, para que los muggles no los recojan. Desde hoy miraréis las botas abandonadas de otra manera.
 
 ## Objeto 5: vasija con niebla

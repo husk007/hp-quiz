@@ -14,7 +14,7 @@ Sur le toit de la banque Gringotts est assis un dragon qui, toutes les dix minut
 
 Les deux parcs sont reliés par le Poudlard Express. La vue par la fenêtre est différente à l’aller et au retour, il faut donc faire deux trajets. Il faut aussi un billet pour les deux parcs. Les sorciers ne connaissent peut-être rien à l’électronique, mais à la vente, si.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quelle attraction d’Orlando est la plus prise d’assaut par les fans ? La moto de Hagrid. On s’assied sur la selle ou dans le side-car, Hagrid parle dans un haut-parleur, Touffu attend en chemin, puis vient un passage où l’on roule en marche arrière. Hagrid affirme que c’était prévu.
 
 ## Des bancs qui bougent

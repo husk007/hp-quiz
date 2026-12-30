@@ -20,7 +20,7 @@ In the films she was mostly played by males, because they’re whiter and lighte
 
 **Mrs Figg’s cats.** There are many. The Dursleys’ neighbour used to show Harry photos of them, and he considered it a punishment. It turned out that she was watching over him at Dumbledore’s request, and the cats were helping.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Which animal in this story wasn’t an animal? Scabbers. He lived with the Weasleys for twelve years, first with Percy, then with Ron. An ordinary rat lives for three. Nobody did the maths.
 
 ## Other animals department

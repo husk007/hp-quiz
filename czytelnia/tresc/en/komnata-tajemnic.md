@@ -14,7 +14,7 @@ Defence Against the Dark Arts is taught by Gilderoy Lockhart. He’s won the awa
 
 His books describe true deeds. Just somebody else’s. He tracked down the heroes, wrote down their stories and wiped their memories. He really was good at the Memory Charm, as was unfortunately confirmed when he cast it with Ron’s broken wand.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > In this book Nearly Headless Nick celebrates his deathday. Which one? The five hundredth. At the party there was a cake in the shape of a tombstone and rotten salmon, so that the ghosts could get at least a hint of the taste.
 
 ## A potion with a cat hair

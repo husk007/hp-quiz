@@ -12,7 +12,7 @@ Aufmerksame Leser fragen an dieser Stelle, wozu dann der Rest der Mannschaft da 
 
 Das WM-Finale 1994. Bulgarien liegt gegen Irland mit 160 Punkten zurück. Viktor Krum sieht den Schnatz, fängt ihn und beendet das Spiel. Ergebnis: 170 zu 160 für Irland. Krum hatte den Schnatz in der Hand, Blut im Gesicht und ein verlorenes Finale. Er fand, es sei besser, auf eigene Art aufzuhören, als zu warten, bis es schlimmer wird. Fred und George hatten genau auf dieses Ergebnis gewettet. Man bezahlte sie mit Gold, das am Morgen verschwunden war.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Gibt es im Quidditch etwas Polnisches? Ja. Krums täuschender Sturzflug heißt Wronski-Bluff, nach Józef Wroński von den Grodzisk-Goblins. Die Fans aus Grodzisk sollten das öfter erwähnen.
 
 ## Geschichte: vom Vogel zum Ball

@@ -18,7 +18,7 @@ Every year Prof. Trelawney announces the death of one of the pupils. So far none
 
 It should be noted that two of Trelawney’s prophecies were real, and both changed the fate of the world. The professor remembers neither. She was replaced for a time by the centaur Firenze, whose lessons were held in a room turned into a forest, on the grass. His lecture can be summed up like this: the stars know, but they aren’t telling.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Ask for the headmaster’s full name. Albus Percival Wulfric Brian Dumbledore. Everyone gets as far as Wulfric, and nobody expects Brian.
 
 ## Item three: vacancy

@@ -14,7 +14,7 @@ Un lion, de l’écarlate, de l’or, une tour et le portrait de la Grosse Dame.
 
 Un blaireau. Un animal qui dort la plupart du temps, mais qui, une fois énervé, chasserait même un ours. Les Poufsouffle ont leur salle commune juste à côté des cuisines, douillette et bien chaude, et ils ne s’en vantent pas, car ils sont gentils, pas naïfs. Leur fantôme, le Moine Gras, pense que chacun mérite une seconde chance. Ils ont donné à l’école Cedric Diggory et ont produit moins de mages noirs que toutes les autres maisons.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel animal figure sur le blason de Serdaigle ? La moitié de la table criera que c’est un corbeau, parce que c’est ainsi dans les films. Dans les livres, c’est un aigle. Tu peux ramasser les paris tranquillement.
 
 ## Serdaigle : pas de mot de passe, une énigme

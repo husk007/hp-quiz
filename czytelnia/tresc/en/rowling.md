@@ -14,7 +14,7 @@ She studied French and Classics at Exeter, hence all those Latin spells. Then sh
 
 She came back to Britain with a tiny daughter, no job and a suitcase of notes. She settled in Edinburgh. She wrote in cafés while the baby slept in the pushchair. Legend has it that she did it because she had no heating. The author laughed at that: you go to a café for the coffee you don’t have to make yourself.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > What does the K in J.K. Rowling stand for? Kathleen, after her grandmother. She had no middle name, but the publisher wanted two initials so that boys wouldn’t notice the book was written by a woman.
 
 ## Twelve times no

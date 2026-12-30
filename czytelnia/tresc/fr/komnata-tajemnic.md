@@ -14,7 +14,7 @@ La défense contre les forces du Mal est enseignée par Gilderoy Lockhart. Il a 
 
 Ses livres décrivent de vrais exploits. Seulement, ce sont ceux des autres. Il retrouvait les héros, notait leurs histoires et leur effaçait la mémoire. Le sortilège d’Amnésie, il le maîtrisait vraiment, ce qui s’est confirmé, pour son malheur, quand il l’a lancé avec la baguette cassée de Ron.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Dans ce tome, Nick Quasi-Sans-Tête fête son anniversaire de mort. Lequel ? Le cinq centième. Il y avait à la fête un gâteau en forme de pierre tombale et du saumon pourri, pour que les fantômes sentent au moins un peu de goût.
 
 ## Une potion au poil de chat

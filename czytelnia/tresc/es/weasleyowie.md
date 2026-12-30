@@ -22,7 +22,7 @@ En la cocina cuelga un reloj con nueve agujas, una por persona. En vez de horas 
 
 **Ginny.** La pequeña y la única hija. Maestra del maleficio de los mocomurciélagos. Después jugó al quidditch profesional en las Arpías de Holyhead, donde solo juegan mujeres. Tenía seis hermanos mayores, y eran ellos los que le tenían miedo.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué supo Sirius Black por el periódico? «El Profeta» publicó una foto de los Weasley en Egipto, adonde fueron con el premio de un sorteo. En el hombro de Ron iba una rata a la que le faltaba un dedo. Así empezó el tercer libro.
 
 ## Departamento de desarrollo de productos

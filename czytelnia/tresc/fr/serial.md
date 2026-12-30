@@ -12,7 +12,7 @@ Environ quarante mille enfants se sont présentés pour les rôles principaux. H
 
 Daniel Radcliffe a écrit une lettre à son successeur. Il lui a souhaité de s’amuser encore plus que lui. Peu de gens au monde peuvent envoyer une telle lettre en sachant de quoi ils parlent.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Quel acteur des films a retrouvé son ancien rôle ? Warwick Davis. Il est de nouveau le professeur Flitwick. Vingt-cinq ans au même poste, du jamais vu de nos jours.
 
 ## La salle des professeurs après travaux

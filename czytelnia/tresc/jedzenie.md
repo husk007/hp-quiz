@@ -16,7 +16,7 @@ Zapraszamy do stołu. Karta dań świata czarodziejów, z komentarzem kogoś, kt
 
 Kto woli lokal z klimatem, znajdzie gospodę Pod Świńskim Łbem. Szklanki myto tam ostatnio dawno. Za barem stoi Aberforth Dumbledore, brat dyrektora, miłośnik kóz.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jaki jest ulubiony deser Harry’ego? Tarta z syropem. Potem czuł jej zapach w eliksirze miłosnym. Droga do serca faktycznie prowadziła przez żołądek.
 
 ## Kuchnia domowa

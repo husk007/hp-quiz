@@ -12,7 +12,7 @@ At this point an attentive reader will ask what the rest of the team is for. The
 
 The 1994 World Cup final. Bulgaria are losing to Ireland by 160 points. Viktor Krum sees the Snitch, catches it and ends the match. Result: 170 to 160 to Ireland. Krum had the Snitch in his hand, blood on his face and a lost final. He decided it was better to finish on his own terms than wait for it to get worse. Fred and George had bet on exactly that result. They were paid in gold that vanished in the morning.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Is there anything Polish in Quidditch? There is. Krum’s dive that fools the other Seeker is called the Wronski Feint, after Józef Wroński of the Grodzisk Goblins. Fans from Grodzisk should mention it more often.
 
 ## History: from bird to ball

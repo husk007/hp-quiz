@@ -10,7 +10,7 @@ Dumbledore fue a verlo cuando Tom tenía once años. El niño ya sabía hacer da
 
 Con las letras de «Tom Marvolo Riddle», su nombre en inglés, se puede formar «I am Lord Voldemort». Debió de pasarse mucho rato con un lápiz. La mayoría de la gente teme hasta pronunciar ese nombre y dice «Quien-tú-sabes». Pocos adolescentes se han inventado un mote que funcionara más allá del final del instituto.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿A qué le tenía más miedo Voldemort? A la muerte. No a Dumbledore ni a Harry. Todo lo demás de los siete libros es consecuencia de ese único miedo.
 
 ## Plan de jubilación

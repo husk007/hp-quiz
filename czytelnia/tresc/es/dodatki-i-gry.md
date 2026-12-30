@@ -12,7 +12,7 @@ Rowling preparó siete ejemplares escritos a mano. Seis los regaló a personas v
 
 «Animales fantásticos y dónde encontrarlos» es el libro de texto de Newt Scamander. «Quidditch a través de los tiempos» lo firma Kennilworthy Whisp. Los dos salieron en 2001, y los beneficios fueron para obras benéficas. En los márgenes del primero, Harry y Ron dejaron notas, entre ellas una sobre la acromántula. No es muy halagadora.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuántos colegios de magia hay en el mundo? La mayoría dirá tres. Son once. En el japonés Mahoutokoro las túnicas cambian de color según los progresos, y el brasileño Castelobruxo está en la selva tropical y es famoso por la herbología.
 
 ## Un curso en el colegio sin Harry

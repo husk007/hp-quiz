@@ -12,7 +12,7 @@ L’attrapeur ne fait rien de tout cela. Il vole, cherche des yeux le Vif d’or
 
 Finale de la Coupe du monde 1994. La Bulgarie a 160 points de retard sur l’Irlande. Viktor Krum voit le Vif d’or, l’attrape et met fin au match. Résultat : 170 à 160 pour l’Irlande. Krum avait le Vif d’or dans la main, du sang sur le visage et une finale perdue. Il a jugé qu’il valait mieux finir à sa façon qu’attendre que ce soit pire. Fred et George avaient parié exactement sur ce résultat. On les a payés avec de l’or qui avait disparu au matin.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Y a-t-il quelque chose de polonais dans le Quidditch ? Oui. Le plongeon trompeur de Krum s’appelle la feinte de Wronski, d’après Józef Wroński, des Gobelins de Grodzisk. Les supporters de Grodzisk devraient le dire plus souvent.
 
 ## Histoire : de l’oiseau à la balle

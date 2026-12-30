@@ -8,7 +8,7 @@ Jacob es un nomaj. Así llaman en América a los muggles. Veterano de guerra, ob
 
 La hermana de Queenie, Tina, trabajaba de auror en el MACUSA, el equivalente americano del Ministerio. Intenta detener a Newt. Luego se casa con él. Cada pareja empieza a su manera.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > El único Óscar para las películas del mundo de Harry Potter. ¿Por qué? Por el vestuario de «Animales fantásticos». Se lo llevó Colleen Atwood. Las ocho películas con Harry no ganaron ninguno.
 
 ## Segunda película: París

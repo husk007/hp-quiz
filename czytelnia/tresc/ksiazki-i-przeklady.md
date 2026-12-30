@@ -12,7 +12,7 @@ Po polsku książka ukazała się w 2000 roku w poznańskiej Media Rodzinie. Prz
 
 Tłumacz takiej serii ma trudno. Pisze o rzeczy z pierwszego tomu, nie wiedząc, że w szóstym okaże się ona kluczowa. Autorka nie zdradza, terminy gonią, a pod oknem czekają czytelnicy w pelerynach. Na końcu tomów Polkowski dołączał słowniczek i wyjaśniał, skąd co się wzięło. Wielu z nas nauczyło się z niego więcej angielskiego niż w szkole.
 
-> **Do rzucenia przy stole**
+> **Z karty czekoladowej żaby**
 > Jak ma na drugie imię Voldemort we Francji? Elvis. Tom Elvis Jedusor układa się w „Je suis Voldemort”. Najgroźniejszy czarnoksiężnik stulecia nosi imię króla rock and rolla.
 
 ## Wycieczka po słownikach

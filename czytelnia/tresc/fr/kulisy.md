@@ -12,7 +12,7 @@ Harry a usé environ 160 paires de lunettes et une soixantaine de baguettes. Les
 
 Pour la scène du saule, on a détruit quatorze Ford Anglia. L’arbre était une vraie machine hydraulique et il frappait pour de bon. Quelque part en Angleterre vit un collectionneur de vieilles Ford qui ne peut toujours pas regarder le deuxième film.
 
-> **À glisser à table**
+> **Sur la carte d’une Chocogrenouille**
 > Pourquoi Harry n’a-t-il pas les yeux verts dans les films ? Parce que les lentilles irritaient les yeux de Radcliffe. L’autrice a accepté le bleu, pourvu qu’ils ressemblent à ceux de sa mère. Puis la petite Lily du film a été jouée par une fillette aux yeux marron. C’était presque ça.
 
 ## L’échelle impressionne

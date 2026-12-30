@@ -24,7 +24,7 @@ Bilius viene de un tío que, según dicen, vio al Grim y murió al día siguient
 
 Ron es el sexto de siete y todo lo hereda. Tiene la varita de Charlie, la rata de Percy y un complejo por todos los demás. Aun así, sale al tablero de ajedrez y se deja comer, porque hace falta. En sexto defiende los aros de Gryffindor, y Slytherin le canta una canción. Al final de la temporada ya la canta Gryffindor.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Cuál es el segundo nombre de Hermione? Jean. Se sabe por el testamento de Dumbledore. Antes la autora decía que era Jane, pero Jane es también el segundo nombre de Dolores Umbridge.
 
 ## Hermione Jean Granger

@@ -16,7 +16,7 @@ Cada arreglo estropea otra cosa. Una vez desaparece el matrimonio de Ron y Hermi
 
 Los ayuda Delphi, una chica con las puntas del pelo azules. Resulta ser hija de Voldemort y de Bellatrix. Los fans leyeron esa frase varias veces, y algunos la siguen leyendo.
 
-> **Para soltar en la mesa**
+> **Del cromo de una rana de chocolate**
 > ¿Qué personaje inofensivo de los libros resulta aquí aterrador? La señora del carrito de dulces. Vigila que nadie se baje del tren antes de Hogwarts y lanza empanadas explosivas. Trabaja allí desde los años treinta del siglo XIX y está harta.
 
 ## Los adultos

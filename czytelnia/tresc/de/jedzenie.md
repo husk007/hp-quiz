@@ -16,7 +16,7 @@ Bitte zu Tisch. Die Speisekarte der Zaubererwelt, kommentiert von jemandem, der 
 
 Wer lieber ein Lokal mit Atmosphäre mag, geht in den Eberkopf. Die Gläser hat man dort zuletzt vor langer Zeit gespült. Hinter der Theke steht Aberforth Dumbledore, Bruder des Schulleiters und Freund der Ziegen.
 
-> **Zum Einwerfen am Tisch**
+> **Von der Schokofrosch-Karte**
 > Was ist Harrys Lieblingsnachtisch? Siruptorte. Später roch er sie im Liebestrank. Der Weg zum Herzen führte tatsächlich durch den Magen.
 
 ## Hausmannskost

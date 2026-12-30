@@ -12,7 +12,7 @@ At the zoo Harry had a chat with a boa constrictor. The snake was polite, the gl
 
 In the end the letter was delivered in person. The courier was over two metres tall, took the door off along with the hinges and handed Harry a slightly sat-on cake. Dudley got a pig’s tail from him. Hagrid explained that he’d been aiming for a whole pig, but the boy was so close already that there wasn’t much left to do.
 
-> **To drop at the table**
+> **From a Chocolate Frog card**
 > Who in the first book is a real historical figure? Nicolas Flamel. He was a Parisian scribe and died in 1418. Officially, at least.
 
 ## School rules, short version
