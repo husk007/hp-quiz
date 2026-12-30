@@ -18,8 +18,7 @@ export const credit = '<footer class="credit">Wykonanie: <img class="on-light" s
 export function joinUrl(code) {
   const u = new URL(location.href);
   u.hash = '';
-  u.searchParams.delete('host');
-  u.searchParams.delete('tv');
+  for (const key of ['host', 'tv', 'gra', 'sprawdz']) u.searchParams.delete(key);
   u.searchParams.set('g', code);
   return u.href;
 }
@@ -38,7 +37,7 @@ export function optionList(options, correct, choices) {
 export const closedText = (why) => (why === '24h' ? 'Gry zamykają się same po 24 godzinach.' : 'Zamknęła ją osoba, która ją założyła.');
 export function goHome() {
   const u = new URL(location.href);
-  for (const key of ['host', 'g', 'tv']) u.searchParams.delete(key);
+  for (const key of ['host', 'g', 'tv', 'gra', 'sprawdz']) u.searchParams.delete(key);
   location.href = u.href;
 }
 /** Przypadkowy gest „wstecz” najpierw pyta, zamiast od razu wyrzucać z gry. */

@@ -21,7 +21,7 @@ await play(async () => {
   await p.goto(base);
   await noOverflow(p, 'strona główna');
   await shot(p, 'czyt-start');
-  await p.click('.shelf');
+  await p.click('#czytelnia');
   await p.waitForURL('**/hp-quiz/czytelnia/');
   const karty = p.locator('.karty li:visible');
   assert.equal(await karty.count(), gotowe.length);
@@ -59,7 +59,7 @@ await play(async () => {
   assert.equal(await p.locator('.obok .next').count(), 0);
   await p.click('#powrot');
   await p.waitForURL(base);
-  await p.locator('#host').waitFor();
+  await p.locator('.tile').first().waitFor();
   assert.deepEqual(brak, []);
   console.log('✓ artykuły: śródtytuły, sąsiedzi i powrót do quizu');
 
