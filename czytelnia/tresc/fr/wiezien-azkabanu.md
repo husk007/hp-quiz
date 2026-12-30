@@ -39,5 +39,5 @@ Toute l’année, Hermione avait remonté le temps pour suivre trois cours à la
 
 Il dit ensuite qu’il savait pouvoir y arriver, puisqu’il l’avait déjà fait. La phrase la plus embrouillée et la plus belle sur la confiance en soi de toute la littérature pour enfants.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le ministère a remis un appareil à voyager dans le temps à une fille de treize ans, parce qu’elle tenait beaucoup à suivre l’arithmancie. Elle l’a obtenu après de nombreuses lettres de sa professeure. Pour signer une sortie au village, on n’a trouvé personne.

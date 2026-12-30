@@ -35,5 +35,5 @@ Lily Potter aurait pu s’enfuir, et elle s’est placée entre lui et l’enfan
 
 Voldemort a pris cela pour un accident du travail. Les années suivantes, il a négligé la même chose sous diverses formes : un elfe, la mère de Drago, un homme qui aimait Lily depuis l’enfance. Dumbledore répétait qu’il ne comprend pas l’amour et que, pour cette raison, il ne le voit pas. Et, pire pour lui, il ne l’a pas inscrit dans ses notes.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le mage noir le plus dangereux du monde a passé dix-sept ans à essayer de vaincre un garçon. Il avait une armée, un serpent, des Détraqueurs et une baguette invincible. Le garçon avait un sortilège de Désarmement et deux amis.

@@ -33,7 +33,7 @@ A second series was ordered before the first had even premiered, and it’s to t
 
 That means the children who are watching Privet Drive on their parents’ laps today will go to their own sofa for the Battle of Hogwarts. It was more or less the same with us.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The owl in the series is sometimes a robot. Ten were made, each with about thirty-six thousand feathers. Somebody stuck them on. If you’re having a bad day at work, think of the person who’s just starting owl number nine.
 
 ## The table agreement

@@ -37,5 +37,5 @@ Ostatni tom sprzedał się w pierwszą dobę w około 11 milionach egzemplarzy, 
 
 Cała seria przekroczyła 600 milionów. Najchudszy jest pierwszy tom, siedemnaście rozdziałów. Najgrubszy piąty, którym można podeprzeć szafę.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Jim Kay zilustrował pięć tomów i na każdy potrzebował coraz więcej czasu. Trudno się dziwić. Proszę spróbować namalować każdą cegłę Pokątnej i nie zwariować.

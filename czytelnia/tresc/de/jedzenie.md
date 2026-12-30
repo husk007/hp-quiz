@@ -33,7 +33,7 @@ Dumbledore hat einfachere Bedürfnisse: Zitronenbrausebonbons. Im ersten Kapitel
 
 **Säuredrops** können ein Loch in die Zunge brennen. Ron weiß das, denn als Kind bekam er einen von seinen Brüdern. Der Honigtopf verkauft sie ganz legal.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Das wirksamste Mittel gegen ein Monster, das die Lebensfreude aussaugt, ist eine Tafel Schokolade. Kein Zauber, kein Trank, einfach Schokolade. Liebe Ärzte, bitte zur Kenntnis nehmen.
 
 ## Für zu Hause

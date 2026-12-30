@@ -37,7 +37,7 @@ Then there’s a white station, Dumbledore and a talk. Harry could get on a trai
 
 Neville pulls the sword out of the burning Hat and kills Nagini. Molly Weasley faces Bellatrix to defend her daughter, and wins.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Everything is decided by property law. The Elder Wand belonged to Draco, because he’d disarmed the headmaster, and then to Harry, because he’d snatched a completely different one from Draco. The most powerful dark wizard in the world lost because he hadn’t checked the land register.
 
 ## Nineteen years later

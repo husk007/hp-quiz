@@ -35,7 +35,7 @@ Labirynt. Harry i Cedrik docierają do Pucharu jednocześnie i żaden nie chce g
 
 Tu kończą się żarty. Cedrik ginie w jednej linijce, a Voldemort wraca do ciała. Od tej strony seria jest dla starszych. Harry wraca z ciałem kolegi, bo go o to poprosił.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Cały rok lekcji prowadził śmierciożerca przebrany za najbardziej nieufnego człowieka w kraju. Powtarzał „stała czujność” i co godzinę pił z własnej butelki eliksir. Nikt nie pomyślał, że to podejrzane, bo był przecież podejrzliwy.
 
 Wygraną, tysiąc galeonów, Harry oddał bliźniakom. Poprosił, żeby otworzyli sklep z żartami, bo niedługo wszystkim będą bardzo potrzebne.

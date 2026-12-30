@@ -31,7 +31,7 @@ Założyciel, Salazar Slytherin, pokłócił się z pozostałą trójką o to, k
 
 Uczciwie trzeba dodać, że nie każdy łotr pochodził stąd. Zdrajca Potterów nosił szkarłatny szalik Gryffindoru.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Punkty odejmuje się całemu domowi. Jedenastolatek spóźni się na eliksiry, a dwustu osobom ubywa rubinów. Pedagodzy mają na to określenie, ale nie nadaje się ono do Czytelni.
 
 ## Więc gdzie ty?

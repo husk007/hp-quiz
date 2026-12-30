@@ -37,5 +37,5 @@ Del último libro se vendieron en el primer día unos 11 millones de ejemplares,
 
 La saga entera ha superado los 600 millones. El más delgado es el primer tomo, diecisiete capítulos. El más gordo es el quinto, que sirve para calzar un armario.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Jim Kay ilustró cinco tomos y para cada uno necesitaba más tiempo. No es de extrañar. Intentad pintar cada ladrillo del callejón Diagon sin volveros locos.

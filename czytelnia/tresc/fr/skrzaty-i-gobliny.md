@@ -39,5 +39,5 @@ Selon les gobelins, un objet appartient pour toujours à celui qui l’a fabriqu
 
 **Les fantômes** sont des gens qui ont eu peur d’aller plus loin. Nick Quasi-Sans-Tête l’a raconté à Harry avec honte.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Dans le hall du ministère se dressait une fontaine dorée : un sorcier et, autour de lui, un gobelin, un centaure et un elfe, tous le regardant avec admiration. Un centaure regardant un humain avec admiration. Le sculpteur n’en avait jamais rencontré un seul.

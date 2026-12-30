@@ -39,5 +39,5 @@ Les élèves de première année arrivent en barque, menés par Hagrid et sa lan
 
 Le tout se trouve en Écosse. Un Moldu ne verra qu’une ruine avec un panneau annonçant un risque d’effondrement. Si un jour, en excursion, vous tombez sur une telle ruine, essayez au moins de chatouiller la poire.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Quatre des plus grands sorciers de l’époque ont construit une école pour enfants il y a plus de mille ans. Ils ont pensé à un plafond étoilé et à des escaliers mobiles. L’un d’eux a ajouté un serpent dans la plomberie. La réception des travaux n’a donné lieu à aucune remarque.

@@ -35,5 +35,5 @@ Cedric Diggory, also **Robert Pattinson**, wurde später Vampir und Batman. **Da
 
 Evanna Lynch schrieb als Kind Briefe an Rowling, in einer für sie sehr schweren Zeit. Ein paar Jahre später stand sie mit fünfzehntausend Mädchen in der Schlange und bekam die Rolle der Luna. Die Radieschen-Ohrringe hat sie selbst gemacht. Der Produzent sagte, andere hätten Luna spielen können, aber sie war Luna.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Robin Williams wollte unbedingt in diesen Filmen mitspielen. Es ging nicht, weil die Besetzung aus Briten und Iren bestehen sollte. James und Oliver Phelps, von Natur aus dunkelhaarig, durften dafür Rotschöpfe spielen. Die Haarfarbe kann man ändern. Den Akzent auch, aber das wollte niemand riskieren.

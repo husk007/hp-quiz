@@ -35,5 +35,5 @@ Kontrola celna, Nowy Jork, 1926 rok. Pan Skamander ma brązową walizkę z klamr
 
 Chrapaków krętorogich. Luna Lovegood wierzyła w nie całym sercem, Hermiona ani trochę. Luna została potem przyrodniczką i wyszła za wnuka Newta. Po latach poszukiwań przyznała, że chyba jednak nie istnieją. Hermiona podobno nic nie powiedziała, co musiało ją kosztować dużo.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Newta chciano wyrzucić ze szkoły przez stworzenie, które naraziło kogoś na niebezpieczeństwo. Potem napisał podręcznik i ta sama szkoła wpisała go na listę lektur. Puchoni nie trzaskają drzwiami, tylko wracają jako obowiązkowa literatura.

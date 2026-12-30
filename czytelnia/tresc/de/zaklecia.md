@@ -47,5 +47,5 @@ Bei einem Irrwicht ist es leichter: Riddikulus, und man muss ihn auslachen. Die 
 
 Sie macht kein Abendessen aus nichts. Das verbietet Gamps Gesetz der elementaren Transfiguration, und deshalb aßen die drei im Zelt Pilze und stritten sich. Tote weckt sie auch nicht auf. Dafür gibt es kein Wort, obwohl die Größten danach gesucht haben.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Sechstklässler lernen, ohne Worte zu zaubern. Hogwarts hat ihnen jahrelang die richtige Aussprache beigebracht und ihnen dann gesagt, sie sollen den Mund halten.

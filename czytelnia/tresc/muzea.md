@@ -31,7 +31,7 @@ Na Leicester Square w Londynie stoi pomnik Harry’ego na miotle, na placu, gdzi
 
 W Nowym Jorku od 2021 roku działa ogromny sklep, w którym wita gości feniks Fawkes wielkości małego samochodu. Technicznie to nie jest muzeum. Technicznie można tam też spędzić pół dnia.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W połowie zwiedzania Leavesden sprzedają kremowe piwo. Setki osób wychodzą z wąsami z piany, robią sobie zdjęcie i nikt nikomu nic nie mówi. Dlatego na fotografiach z Hogwartu połowa rodzin wygląda jak Hagrid.
 
 ## Czego nie znajdziesz

@@ -31,7 +31,7 @@ Der Gründer, Salazar Slytherin, zerstritt sich mit den drei anderen darüber, w
 
 Fairerweise muss man sagen, dass nicht jeder Schurke von hier kam. Der Verräter der Potters trug den scharlachroten Schal von Gryffindor.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Punkte werden dem ganzen Haus abgezogen. Ein Elfjähriger kommt zu spät zu Zaubertränke, und zweihundert Leute verlieren Rubine. Pädagogen haben dafür ein Wort, aber es eignet sich nicht für die Verbotene Abteilung.
 
 ## Und wohin gehörst du?

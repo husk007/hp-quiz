@@ -37,7 +37,7 @@ In den Filmen spielten sie vor allem Männchen, weil die weißer und leichter si
 
 Der Phönix Fawkes wohnt im Büro. Wenn er alt wird, sieht er furchtbar aus, dann geht er in Flammen auf und fängt als Küken von vorn an. Harry kam genau in diesem Moment herein und war ein paar Sekunden lang sicher, er hätte versehentlich das Haustier des Schulleiters verbrannt. Als Dumbledore starb, sang Fawkes über dem Schloss und flog davon. Er kam nie zurück.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Die Schulordnung verbietet Hunde, aber ein Laden in der Winkelgasse verkauft Elfjährigen Raubvögel mit Krallen. Fürs Schlafzimmer.
 
 ## Wen soll man nehmen

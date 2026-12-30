@@ -35,7 +35,7 @@ Behind it all is a notebook. Lucius Malfoy slipped it to Ginny in the bookshop, 
 
 For the fight Harry is given a hat and a phoenix. It looks like a poor joke, until a sword falls out of the hat and the bird pecks out the beast’s eyes. Fawkes’s tears heal the venomous wound, and the diary dies, stabbed with a fang.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Hagrid had been expelled fifty years earlier for raising a giant spider in a cupboard. They decided it was the monster from the Chamber. A mistake in the investigation, but you can’t say they didn’t find anything in the cupboard.
 
 At the end Harry puts a sock into the diary and hands it to Malfoy. Malfoy throws it at Dobby. The elf has received clothes from his master and is free. The cheapest victory in the whole series: one sock, not even a pair.

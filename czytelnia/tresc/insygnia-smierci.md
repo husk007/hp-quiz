@@ -37,7 +37,7 @@ Potem jest biały dworzec, Dumbledore i rozmowa. Harry mógłby wsiąść w poci
 
 Neville wyciąga miecz z płonącej Tiary i zabija Nagini. Molly Weasley staje naprzeciw Bellatriks w obronie córki i wygrywa.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > O wszystkim decyduje prawo własności. Czarna Różdżka należała do Dracona, bo rozbroił dyrektora, a potem do Harry’ego, bo wyrwał Draconowi zupełnie inną. Najpotężniejszy czarnoksiężnik świata przegrał, bo nie sprawdził księgi wieczystej.
 
 ## Dziewiętnaście lat później

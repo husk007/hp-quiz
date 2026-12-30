@@ -31,7 +31,7 @@ Les illusions se font en direct, à quelques mètres du spectateur. Des gens ent
 
 La première Hermione sur scène fut Noma Dumezweni. À Hambourg, on a joué en allemand, et c’était la première version dans une autre langue que l’anglais. En novembre 2025, Tom Felton est revenu, à Broadway. Il est de nouveau Drago, mais cette fois adulte et père d’un fils. On dit qu’à son entrée le public applaudit si longtemps que le reste de la troupe a le temps de s’asseoir.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Pendant dix ans, la version londonienne comptait deux parties, et il fallait passer la journée entière au théâtre, avec une pause pour manger. À l’automne 2026, on l’a réduite à une seule soirée. On a utilisé pour cela des ciseaux, et non un Retourneur de Temps.
 
 ## Est-ce que cela compte

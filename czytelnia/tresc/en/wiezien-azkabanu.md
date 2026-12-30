@@ -39,5 +39,5 @@ All year Hermione has been turning back time to attend three lessons at once. No
 
 Afterwards he says that he knew he could do it, because he’d already done it. The most tangled and the loveliest sentence about believing in yourself in all of children’s literature.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The Ministry issued a time-travel device to a thirteen-year-old, because she very much wanted to go to Arithmancy. She got it after many letters from her professor. For a signature under a trip to the village, nobody could be found.

@@ -33,7 +33,7 @@ Die Potters brauchten in ihrem Versteck einen Geheimniswahrer, jemanden, der als
 
 Peter lieferte seine Freunde an Voldemort aus, täuschte den eigenen Tod vor und verschwand als Ratte im Kanal. Sirius saß zwölf Jahre in Askaban für etwas, das er nicht getan hatte. Er wurde nicht verrückt, weil er wusste, dass er unschuldig war, und einen Gedanken, der nicht fröhlich ist, können Dementoren nicht nehmen.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Der meistgesuchte Verräter des Landes versteckte sich in Rons Schlafzimmer und lebte von Krümeln. Fred und George hatten eine Karte, auf der sein Name stand, und fragten ihren Bruder kein einziges Mal, mit wem er schläft.
 
 ## Unheil angerichtet

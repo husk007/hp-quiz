@@ -41,5 +41,5 @@ Hay además conciertos: en una pantalla enorme la película, y debajo una orques
 
 En 2024 Daniel Radcliffe ganó un premio Tony por un musical. Cantaba, y muy bien. La Señora Gorda del cuadro debería tomar clases con él.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Cada 1 de septiembre una multitud cuenta atrás en King’s Cross hasta las once y saluda a un tren que no existe. El panel de salidas muestra a veces el expreso de Hogwarts. Los pasajeros que van a Leeds fingen que es normal.

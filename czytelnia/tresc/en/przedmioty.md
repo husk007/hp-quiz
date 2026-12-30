@@ -41,7 +41,7 @@ Small, a lady’s, and when shaken it sounds like a warehouse. Inside: a tent, a
 
 The Elder Wand we leave in the tomb. According to the tale, Death made it for a certain braggart, and every owner since has come to a bad end. The pendant with the sign of a triangle, a circle and a line has been returned to Mr Lovegood. Viktor Krum wanted to fight him over it at the wedding, because he remembered the sign from another, worse story.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Rita Skeeter lost her Quick-Quotes Quill here. We said “good morning”. The quill wrote: “Broken by loneliness, the office clerk barely manages to hide his tears”.
 
 Please go home by Floo powder. Throw a pinch into the fire, step in and state the address clearly. Clearly! Persons who sneezed may be collected from Knockturn Alley on Tuesdays.

@@ -33,7 +33,7 @@ U Ollivandera odbywa się mały pokaz: z grupy wybierana jest jedna osoba i to r
 
 Kilka milionów ludzi rocznie płaci za to, żeby zobaczyć, jak Umbridge ma kłopoty. Trudno o czystszą ludzką radość.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W całym parku jest upał, a sprzedaje się grube szaliki w barwach domów. Schodzą świetnie. Magia ma swoje granice, zdrowy rozsądek również.
 
 ## Dla porządku

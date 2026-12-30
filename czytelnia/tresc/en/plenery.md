@@ -33,7 +33,7 @@ Harry talked to the snake at London Zoo. The boa from the book was replaced in t
 
 Shell Cottage and Dobby’s grave stood on the Welsh beach of Freshwater West. The house was taken away, and what’s left is sand and pebbles with messages. Fans used to leave socks there too, but the beach’s keepers asked them to stop, because they harm wildlife. Dobby would surely understand. You can always put the sock on somebody there and then.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > In Edinburgh, in Greyfriars Kirkyard, lies Thomas Riddell. He died in 1806 and never did anything to anyone. Today crowds visit him, because his name is almost the same as Voldemort’s.
 
 ## The place she never went to

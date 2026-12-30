@@ -29,7 +29,7 @@ A Fluffy, el perro, lo duerme cualquier musiquilla. Hagrid se lo soltó a un des
 
 Al final esperaba el profesor Quirrell. Bajo el turbante, en la nuca, llevaba la cara de Voldemort. Eso explica muchas cosas, por ejemplo el olor a ajo y que nunca diera la espalda a la clase.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El espejo de Oesed muestra el deseo más profundo. Harry ve a sus padres. Dumbledore, el mago más poderoso de su época, asegura que se ve a sí mismo con un par de calcetines calentitos.
 
 ## Los últimos diez puntos

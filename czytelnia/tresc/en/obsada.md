@@ -35,5 +35,5 @@ Cedric Diggory, that is, **Robert Pattinson**, later became a vampire and Batman
 
 As a child, during a very hard time for her, Evanna Lynch wrote letters to Rowling. A few years later she queued with fifteen thousand girls and got the part of Luna. She made the radish earrings herself. The producer said that others could play Luna, but she was Luna.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Robin Williams very much wanted to be in these films. He couldn’t, because the cast was to be British and Irish. James and Oliver Phelps, dark-haired by nature, got to play redheads. You can change your hair colour. Your accent too, but nobody wanted to risk it.

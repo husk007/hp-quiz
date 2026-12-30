@@ -35,7 +35,7 @@ Un labyrinthe. Harry et Cedric atteignent le Trophée en même temps, et aucun n
 
 Ici, on ne plaisante plus. Cedric meurt en une seule ligne, et Voldemort retrouve un corps. À partir de cette page, la série est pour les plus grands. Harry revient avec le corps de son camarade, parce que celui-ci le lui a demandé.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Toute l’année, les cours ont été donnés par un Mangemort déguisé en l’homme le plus méfiant du pays. Il répétait « vigilance constante » et buvait toutes les heures une potion dans sa propre flasque. Personne n’a trouvé cela suspect, puisque c’était lui qui soupçonnait les autres.
 
 Le prix, mille Gallions, Harry l’a donné aux jumeaux. Il leur a demandé d’ouvrir un magasin de farces, car bientôt tout le monde en aurait grand besoin.

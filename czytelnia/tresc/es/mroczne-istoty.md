@@ -39,7 +39,7 @@ El hombre lobo no elige su suerte. La poción de matalobos permite conservar la 
 
 Para relajarnos, Sanguini, el vampiro. Fue a la fiesta de Slughorn, miraba a las alumnas con hambre, y su acompañante le dio una empanadilla y le dijo que se portara bien. Funcionó.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Sirius escapó de la prisión mejor vigilada del mundo porque adelgazó y se convirtió en perro. Los guardias notaron que el preso se había vuelto algo menos complicado y dieron por hecho que se había vuelto loco, como todos.
 
 ## Qué meter en la mochila

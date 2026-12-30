@@ -31,7 +31,7 @@ Sur Leicester Square, à Londres, une statue montre Harry sur son balai, sur la 
 
 À New York, depuis 2021, un immense magasin accueille ses visiteurs avec Fumseck, un phénix de la taille d’une petite voiture. Techniquement, ce n’est pas un musée. Techniquement, on peut y passer aussi une demi-journée.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Au milieu de la visite de Leavesden, on vend de la Bièraubeurre. Des centaines de personnes ressortent avec une moustache de mousse, se prennent en photo, et personne ne dit rien à personne. C’est pourquoi, sur les photos de Poudlard, la moitié des familles ressemble à Hagrid.
 
 ## Ce que tu ne trouveras pas

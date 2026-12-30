@@ -35,7 +35,7 @@ Avisa a Charlie Weasley. Trabaja con dragones en Rumanía y tiene amigos que ven
 
 Un hechizo no basta, la piel los rechaza. Los profesionales trabajan en grupo y lanzan varios a la vez. Si estás solo, tienes catorce años y te mira todo el colegio, llama a una escoba. Vuela hasta que el dragón se levante del nido. Luego coge el huevo dorado y huye. Harry lo hizo en el menor tiempo de todos, lo que demuestra las pocas ganas que tenía de estar allí.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Al dragón que vigilaba las cámaras de Gringotts los duendes lo adiestraron con cachivaches ruidosos, para que asociara el sonido con el dolor. Los tres amigos escaparon sobre su lomo por el techo del banco. Estaba medio ciego, llevaba años sin ver el cielo, y aun así sabía exactamente dónde estaba.
 
 ## Un final para gente sensata

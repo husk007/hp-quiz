@@ -45,7 +45,7 @@ Einzeln hätte jeder von ihnen Ärger. Zusammen haben sie ihn jedes Jahr, meist 
 
 Die Arbeitsteilung ist einfach. Hermine weiß, was zu tun ist. Harry tut es. Ron sagt währenddessen etwas, wodurch die anderen beiden nicht durchdrehen, und erst wenn er fehlt, merkt man, wie wichtig das war. Nachdem er im siebten Band gegangen ist, wird es im Zelt so still, dass man den Regen hört.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Am Anfang des ersten Jahres kannten sie sich zwei Monate, und Hermine log für sie eine Lehrerin an: Sie habe den Troll selbst gesucht. Die ordentlichste Schülerin der Schule, ihre erste Lüge, und dann gleich so eine.
 
 ## Schlussbemerkung der Kommission

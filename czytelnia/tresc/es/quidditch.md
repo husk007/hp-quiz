@@ -31,7 +31,7 @@ El capitán, Oliver Wood, despertaba a los jugadores antes del alba y les dibuja
 
 Ron es de los Chudley Cannons. Ganaron la liga por última vez en 1892. El lema del club, «Venceremos», se cambió por «Crucemos los dedos y esperemos lo mejor». Los hinchas de la selección polaca de fútbol asienten ahora con comprensión.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En la vida real también se juega. Se corre con un palo entre las piernas, y la snitch va enganchada a los pantalones de una persona neutral que huye. Desde 2022 el deporte se llama quadball, tiene mundiales y árbitros completamente serios.
 
 ## El pitido final

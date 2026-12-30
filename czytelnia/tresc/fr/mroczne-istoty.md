@@ -39,7 +39,7 @@ Un loup-garou ne choisit pas son sort. La potion Tue-Loup permet de garder sa ra
 
 Pour se détendre, voici Sanguini, le vampire. Il est venu à la fête de Slughorn, regardait les élèves d’un œil affamé, et son accompagnateur lui a donné un petit pâté en lui disant d’être sage. Cela a marché.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Sirius s’est évadé de la prison la mieux gardée du monde parce qu’il avait maigri et s’était changé en chien. Les gardiens ont senti que le prisonnier était devenu un peu moins compliqué et en ont conclu qu’il était fou, comme tout le monde.
 
 ## Que mettre dans son sac

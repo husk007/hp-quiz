@@ -39,5 +39,5 @@ Nach Ansicht der Kobolde gehört ein Ding für immer dem, der es gemacht hat. De
 
 **Geister** sind Menschen, die Angst hatten weiterzugehen. Der Fast Kopflose Nick erzählte Harry das voller Scham.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > In der Eingangshalle des Ministeriums stand ein goldener Brunnen: ein Zauberer und um ihn herum ein Kobold, ein Zentaur und ein Elf, die ihn alle bewundernd anschauen. Ein Zentaur, der einen Menschen bewundernd anschaut. Der Bildhauer war noch nie einem begegnet.

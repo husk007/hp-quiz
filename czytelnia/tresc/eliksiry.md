@@ -41,5 +41,5 @@ Harry udał, że dolał go Ronowi do soku przed meczem. Ron obronił wszystko. W
 
 **Mimbulus mimbletonia** Neville’a wygląda jak kaktus z wrzodami. Dotknięty tryska śmierdzącym sokiem. Neville był z niego bardzo dumny i słusznie: chłopak, który wysadzał kotły, został w końcu profesorem zielarstwa.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Dumbledore odkrył dwanaście zastosowań smoczej krwi. Dwunaste to podobno środek do czyszczenia piekarników. Badania trwały lata, a pani domu mogła powiedzieć to samo o occie.

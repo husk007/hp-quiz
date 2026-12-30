@@ -33,7 +33,7 @@ Ukrywający się Potterowie potrzebowali Strażnika Tajemnicy, kogoś, kto jako 
 
 Peter wydał przyjaciół Voldemortowi, upozorował własną śmierć i zniknął w kanale jako szczur. Syriusz spędził w Azkabanie dwanaście lat za nie swoją winę. Nie oszalał, bo wiedział, że jest niewinny, a dementorzy nie umieją zabrać myśli, która nie jest radosna.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Najbardziej poszukiwany zdrajca kraju ukrywał się w sypialni Rona i żywił się okruchami. Fred i George mieli mapę, na której widać było jego nazwisko, i ani razu nie zapytali brata, z kim śpi.
 
 ## Koniec psot

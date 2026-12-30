@@ -47,5 +47,5 @@ A Boggart is easier: Riddikulus, and you have to laugh at it. So the author desi
 
 It won’t make dinner out of nothing. That’s forbidden by Gamp’s Law of Elemental Transfiguration, which is why the three in the tent ate mushrooms and quarrelled. Nor will it wake the dead. There’s no word for that, though the greatest have looked for one.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Sixth-years learn to cast spells without speaking. Hogwarts spent years teaching them proper pronunciation and then told them to shut up.

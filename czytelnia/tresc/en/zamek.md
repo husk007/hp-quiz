@@ -39,5 +39,5 @@ First-years arrive in little boats, led by Hagrid with a lantern. In the lake li
 
 The whole thing is in Scotland. A Muggle will see only a ruin with a sign saying danger, do not enter, unsafe. If you ever come across a ruin like that on a trip, at least try to tickle the pear.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Four of the greatest wizards of the age built a school for children over a thousand years ago. They thought of a ceiling with stars and moving staircases. One of them added a snake in the plumbing. The building passed its final inspection without comment.

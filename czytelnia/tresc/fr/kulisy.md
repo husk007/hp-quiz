@@ -29,7 +29,7 @@ Les jeunes acteurs avaient des cours normaux tous les jours. Le matin, les maths
 
 Avant le troisième film, le réalisateur Alfonso Cuarón a demandé au trio une rédaction sur leurs personnages. Emma Watson a rendu seize pages. Daniel Radcliffe, une. Rupert Grint, rien, en expliquant que Ron n’aurait rien rendu non plus. Tous trois ont obtenu le rôle qu’ils avaient déjà, et tous trois ont répondu le mieux possible.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Dans la scène de la nuit dans la Grande Salle, quelqu’un a glissé dans le sac de couchage de Radcliffe une machine à bruits malpolis. La télécommande était dans la main d’Alan Rickman. Oui, le sérieux. Oui, en costume de Rogue.
 
 ## Ceux qu’on ne voit pas

@@ -39,5 +39,5 @@ Durante todo el curso Hermione había retrocedido en el tiempo para ir a tres cl
 
 Después dice que sabía que podría hacerlo, porque ya lo había hecho. La frase más enrevesada y más bonita sobre creer en uno mismo de la literatura infantil.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El Ministerio le entregó un aparato para viajar en el tiempo a una niña de trece años porque tenía muchas ganas de ir a Aritmancia. Lo consiguió tras muchas cartas de su profesora. Para firmar una excursión al pueblo no se encontró a nadie.

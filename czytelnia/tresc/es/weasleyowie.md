@@ -33,7 +33,7 @@ Sortilegios Weasley funciona en el número 93 del callejón Diagon. El éxito es
 
 En el séptimo libro George perdió una oreja y enseguida empezó a bromear con ello. Unos meses después perdió a Fred. De eso ya nadie bromea. Su cumpleaños es el 1 de abril.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Unos padres a los que no les llega para una varita nueva para su hijo sientan a la mesa a un chico más sin decir nada. Y luego a su amiga. Y luego a media resistencia.
 
 ## Lo que tienen

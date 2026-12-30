@@ -37,7 +37,7 @@ Fünf Beine, rötliches Fell, Appetit auf Menschen. Er lebt auf der Insel Drear 
 
 **Rotkappen** sitzen dort, wo Blut vergossen wurde, und haben Keulen. **Der Hippogreif** ist in Ordnung, vorausgesetzt, du verbeugst dich und beleidigst ihn nicht. Malfoy wusste das seit drei Minuten und hielt es nicht aus.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Knallrümpfige Kröter haben gar keine Bewertung vom Ministerium, denn vorher gab es sie nicht. Hagrid kreuzte einen Mantikor mit einer Feuerkrabbe und gab sie Vierzehnjährigen im Unterricht. Niemand wusste, was sie fressen und mit welchem Ende.
 
 ## Wie man überlebt

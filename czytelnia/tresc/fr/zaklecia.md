@@ -47,5 +47,5 @@ Avec un Épouvantard, c’est plus facile : Riddikulus, et il faut en rire. L’
 
 Elle ne fait pas un dîner à partir de rien. La loi de Gamp sur la métamorphose élémentaire l’interdit, et c’est pourquoi les trois, sous la tente, mangeaient des champignons et se disputaient. Elle ne réveille pas non plus les morts. Il n’y a pas de mot pour cela, même si les plus grands l’ont cherché.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > En sixième année, on apprend à lancer des sorts sans parler. Poudlard leur a enseigné pendant des années la bonne prononciation, puis leur a demandé de se taire.

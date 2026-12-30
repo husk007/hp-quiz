@@ -37,7 +37,7 @@ Se planearon cinco partes. Después de la tercera se pararon los trabajos, y el 
 
 Recordemos que el libro del que salió todo es un manual delgadito con descripciones de animales. Sin argumento. Es como si alguien hiciera tres películas de una guía de setas. Newt seguramente las vería.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El nieto de Newt, Rolf, se casó con Luna Lovegood. Imaginaos las vacaciones familiares: dos generaciones de naturalistas, unos gemelos y nadie sabe qué hay en la maleta.
 
 ## Una lección para las vacaciones

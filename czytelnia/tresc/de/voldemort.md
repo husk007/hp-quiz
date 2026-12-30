@@ -35,5 +35,5 @@ Lily Potter hätte fliehen können und stellte sich zwischen ihn und das Kind. D
 
 Voldemort hielt es für einen Betriebsunfall. In den folgenden Jahren übersah er dasselbe in verschiedenen Gestalten: bei einem Elfen, bei Dracos Mutter, bei einem Mann, der Lily seit der Kindheit liebte. Dumbledore wiederholte, er verstehe die Liebe nicht und sehe sie deshalb nicht. Und was für ihn noch schlimmer ist: Er hat es sich nicht notiert.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Der gefährlichste schwarze Magier der Welt versuchte siebzehn Jahre lang, einen einzigen Jungen zu besiegen. Er hatte eine Armee, eine Schlange, Dementoren und einen unbesiegbaren Zauberstab. Der Junge hatte einen Entwaffnungszauber und zwei Freunde.

@@ -29,7 +29,7 @@ Młodzi aktorzy mieli codziennie normalne lekcje. Rano matematyka, po południu 
 
 Przed trzecim filmem reżyser Alfonso Cuarón poprosił trójkę o napisanie wypracowania o swoich postaciach. Emma Watson oddała szesnaście stron. Daniel Radcliffe jedną. Rupert Grint nic i wyjaśnił, że Ron też by nie oddał. Wszyscy troje dostali role, które już mieli, i wszyscy troje odpowiedzieli najlepiej, jak się dało.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W scenie nocowania w Wielkiej Sali ktoś włożył Radcliffe’owi do śpiwora maszynkę do wydawania brzydkich dźwięków. Pilota trzymał Alan Rickman. Tak, ten poważny. Tak, w stroju Snape’a.
 
 ## Ludzie, których nie widać

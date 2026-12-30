@@ -41,5 +41,5 @@ Harry tat so, als hätte er Ron vor einem Spiel etwas in den Saft geschüttet. R
 
 **Mimbulus mimbeltonia**, Nevilles Schatz, sieht aus wie ein Kaktus mit Furunkeln. Fasst man sie an, spritzt stinkender Saft heraus. Neville war sehr stolz auf sie, und zu Recht: Der Junge, der Kessel in die Luft jagte, wurde am Ende Professor für Kräuterkunde.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Dumbledore entdeckte zwölf Anwendungen für Drachenblut. Die zwölfte ist angeblich Backofenreiniger. Die Forschung dauerte Jahre, und jeder, der einen Haushalt führt, hätte ihm dasselbe über Essig sagen können.

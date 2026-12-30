@@ -33,7 +33,7 @@ The Potters, in hiding, needed a Secret-Keeper, someone who alone would know the
 
 Peter betrayed his friends to Voldemort, faked his own death and vanished down a drain as a rat. Sirius spent twelve years in Azkaban for something he hadn’t done. He didn’t go mad, because he knew he was innocent, and Dementors can’t take away a thought that isn’t happy.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The most wanted traitor in the country was hiding in Ron’s bedroom and living on crumbs. Fred and George had a map that showed his name, and never once asked their brother who he was sleeping with.
 
 ## Mischief managed

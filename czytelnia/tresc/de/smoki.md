@@ -35,7 +35,7 @@ Melde dich bei Charlie Weasley. Er arbeitet in Rumänien mit Drachen und hat Fre
 
 Ein Zauber reicht nicht, die Haut lässt ihn abprallen. Profis arbeiten in Gruppen und zaubern gleichzeitig. Wenn du allein bist, vierzehn Jahre alt, und die ganze Schule zusieht, ruf einen Besen herbei. Flieg so lange herum, bis der Drache sich vom Nest erhebt. Dann schnapp dir das goldene Ei und hau ab. Harry schaffte es in der kürzesten Zeit von allen, was zeigt, wie ungern er dort war.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Den Drachen, der bei Gringotts die Verliese bewachte, dressierten die Kobolde mit Klirrgeräten, damit er das Geräusch mit Schmerz verbindet. Die drei Freunde flohen auf seinem Rücken durch die Decke der Bank. Er war halb blind, hatte jahrelang den Himmel nicht gesehen und wusste trotzdem genau, wo er ist.
 
 ## Schluss für Vernünftige

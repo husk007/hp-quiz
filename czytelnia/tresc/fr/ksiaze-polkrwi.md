@@ -37,5 +37,5 @@ Harry le touche avec un sortilège trouvé dans la marge du manuel. Sectumsempra
 
 Une grotte, un lac plein d’Inferi, un faux médaillon avec un mot de R.A.B. Dumbledore revient affaibli et meurt sur la tour d’astronomie de la main de l’homme en qui il avait le plus confiance. Ce n’est qu’un tome plus tard que nous apprendrons que c’était une demande.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Dans cette bataille, Fenrir Greyback a mordu Bill Weasley au visage. Mrs Weasley s’inquiète pour le mariage, et Fleur demande si quelqu’un croit vraiment que cela va la décourager, alors qu’elle est assez belle pour deux. Voilà comment on conquiert une belle-mère.

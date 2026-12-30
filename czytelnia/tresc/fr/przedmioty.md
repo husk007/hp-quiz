@@ -41,7 +41,7 @@ Petit, pour dame, bruit d’entrepôt quand on le secoue. À l’intérieur, une
 
 La Baguette de Sureau, nous la laissons dans le tombeau. D’après le conte, la Mort l’a fabriquée pour un certain vantard, et depuis tous ses propriétaires ont mal fini. Le pendentif portant un triangle, un cercle et un trait a été rendu à Mr Lovegood. Viktor Krum a voulu se battre avec lui pour cela au mariage, car il connaissait ce signe d’une autre histoire, bien pire.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Rita Skeeter a perdu chez nous sa Plume à Papote. Nous avons dit « bonjour ». La plume a noté : « Brisé par la solitude, l’employé de bureau a peine à cacher ses larmes ».
 
 Pour rentrer, merci d’utiliser la poudre de Cheminette. Jette une pincée dans le feu, entre et énonce clairement l’adresse. Clairement ! Les personnes qui ont éternué sont à récupérer le mardi dans l’Allée des Embrumes.

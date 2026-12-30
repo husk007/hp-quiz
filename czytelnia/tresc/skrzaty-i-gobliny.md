@@ -39,5 +39,5 @@ Według goblinów rzecz należy na zawsze do tego, kto ją zrobił. Kupujący ty
 
 **Duchy** to ludzie, którzy bali się pójść dalej. Prawie Bezgłowy Nick mówił o tym Harry’emu ze wstydem.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W holu Ministerstwa stała złota fontanna: czarodziej, a wokół niego goblin, centaur i skrzat, wszyscy wpatrzeni w niego z zachwytem. Centaur wpatrzony z zachwytem w człowieka. Rzeźbiarz nigdy żadnego nie spotkał.

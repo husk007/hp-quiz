@@ -35,5 +35,5 @@ Lily Potter could have run away, and she stood between him and the child. The sp
 
 Voldemort put it down as an accident at work. Over the following years he overlooked the same thing in various forms: a house-elf, Draco’s mother, a man who had loved Lily since childhood. Dumbledore kept saying that he doesn’t understand love and that’s why he doesn’t see it. And what’s worse for him, he didn’t write it down in his notes.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The most dangerous dark wizard in the world spent seventeen years trying to defeat one boy. He had an army, a snake, Dementors and an unbeatable wand. The boy had a Disarming Charm and two friends.

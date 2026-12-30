@@ -33,7 +33,7 @@ On 22 May 2025 the Epic Universe park opened in Orlando. It has a magical Paris 
 
 Several million people a year pay to see Umbridge in trouble. It’s hard to find a purer human joy.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The whole park is sweltering, and they sell thick scarves in the house colours. They sell brilliantly. Magic has its limits, and so does common sense.
 
 ## For the record

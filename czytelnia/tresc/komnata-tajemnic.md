@@ -35,7 +35,7 @@ Całością steruje zeszyt. Lucjusz Malfoy podrzucił go Ginny w księgarni, a w
 
 Harry dostaje do walki kapelusz i feniksa. Wygląda to na kiepski żart, dopóki z kapelusza nie wypada miecz, a ptak nie wydziobuje bestii oczu. Łzy Fawkesa leczą ranę po jadzie, a dziennik ginie przebity kłem.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Hagrida wyrzucono pięćdziesiąt lat wcześniej, bo hodował w szafie olbrzymiego pająka. Uznano, że to potwór z Komnaty. Pomyłka w śledztwie, ale trudno powiedzieć, że sprawdzono niewłaściwą szafę.
 
 Na koniec Harry wkłada w dziennik skarpetkę i oddaje go Malfoyowi. Ten rzuca nim w Zgredka. Skrzat dostał od pana ubranie i jest wolny. Najtańsze zwycięstwo w całej serii: jedna skarpetka, nawet nie od pary.

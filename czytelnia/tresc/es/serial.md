@@ -33,7 +33,7 @@ La segunda temporada se encargó antes de estrenar la primera y contará «La c�
 
 Eso significa que los niños que hoy ven Privet Drive en el regazo de sus padres verán la batalla de Hogwarts en su propio sofá. Más o menos lo mismo nos pasó a nosotros.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > La lechuza de la serie es a veces un robot. Se hicieron diez, cada una con unas treinta y seis mil plumas. Alguien las pegó. Si tienes un mal día en el trabajo, piensa en la persona que está empezando la novena lechuza.
 
 ## Pacto de mesa

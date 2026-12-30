@@ -41,5 +41,5 @@ Es gibt auch Konzerte: auf der großen Leinwand der Film, darunter ein Orchester
 
 Daniel Radcliffe gewann 2024 einen Tony Award für ein Musical. Er sang, und zwar sehr gut. Die Fette Dame im Gemälde sollte bei ihm Stunden nehmen.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Jedes Jahr am 1. September zählt eine Menschenmenge in King’s Cross bis elf Uhr herunter und winkt einem Zug, den es nicht gibt. Auf der Abfahrtstafel steht manchmal der Hogwarts-Express. Die Fahrgäste nach Leeds tun so, als sei das normal.

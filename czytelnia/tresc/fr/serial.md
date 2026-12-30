@@ -33,7 +33,7 @@ La deuxième saison a été commandée avant même la première de la série et 
 
 Cela veut dire que les enfants qui regardent aujourd’hui Privet Drive sur les genoux de leurs parents verront la bataille de Poudlard depuis leur propre canapé. Pour nous, ce fut à peu près pareil.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > La chouette de la série est parfois un robot. On en a fabriqué dix, chacune avec environ trente-six mille plumes. Quelqu’un les a collées. Si tu passes une mauvaise journée au travail, pense à la personne qui commence tout juste la neuvième chouette.
 
 ## Le pacte de table

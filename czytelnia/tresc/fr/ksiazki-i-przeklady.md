@@ -37,5 +37,5 @@ Le dernier tome s’est vendu le premier jour à environ 11 millions d’exempla
 
 Toute la série a dépassé les 600 millions. Le plus mince est le premier tome, dix-sept chapitres. Le plus gros est le cinquième, qui peut servir à caler une armoire.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Jim Kay a illustré cinq tomes et il lui fallait de plus en plus de temps pour chacun. Ce n’est pas étonnant. Essayez donc de peindre chaque brique du Chemin de Traverse sans devenir fou.

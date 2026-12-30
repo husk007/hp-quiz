@@ -31,7 +31,7 @@ Le capitaine, Olivier Dubois, réveillait ses joueurs avant l’aube et leur des
 
 Ron soutient les Canons de Chudley. Leur dernier titre remonte à 1892. La devise du club, « Nous vaincrons », est devenue « Croisons les doigts et espérons ». Les supporters de l’équipe de Pologne de football hochent maintenant la tête avec compréhension.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > On y joue aussi dans la vraie vie. On court avec un bâton entre les jambes, et le Vif d’or est accroché au short d’une personne neutre qui s’enfuit. Depuis 2022, ce sport s’appelle le quadball ; il a ses championnats du monde et des arbitres tout à fait sérieux.
 
 ## Le coup de sifflet final

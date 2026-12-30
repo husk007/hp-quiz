@@ -39,5 +39,5 @@ Hermiona przez cały rok cofała czas, żeby chodzić na trzy lekcje jednocześn
 
 Mówi potem, że wiedział, iż da radę, bo już raz to zrobił. Najbardziej pokręcone i najładniejsze zdanie o wierze w siebie w literaturze dziecięcej.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Ministerstwo wydało urządzenie do podróży w czasie trzynastolatce, bo bardzo chciała chodzić na numerologię. Dostała je po wielu listach pani profesor. Na podpis pod wycieczką do wioski nie znalazł się nikt.

@@ -47,5 +47,5 @@ Con un boggart es más fácil: Riddíkulo, y hay que reírse de él. La autora d
 
 No hace una cena de la nada. Lo prohíbe la Ley de Gamp sobre Transformaciones Elementales, y por eso los tres de la tienda comían setas y discutían. Tampoco despierta a los muertos. No hay palabra para eso, aunque la han buscado los más grandes.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Los de sexto aprenden a hacer magia sin hablar. Hogwarts les enseñó durante años a pronunciar bien y luego los mandó callar.

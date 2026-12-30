@@ -31,7 +31,7 @@ The illusions happen live, a few yards from the audience. People step into a tel
 
 The first Hermione on stage was Noma Dumezweni. In Hamburg they played it in German, and that was the first version in a language other than English. In November 2025 Tom Felton came back, on Broadway. He’s Draco again, only this time grown up and with a son. They say that at his entrance the audience claps so long that the rest of the cast has time to sit down.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > For ten years the London version had two parts, and you had to spend the whole day at the theatre, with a break for dinner. In autumn 2026 it was cut down to one evening. They used scissors for that, not a Time-Turner.
 
 ## Does it count

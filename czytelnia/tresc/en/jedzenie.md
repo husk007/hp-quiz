@@ -33,7 +33,7 @@ Dumbledore has simpler needs: sherbet lemons. In the first chapter, on the night
 
 **Acid Pops** can burn a hole in your tongue. Ron knows, because his brothers gave him one when he was little. Honeydukes sells them legally.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The most effective medicine against a monster that sucks out the joy of living is a bar of chocolate. Not a spell, not a potion, just chocolate. Doctors, please take note.
 
 ## To try at home

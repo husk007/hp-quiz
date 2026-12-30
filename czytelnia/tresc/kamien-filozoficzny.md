@@ -29,7 +29,7 @@ Psa Puszka usypia byle melodyjka. Hagrid wygadał to nieznajomemu przy kartach. 
 
 Na końcu czekał profesor Quirrell. Pod turbanem miał twarz Voldemorta, z tyłu głowy. To wiele tłumaczy, na przykład zapach czosnku i to, że nigdy nie odwracał się do klasy plecami.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Zwierciadło Ain Eingarp pokazuje najgłębsze pragnienie. Harry widzi rodziców. Dumbledore, najpotężniejszy czarodziej epoki, twierdzi, że widzi siebie z parą ciepłych skarpetek.
 
 ## Ostatnie dziesięć punktów

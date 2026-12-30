@@ -37,7 +37,7 @@ Dann kommt ein weißer Bahnhof, Dumbledore und ein Gespräch. Harry könnte in e
 
 Neville zieht das Schwert aus dem brennenden Hut und tötet Nagini. Molly Weasley stellt sich Bellatrix entgegen, um ihre Tochter zu schützen, und gewinnt.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Über alles entscheidet das Eigentumsrecht. Der Elderstab gehörte Draco, weil er den Schulleiter entwaffnet hatte, und dann Harry, weil er Draco einen ganz anderen entrissen hatte. Der mächtigste schwarze Magier der Welt verlor, weil er nicht ins Grundbuch geschaut hat.
 
 ## Neunzehn Jahre später

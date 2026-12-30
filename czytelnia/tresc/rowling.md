@@ -31,7 +31,7 @@ Nauczyciel chemii, John Nettleship, był surowy i miał długie włosy. Gdy usł
 
 Hermiona to sama autorka z dzieciństwa, trochę przerysowana: ręka zawsze w górze.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Ostatni tom kończyła w hotelu Balmoral. Datę, 11 stycznia 2007 roku, zapisała na marmurowym popiersiu w pokoju. My za ślad kubka na hotelowym stoliku dostajemy rachunek.
 
 ## A po Potterze

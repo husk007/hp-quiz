@@ -37,5 +37,5 @@ Vom letzten Band wurden am ersten Tag etwa 11 Millionen Exemplare verkauft, und 
 
 Die ganze Reihe hat die 600 Millionen überschritten. Am dünnsten ist der erste Band mit siebzehn Kapiteln. Am dicksten der fünfte, mit dem man einen Schrank abstützen kann.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Jim Kay hat fünf Bände illustriert und brauchte für jeden mehr Zeit. Kein Wunder. Versucht mal, jeden Ziegel der Winkelgasse zu malen und nicht verrückt zu werden.

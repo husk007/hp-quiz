@@ -35,7 +35,7 @@ A maze. Harry and Cedric reach the Cup at the same time, and neither wants to ta
 
 Here the jokes end. Cedric dies in a single line, and Voldemort gets his body back. From this page on, the series is for older readers. Harry comes back with his friend’s body, because he was asked to.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > All year long the lessons were taught by a Death Eater disguised as the most distrustful man in the country. He kept repeating “constant vigilance” and every hour drank a potion from his own flask. Nobody thought it was suspicious, because he was, after all, suspicious himself.
 
 Harry gave his winnings, a thousand Galleons, to the twins. He asked them to open a joke shop, because soon everybody was going to need jokes very badly.

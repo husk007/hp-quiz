@@ -31,7 +31,7 @@ Le fondateur, Salazar Serpentard, s’est disputé avec les trois autres sur le 
 
 Il faut être honnête : tous les méchants ne venaient pas d’ici. Celui qui a trahi les Potter portait l’écharpe écarlate de Gryffondor.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Les points sont retirés à toute la maison. Un enfant de onze ans arrive en retard en potions, et deux cents personnes perdent des rubis. Les pédagogues ont un mot pour cela, mais il n’a pas sa place à la Réserve.
 
 ## Et toi, alors ?

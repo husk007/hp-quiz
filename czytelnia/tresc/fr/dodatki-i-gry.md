@@ -29,7 +29,7 @@ Les créateurs de « Pokémon Go » ont fait un jour « Wizards Unite ». On cou
 
 Qui préfère rester assis a les LEGO. Les premières boîtes sont arrivées en magasin dès 2001. Le grand Poudlard de 2018 compte 6 020 pièces. Les parents affirment qu’il y en a davantage dans le tapis.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Sur le site Pottermore, on pouvait découvrir son Patronus. Les gens espéraient un lion, un aigle ou un cerf. Pas mal d’entre eux ont eu une taupe. Une taupe aussi peut chasser un Détraqueur, il faut seulement qu’elle le trouve d’abord.
 
 ## Par où commencer

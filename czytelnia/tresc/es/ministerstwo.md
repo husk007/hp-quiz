@@ -41,5 +41,5 @@ El Departamento de Misterios. En él trabajan los inefables, que no dicen lo que
 
 No dijo claramente de qué se trataba. Una pista: no son los impuestos.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El mayor secreto del mundo, un asalto de mortífagos, el vestíbulo destrozado. Los periódicos solo lo contaron cuando el ministro vio a Voldemort con sus propios ojos, en zapatillas, en su propio vestíbulo. Hasta entonces se consideraba que el problema no se había presentado en el formulario correcto.

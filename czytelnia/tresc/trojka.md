@@ -45,7 +45,7 @@ Osobno każde z nich miałoby kłopoty. Razem mają je co roku, zwykle do czerwc
 
 Podział pracy jest prosty. Hermiona wie, co robić. Harry to robi. Ron mówi w tym czasie coś, dzięki czemu pozostała dwójka nie zwariuje, i dopiero kiedy go zabraknie, widać, jak to było ważne. Po jego odejściu w siódmym tomie w namiocie robi się tak cicho, że słychać deszcz.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Na początku pierwszego roku znali się dwa miesiące, a Hermiona skłamała dla nich nauczycielce, że sama poszła szukać trolla. Najporządniejsza uczennica w szkole, pierwsze kłamstwo i od razu takie.
 
 ## Uwaga końcowa komisji

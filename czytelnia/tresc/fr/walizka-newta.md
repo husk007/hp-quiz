@@ -35,5 +35,5 @@ Contrôle de douane, New York, 1926. Mr Dragonneau a une valise marron dont le f
 
 Des Ronflaks Cornus. Luna Lovegood y croyait de tout son cœur, Hermione pas du tout. Luna est ensuite devenue naturaliste et a épousé le petit-fils de Norbert. Après des années de recherches, elle a admis qu’ils n’existaient sans doute pas. Hermione, dit-on, n’a rien dit, ce qui a dû lui coûter beaucoup.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > On a voulu renvoyer Norbert de l’école à cause d’une créature qui avait mis quelqu’un en danger. Puis il a écrit un manuel, et cette même école l’a inscrit sur la liste des lectures. Les Poufsouffle ne claquent pas la porte, ils reviennent au programme.

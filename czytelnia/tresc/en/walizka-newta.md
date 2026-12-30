@@ -35,5 +35,5 @@ Customs check, New York, 1926. Mr Scamander has a brown suitcase with a catch th
 
 Crumple-Horned Snorkacks. Luna Lovegood believed in them with all her heart, Hermione not in the least. Luna later became a naturalist and married Newt’s grandson. After years of searching she admitted that they probably don’t exist after all. Hermione apparently said nothing, which must have cost her a lot.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > They wanted to expel Newt from school because of a creature that had put somebody in danger. Then he wrote a textbook, and the same school put him on its reading list. Hufflepuffs don’t slam doors, they come back as compulsory literature.

@@ -31,7 +31,7 @@ Kapitan Oliver Wood budził zawodników przed świtem i rysował im strzałki, a
 
 Ron kibicuje Armatom z Chudley. Ostatnie mistrzostwo zdobyły w 1892 roku. Motto klubu z „Zwyciężymy” zmieniono na „Trzymajmy kciuki i miejmy nadzieję”. Kibice reprezentacji Polski kiwają teraz głowami ze zrozumieniem.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W prawdziwym życiu też się w to gra. Biega się z kijem między nogami, znicza przypina się do spodenek neutralnej osobie, która ucieka. Sport nazywa się od 2022 roku quadball, ma mistrzostwa świata i zupełnie poważnych sędziów.
 
 ## Końcowy gwizdek

@@ -33,7 +33,7 @@ Les Potter, cachés, avaient besoin d’un Gardien du Secret, quelqu’un qui se
 
 Peter a livré ses amis à Voldemort, a simulé sa propre mort et a disparu dans un égout sous forme de rat. Sirius a passé douze ans à Azkaban pour une faute qui n’était pas la sienne. Il n’est pas devenu fou, parce qu’il se savait innocent, et les Détraqueurs ne savent pas enlever une pensée qui n’est pas joyeuse.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le traître le plus recherché du pays se cachait dans la chambre de Ron et vivait de miettes. Fred et George avaient une carte où l’on voyait son nom, et ils n’ont jamais demandé à leur frère avec qui il dormait.
 
 ## Méfait accompli

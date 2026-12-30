@@ -37,7 +37,7 @@ Pięć nóg, rudawe futro, apetyt na ludzi. Mieszka na wyspie Drear na północ 
 
 **Czerwone kapturki** siedzą tam, gdzie przelano krew, i mają pałki. **Hipogryf** jest w porządku, pod warunkiem że się ukłonisz i nie będziesz go obrażał. Malfoy wiedział to od trzech minut i nie wytrzymał.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Sklątki tylnowybuchowe nie mają żadnej oceny Ministerstwa, bo wcześniej nie istniały. Hagrid skrzyżował mantykorę z ognistym krabem i dał je czternastolatkom na lekcję. Nikt nie wiedział, co jedzą ani którym końcem.
 
 ## Jak przetrwać

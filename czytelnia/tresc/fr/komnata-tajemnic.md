@@ -35,7 +35,7 @@ Derrière tout cela, il y a un cahier. Lucius Malefoy l’a glissé à Ginny à 
 
 Pour le combat, Harry reçoit un chapeau et un phénix. On dirait une mauvaise blague, jusqu’à ce qu’une épée tombe du chapeau et que l’oiseau crève les yeux de la bête. Les larmes de Fumseck guérissent la blessure venimeuse, et le journal meurt, transpercé par un crochet.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Cinquante ans plus tôt, on avait renvoyé Hagrid parce qu’il élevait une araignée géante dans un placard. On a décidé que c’était le monstre de la Chambre. Une erreur d’enquête, mais on ne peut pas dire qu’il n’y avait rien dans le placard.
 
 À la fin, Harry met une chaussette dans le journal et le rend à Malefoy. Celui-ci le jette à Dobby. L’elfe a reçu un vêtement de son maître et il est libre. La victoire la moins chère de toute la série : une chaussette, même pas la paire.

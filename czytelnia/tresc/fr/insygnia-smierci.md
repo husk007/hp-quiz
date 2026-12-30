@@ -37,7 +37,7 @@ Puis il y a une gare blanche, Dumbledore et une conversation. Harry pourrait mon
 
 Neville tire l’épée du Choixpeau en flammes et tue Nagini. Molly Weasley affronte Bellatrix pour défendre sa fille, et elle gagne.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Tout est décidé par le droit de propriété. La Baguette de Sureau appartenait à Drago, parce qu’il avait désarmé le directeur, puis à Harry, parce qu’il avait arraché à Drago une tout autre baguette. Le mage noir le plus puissant du monde a perdu faute d’avoir consulté le cadastre.
 
 ## Dix-neuf ans plus tard

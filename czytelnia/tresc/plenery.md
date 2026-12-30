@@ -33,7 +33,7 @@ Z wężem Harry rozmawiał w londyńskim zoo. Książkowy boa został w filmie z
 
 Domek Muszelka i grób Zgredka stały na walijskiej plaży Freshwater West. Dom zabrano, został piasek i kamyki z podpisami. Fani zostawiali tam także skarpetki, ale opiekunowie plaży poprosili, żeby przestać, bo szkodzą zwierzętom. Zgredek na pewno by zrozumiał. Skarpetkę można założyć dowolnej osobie na miejscu.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W Edynburgu, na cmentarzu Greyfriars, leży Thomas Riddell. Zmarł w 1806 roku i nikomu nic nie zrobił. Dziś przychodzą do niego tłumy, bo nazywa się prawie jak Voldemort.
 
 ## Miejsce, w którym jej nie było

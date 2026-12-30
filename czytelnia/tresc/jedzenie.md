@@ -33,7 +33,7 @@ Dumbledore ma prostsze potrzeby: cytrynowe dropsy. W pierwszym rozdziale, w noc,
 
 **Kwachy** potrafią wypalić dziurę w języku. Ron wie, bo w dzieciństwie dostał jednego od braci. Sklep Miodowe Królestwo sprzedaje je legalnie.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Najskuteczniejsze lekarstwo na potwora wysysającego radość życia to tabliczka czekolady. Nie zaklęcie, nie eliksir, tylko czekolada. Lekarze, prosimy o wzięcie tego pod uwagę.
 
 ## Do domu

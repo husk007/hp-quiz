@@ -39,5 +39,5 @@ Los de primero llegan en barcas, los guía Hagrid con un farol. En el lago vive 
 
 Todo ello está en Escocia. Un muggle solo verá una ruina con un cartel que avisa de peligro de derrumbe. Si alguna vez dais en una excursión con una ruina así, probad al menos a hacerle cosquillas a la pera.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Cuatro de los magos más brillantes de la época construyeron un colegio para niños hace más de mil años. Pensaron en un techo con estrellas y en escaleras móviles. Uno de ellos añadió una serpiente en las cañerías. La inspección final del edificio no puso ningún reparo.

@@ -35,7 +35,7 @@ Detrás de todo hay un cuaderno. Lucius Malfoy se lo coló a Ginny en la librer�
 
 Para la pelea, Harry recibe un sombrero y un fénix. Parece una broma mala, hasta que del sombrero cae una espada y el pájaro le saca los ojos a la bestia. Las lágrimas de Fawkes curan la herida del veneno, y el diario muere atravesado por un colmillo.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > A Hagrid lo habían expulsado cincuenta años antes por criar en un armario una araña gigante. Decidieron que era el monstruo de la Cámara. Un error en la investigación, aunque no se puede decir que en el armario no hubiera nada.
 
 Al final, Harry mete un calcetín en el diario y se lo da a Malfoy. Este se lo tira a Dobby. El elfo ha recibido ropa de su amo y es libre. La victoria más barata de toda la saga: un calcetín, ni siquiera el par.

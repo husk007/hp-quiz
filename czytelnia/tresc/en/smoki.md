@@ -35,7 +35,7 @@ Get in touch with Charlie Weasley. He works with dragons in Romania and has frie
 
 One spell isn’t enough, the hide deflects them. The professionals work in groups and cast several at once. If you’re alone, fourteen years old and the whole school is watching, summon a broomstick. Fly around until the dragon rises from its nest. Then grab the golden egg and run. Harry did it in the shortest time of all, which shows how much he didn’t want to be there.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The dragon that guarded the vaults at Gringotts was trained by the goblins with clanking instruments, so that it would link the noise with pain. The three friends escaped on its back through the roof of the bank. It was half blind and hadn’t seen the sky for years, and still it knew exactly where it was.
 
 ## An ending for the sensible

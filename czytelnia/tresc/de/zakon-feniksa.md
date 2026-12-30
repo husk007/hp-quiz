@@ -37,7 +37,7 @@ Harry soll seinen Geist vor Voldemort verschließen, und Snape bringt es ihm bei
 
 Eine falsche Vision lockt sechs Schüler ins Ministerium. Sie fliegen auf Thestralen, und die Hälfte sieht nicht, worauf sie sitzt. Die gläserne Prophezeiung zerbricht im Kampf. Sirius lacht Bellatrix aus und fällt eine Sekunde später hinter den Schleier im steinernen Bogen. Es gibt keinen Leichnam und keinen Abschied. Manchmal ist es so, und darum tut diese Szene weh.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Umbridge verbot den Besitz des „Klitterers“ mit Harrys Interview. Bis zum Abend hatten ihn alle gelesen, die Lehrer eingeschlossen. Die beste Werbekampagne der Pressegeschichte führte eine Behörde.
 
 In Polen hat der Band über neunhundert Seiten. Am Ende schreit Harry den Schulleiter an und zerlegt ihm das Büro. Dumbledore lässt ihn. Er sagt, Schmerz gehöre zum Menschsein. Dann erklärt er endlich alles, mit fünf Jahren Verspätung.

@@ -37,7 +37,7 @@ In the films she was mostly played by males, because they’re whiter and lighte
 
 Fawkes the phoenix lives in the office. When he gets old he looks dreadful, then he bursts into flames and starts again as a chick. Harry walked in at exactly that moment and for a few seconds was certain he’d accidentally burned the headmaster’s pet. When Dumbledore died, Fawkes sang over the castle and flew away. He never came back.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The rules don’t allow dogs, but a shop in Diagon Alley sells eleven-year-olds birds of prey with talons. For their bedrooms.
 
 ## Which one to choose

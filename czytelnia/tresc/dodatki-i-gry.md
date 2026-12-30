@@ -29,7 +29,7 @@ Twórcy „Pokémon Go” zrobili kiedyś „Wizards Unite”. Biegało się po 
 
 Kto woli siedzieć, ma LEGO. Pierwsze zestawy trafiły do sklepów już w 2001 roku. Wielki Hogwart z 2018 ma 6020 klocków. Rodzice twierdzą, że w dywanie jest ich więcej.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Na stronie Pottermore można było odkryć swojego patronusa. Ludzie czekali na lwa, orła albo jelenia. Sporo osób dostało kreta. Kret też odgoni dementora, tylko najpierw musi go znaleźć.
 
 ## Od czego zacząć

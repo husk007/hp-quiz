@@ -35,5 +35,5 @@ Control de aduanas, Nueva York, 1926. El señor Scamander lleva una maleta marr�
 
 Snorkacks de cuerno arrugado. Luna Lovegood creía en ellos con todo su corazón, Hermione ni un poquito. Luna se hizo después naturalista y se casó con el nieto de Newt. Tras años de búsqueda admitió que quizá, después de todo, no existan. Dicen que Hermione no hizo ningún comentario, y eso debió de costarle mucho.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > A Newt quisieron echarlo del colegio por una criatura que puso a alguien en peligro. Después escribió un manual, y ese mismo colegio lo incluyó en la lista de lecturas. Los de Hufflepuff no dan portazos: vuelven como lectura obligatoria.

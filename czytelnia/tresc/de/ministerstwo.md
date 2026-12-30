@@ -41,5 +41,5 @@ Die Mysteriumsabteilung. Dort arbeiten die Unsäglichen, die nicht sagen, was si
 
 Er sagte nicht geradeheraus, worum es geht. Ein Tipp: Es sind nicht die Steuern.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Das größte Geheimnis der Welt, ein Einbruch von Todessern, eine zerstörte Eingangshalle. Die Zeitungen schrieben erst darüber, als der Minister Voldemort mit eigenen Augen sah, in Hausschuhen, in seiner eigenen Halle. Vorher galt, das Problem sei nicht auf dem richtigen Formular eingegangen.

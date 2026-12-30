@@ -35,7 +35,7 @@ Zadzwoń po Charliego Weasleya. Pracuje przy smokach w Rumunii i ma kolegów, kt
 
 Jedno zaklęcie nie wystarczy, skóra je odbija. Zawodowcy pracują grupami i rzucają kilka naraz. Jeśli jesteś sam, masz czternaście lat i obserwuje cię cała szkoła, przywołaj miotłę. Lataj tak długo, aż smok się podniesie z gniazda. Potem bierz złote jajo i uciekaj. Harry zrobił to w najkrótszym czasie ze wszystkich, co świadczy o tym, jak bardzo nie chciał tam być.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Smoka pilnującego skrytek u Gringotta gobliny tresowały brzękadłami, żeby kojarzył dźwięk z bólem. Trójka przyjaciół uciekła na jego grzbiecie przez sufit banku. Był na wpół ślepy, lata nie widział nieba, a mimo to wiedział dokładnie, gdzie ono jest.
 
 ## Zakończenie dla rozsądnych

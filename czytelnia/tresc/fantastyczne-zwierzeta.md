@@ -37,7 +37,7 @@ Zaplanowano pięć części. Po trzeciej prace stanęły i pojedynek stulecia z 
 
 Pamiętajmy, że książka, od której wszystko się wzięło, jest cienkim podręcznikiem z opisami zwierząt. Bez fabuły. To tak, jakby ktoś zrobił trzy filmy z atlasu grzybów. Newt pewnie by je obejrzał.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Wnuk Newta, Rolf, ożenił się z Luną Lovegood. Wyobraźcie sobie rodzinne wakacje: dwa pokolenia przyrodników, bliźniaki i nikt nie wie, co jest w walizce.
 
 ## Lekcja na wakacje

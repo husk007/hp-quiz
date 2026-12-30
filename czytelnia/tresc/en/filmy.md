@@ -31,7 +31,7 @@ Peeves. He was actually filmed, played by the comedian Rik Mayall. He’s said t
 
 J.K. Rowling was offered the part of Lily Potter, Harry’s mum. She refused, saying she was no actress. The scripts for seven of the eight films were written by Steve Kloves. At their first meeting he confessed to her that his favourite character was Hermione. They say that’s when she started to trust him.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > In America the first film has a different title, so every scene in which somebody says “Philosopher’s Stone” was shot twice. The actors repeated the same line with another word, so that nobody across the ocean would be frightened by philosophy.
 
 ## Which one is best

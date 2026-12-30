@@ -33,7 +33,7 @@ Le 22 mai 2025, le parc Epic Universe a ouvert à Orlando. On y trouve un Paris 
 
 Plusieurs millions de personnes par an paient pour voir Ombrage avoir des ennuis. Difficile de trouver joie humaine plus pure.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Il fait une chaleur écrasante dans tout le parc, et l’on y vend de grosses écharpes aux couleurs des maisons. Elles partent très bien. La magie a ses limites, le bon sens aussi.
 
 ## Pour être clair

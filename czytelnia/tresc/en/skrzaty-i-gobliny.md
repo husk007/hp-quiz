@@ -39,5 +39,5 @@ According to goblins a thing belongs for ever to whoever made it. The buyer mere
 
 **Ghosts** are people who were afraid to go on. Nearly Headless Nick told Harry about it with shame.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > In the entrance hall of the Ministry stood a golden fountain: a wizard, and around him a goblin, a centaur and an elf, all gazing at him in admiration. A centaur gazing in admiration at a human. The sculptor had never met one.

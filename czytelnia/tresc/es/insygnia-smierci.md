@@ -37,7 +37,7 @@ Luego hay una estación blanca, Dumbledore y una conversación. Harry podría su
 
 Neville saca la espada del Sombrero en llamas y mata a Nagini. Molly Weasley se planta ante Bellatrix para defender a su hija y gana.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Todo lo decide el derecho de propiedad. La Varita de Saúco era de Draco, porque desarmó al director, y después de Harry, porque le arrebató a Draco otra completamente distinta. El mago tenebroso más poderoso del mundo perdió por no consultar el registro de la propiedad.
 
 ## Diecinueve años después

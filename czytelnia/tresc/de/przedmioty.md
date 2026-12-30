@@ -41,7 +41,7 @@ Klein, für Damen, klingt beim Schütteln wie ein Lagerhaus. Darin ein Zelt, ein
 
 Den Elderstab lassen wir im Grab. Dem Märchen nach machte ihn der Tod für einen gewissen Angeber, und seither nahm jeder Besitzer ein schlimmes Ende. Der Anhänger mit dem Zeichen aus Dreieck, Kreis und Strich wurde Mr Lovegood zurückgegeben. Viktor Krum wollte sich deswegen auf der Hochzeit mit ihm schlagen, weil er das Zeichen aus einer anderen, schlimmeren Geschichte kannte.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Rita Kimmkorn hat bei uns ihre Flotte-Schreibe-Feder verloren. Wir sagten „Guten Tag“. Die Feder schrieb: „Von Einsamkeit gebrochen, kann der Büroangestellte seine Tränen kaum verbergen“.
 
 Für den Heimweg bitte Flohpulver benutzen. Eine Prise ins Feuer werfen, hineintreten und deutlich die Adresse nennen. Deutlich! Personen, die geniest haben, holen wir dienstags aus der Nokturngasse ab.

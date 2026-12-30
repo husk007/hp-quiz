@@ -39,5 +39,5 @@ Das ganze Jahr über hatte Hermine die Zeit zurückgedreht, um in drei Stunden g
 
 Hinterher sagt er, er habe gewusst, dass er es schafft, weil er es ja schon getan hatte. Der verdrehteste und schönste Satz über den Glauben an sich selbst in der Kinderliteratur.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Das Ministerium gab einer Dreizehnjährigen ein Gerät für Zeitreisen, weil sie so gern zur Arithmantik wollte. Sie bekam es nach vielen Briefen ihrer Professorin. Für eine Unterschrift unter einen Ausflug ins Dorf fand sich niemand.

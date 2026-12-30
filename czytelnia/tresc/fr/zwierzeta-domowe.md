@@ -37,7 +37,7 @@ Dans les films, elle est jouée surtout par des mâles, plus blancs et plus lég
 
 Fumseck, le phénix, habite le bureau. Quand il vieillit, il a une mine affreuse, puis il s’enflamme et recommence tout poussin. Harry est arrivé juste à ce moment-là et, pendant quelques secondes, il a été certain d’avoir brûlé par accident l’animal du directeur. À la mort de Dumbledore, Fumseck a chanté au-dessus du château et s’est envolé. Il n’est jamais revenu.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le règlement interdit les chiens, mais une boutique du Chemin de Traverse vend à des enfants de onze ans des oiseaux de proie avec des serres. Pour la chambre.
 
 ## Qui choisir

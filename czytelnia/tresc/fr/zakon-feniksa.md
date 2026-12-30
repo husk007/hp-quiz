@@ -37,7 +37,7 @@ Harry doit fermer son esprit à Voldemort, et c’est Rogue qui le lui apprend. 
 
 Une fausse vision attire six élèves au ministère. Ils volent sur des Sombrals, et la moitié ne voit pas sur quoi elle est assise. La prophétie de verre se brise dans le combat. Sirius se moque de Bellatrix et, une seconde plus tard, tombe derrière le voile de l’arcade de pierre. Il n’y a ni corps ni adieu. C’est parfois ainsi, et voilà pourquoi cette scène fait mal.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Ombrage a interdit de posséder « Le Chicaneur » avec l’interview de Harry. Le soir même, tout le monde l’avait lu, professeurs compris. La meilleure campagne de publicité de l’histoire de la presse a été menée par une administration.
 
 En Pologne, ce tome compte plus de neuf cents pages. À la fin, Harry crie sur le directeur et saccage son bureau. Dumbledore le laisse faire. Il dit que la douleur fait partie de l’être humain. Puis il explique enfin tout, avec cinq ans de retard.

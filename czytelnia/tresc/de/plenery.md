@@ -33,7 +33,7 @@ Mit der Schlange sprach Harry im Londoner Zoo. Die Boa aus dem Buch wurde im Fil
 
 Shell Cottage und Dobbys Grab standen am walisischen Strand Freshwater West. Das Haus kam weg, geblieben sind Sand und beschriftete Kiesel. Fans ließen dort auch Socken liegen, aber die Strandpfleger baten darum, das zu lassen, weil es den Tieren schadet. Dobby hätte das bestimmt verstanden. Man kann die Socke ja jemandem gleich an Ort und Stelle anziehen.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > In Edinburgh, auf dem Friedhof Greyfriars, liegt Thomas Riddell. Er starb 1806 und hat niemandem etwas getan. Heute kommen Scharen zu ihm, weil er fast so heißt wie Voldemort.
 
 ## Der Ort, an dem sie nie war

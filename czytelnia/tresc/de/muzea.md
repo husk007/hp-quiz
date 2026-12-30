@@ -31,7 +31,7 @@ Am Leicester Square in London steht eine Statue von Harry auf dem Besen, auf dem
 
 In New York gibt es seit 2021 einen riesigen Laden, in dem der Phönix Fawkes die Gäste begrüßt, so groß wie ein Kleinwagen. Technisch gesehen ist das kein Museum. Technisch gesehen kann man auch dort einen halben Tag verbringen.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Mitten im Rundgang durch Leavesden wird Butterbier verkauft. Hunderte kommen mit einem Schaumbart heraus, machen ein Foto, und niemand sagt jemandem etwas. Deshalb sieht auf Fotos aus Hogwarts die Hälfte der Familien aus wie Hagrid.
 
 ## Was du nicht findest

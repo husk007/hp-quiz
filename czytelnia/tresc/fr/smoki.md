@@ -35,7 +35,7 @@ Préviens Charlie Weasley. Il travaille avec les dragons en Roumanie et a des am
 
 Un sortilège ne suffit pas, la peau les renvoie. Les professionnels travaillent en groupe et en lancent plusieurs à la fois. Si tu es seul, que tu as quatorze ans et que toute l’école te regarde, appelle un balai. Vole jusqu’à ce que le dragon quitte son nid. Puis prends l’œuf d’or et sauve-toi. Harry l’a fait dans le temps le plus court, ce qui montre combien il n’avait pas envie d’être là.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le dragon qui gardait les coffres de Gringotts était dressé par les gobelins avec des instruments bruyants, pour qu’il associe le son à la douleur. Les trois amis se sont enfuis sur son dos par le plafond de la banque. À moitié aveugle, il n’avait pas vu le ciel depuis des années, et pourtant il savait exactement où il était.
 
 ## Conclusion pour gens raisonnables

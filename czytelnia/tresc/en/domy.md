@@ -31,7 +31,7 @@ The founder, Salazar Slytherin, fell out with the other three over who should be
 
 In fairness, not every villain came from here. The man who betrayed the Potters wore a scarlet Gryffindor scarf.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Points are taken from the whole house. One eleven-year-old is late for Potions and two hundred people lose rubies. Teachers have a word for that, but it isn’t fit for the Restricted Section.
 
 ## So where do you belong?

@@ -37,7 +37,7 @@ Cinco patas, pelaje rojizo, apetito por las personas. Vive en la isla de Drear, 
 
 **Los gorros rojos** se sientan donde se ha derramado sangre, y llevan porras. **El hipogrifo** es buena gente, siempre que le hagas una reverencia y no lo insultes. Malfoy lo sabía desde hacía tres minutos y no pudo contenerse.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Los escregutos de cola explosiva no tienen ninguna puntuación del Ministerio, porque antes no existían. Hagrid cruzó una mantícora con un cangrejo de fuego y se los dio en clase a chicos de catorce años. Nadie sabía qué comían ni por qué extremo.
 
 ## Cómo sobrevivir

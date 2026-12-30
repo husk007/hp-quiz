@@ -37,7 +37,7 @@ Five parts were planned. After the third, work came to a halt, and we still know
 
 Let’s remember that the book it all came from is a thin textbook with descriptions of animals. No plot. It’s as if somebody had made three films out of a mushroom guide. Newt would probably watch them.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Newt’s grandson, Rolf, married Luna Lovegood. Imagine the family holidays: two generations of naturalists, twins, and nobody knows what’s in the suitcase.
 
 ## A lesson for the holidays

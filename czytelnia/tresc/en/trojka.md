@@ -45,7 +45,7 @@ Separately each of them would be in trouble. Together they’re in trouble every
 
 The division of labour is simple. Hermione knows what to do. Harry does it. Meanwhile Ron says something that keeps the other two from going mad, and you only see how important that was when he’s gone. After he leaves in book seven, it gets so quiet in the tent that you can hear the rain.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > At the start of first year they’d known each other for two months, and Hermione lied to a teacher for them, saying she’d gone looking for the troll herself. The best-behaved pupil in the school, her first lie, and straight away one like that.
 
 ## Final note from the panel

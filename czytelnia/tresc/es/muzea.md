@@ -31,7 +31,7 @@ En Leicester Square, en Londres, hay una estatua de Harry en su escoba, en la pl
 
 En Nueva York funciona desde 2021 una tienda enorme, donde recibe a los visitantes el fénix Fawkes, del tamaño de un coche pequeño. Técnicamente no es un museo. Técnicamente también se puede pasar allí medio día.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > A mitad de la visita a Leavesden venden cerveza de mantequilla. Cientos de personas salen con bigote de espuma, se hacen una foto y nadie le dice nada a nadie. Por eso en las fotos de Hogwarts la mitad de las familias parece Hagrid.
 
 ## Lo que no encontrarás

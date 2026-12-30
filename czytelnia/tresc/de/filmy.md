@@ -31,7 +31,7 @@ Peeves. Er wurde sogar gedreht, gespielt vom Komiker Rik Mayall. Angeblich war e
 
 J.K. Rowling bot man die Rolle der Lily Potter an, Harrys Mutter. Sie lehnte ab, weil sie fand, sie sei keine Schauspielerin. Die Drehbücher zu sieben der acht Filme schrieb Steve Kloves. Beim ersten Treffen gestand er ihr, seine Lieblingsfigur sei Hermine. Angeblich vertraute sie ihm genau von da an.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > In Amerika heißt der erste Film anders, also wurde jede Szene, in der jemand „Stein der Weisen“ sagt, doppelt gedreht. Die Schauspieler wiederholten denselben Satz mit einem anderen Wort, damit sich jenseits des Ozeans niemand vor der Philosophie erschreckt.
 
 ## Welcher ist der beste

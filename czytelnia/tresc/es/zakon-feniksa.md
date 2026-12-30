@@ -37,7 +37,7 @@ Harry tiene que cerrar su mente a Voldemort, y se lo enseña Snape. Dos personas
 
 Una visión falsa atrae a seis alumnos al Ministerio. Vuelan en thestrals, y la mitad no ve en qué va sentada. La profecía de cristal se rompe en la pelea. Sirius se ríe de Bellatrix y un segundo después cae tras el velo del arco de piedra. No hay cuerpo ni despedida. A veces es así, y por eso duele esa escena.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Umbridge prohibió tener «El Quisquilloso» con la entrevista de Harry. Por la noche ya lo había leído todo el mundo, incluidos los profesores. La mejor campaña de publicidad de la historia de la prensa la hizo una oficina pública.
 
 En Polonia el libro tiene más de novecientas páginas. Al final Harry le grita al director y le destroza el despacho. Dumbledore lo deja. Dice que el dolor es parte de ser humano. Después, por fin, lo explica todo, con cinco años de retraso.

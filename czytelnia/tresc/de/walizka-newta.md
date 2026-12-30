@@ -35,5 +35,5 @@ Zollkontrolle, New York, 1926. Mr Scamander hat einen braunen Koffer mit einem V
 
 Schrumpfhörnige Schnarchkackler. Luna Lovegood glaubte von ganzem Herzen an sie, Hermine kein bisschen. Luna wurde später Naturforscherin und heiratete Newts Enkel. Nach Jahren der Suche gab sie zu, dass es sie wohl doch nicht gibt. Hermine soll nichts gesagt haben, was sie viel gekostet haben muss.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Newt wollte man wegen eines Wesens, das jemanden in Gefahr gebracht hatte, von der Schule werfen. Dann schrieb er ein Lehrbuch, und dieselbe Schule setzte ihn auf die Leseliste. Hufflepuffs knallen nicht mit der Tür, sie kommen als Pflichtlektüre zurück.

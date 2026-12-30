@@ -37,7 +37,7 @@ Geplant waren fünf Teile. Nach dem dritten ruhte die Arbeit, und das Duell des 
 
 Denken wir daran, dass das Buch, aus dem alles entstand, ein dünnes Lehrbuch mit Tierbeschreibungen ist. Ohne Handlung. Das ist, als hätte jemand aus einem Pilzführer drei Filme gemacht. Newt würde sie wahrscheinlich anschauen.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Newts Enkel Rolf heiratete Luna Lovegood. Stellt euch den Familienurlaub vor: zwei Generationen Naturforscher, Zwillinge, und niemand weiß, was im Koffer ist.
 
 ## Eine Lektion für die Ferien

@@ -33,7 +33,7 @@ Am 22. Mai 2025 öffnete in Orlando der Park Epic Universe. Dort gibt es ein mag
 
 Mehrere Millionen Menschen im Jahr zahlen dafür, Umbridge in Schwierigkeiten zu sehen. Eine reinere menschliche Freude ist kaum zu finden.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Im ganzen Park herrscht Hitze, und verkauft werden dicke Schals in den Hausfarben. Sie gehen bestens weg. Magie hat ihre Grenzen, der gesunde Menschenverstand auch.
 
 ## Der Ordnung halber

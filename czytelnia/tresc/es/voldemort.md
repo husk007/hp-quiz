@@ -35,5 +35,5 @@ Lily Potter pudo huir y se puso entre él y el niño. El hechizo rebotó y le di
 
 Voldemort lo consideró un accidente laboral. En los años siguientes despreció lo mismo en distintas formas: un elfo, la madre de Draco, un hombre que quería a Lily desde niño. Dumbledore repetía que no entiende el amor y por eso no lo ve. Y lo peor para él es que no lo apuntó en sus notas.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El mago tenebroso más peligroso del mundo se pasó diecisiete años intentando vencer a un chico. Tenía un ejército, una serpiente, dementores y una varita invencible. El chico tenía un encantamiento de desarme y dos amigos.

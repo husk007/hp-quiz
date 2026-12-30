@@ -37,7 +37,7 @@ Harry is supposed to close his mind to Voldemort, and the person teaching him is
 
 A false vision brings six pupils to the Ministry. They fly there on Thestrals, and half of them can’t see what they’re sitting on. The glass prophecy smashes in the fight. Sirius laughs at Bellatrix and a second later falls behind the veil in the stone archway. There’s no body and no goodbye. Sometimes it’s like that, and that’s why this scene hurts.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Umbridge banned possession of “The Quibbler” with Harry’s interview in it. By evening everyone had read it, teachers included. The best advertising campaign in the history of the press was run by a government office.
 
 In Poland this volume has over nine hundred pages. At the end Harry shouts at the headmaster and wrecks his study. Dumbledore lets him. He says that pain is part of being human. Then he finally explains everything, five years late.

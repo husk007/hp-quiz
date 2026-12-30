@@ -33,7 +33,7 @@ Fred et George ont quitté l’école sans diplôme, sur leurs balais, sous les 
 
 Dans le septième tome, George a perdu une oreille et s’est aussitôt mis à en plaisanter. Quelques mois plus tard, il a perdu Fred. De cela, plus personne ne plaisante. Leur anniversaire est le 1er avril.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Des parents qui n’ont pas de quoi offrir une nouvelle baguette à leur fils accueillent à table, sans un mot, un garçon de plus. Puis son amie. Puis la moitié de la résistance.
 
 ## Ce qu’ils ont

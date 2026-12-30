@@ -41,5 +41,5 @@ There are concerts as well: the film on a huge screen, and below it an orchestra
 
 In 2024 Daniel Radcliffe won a Tony Award for a musical. He sang, and very well too. The Fat Lady in the painting should take lessons from him.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Every year on 1 September a crowd at King’s Cross counts down to eleven o’clock and waves to a train that isn’t there. The departure board sometimes shows the Hogwarts Express. Passengers for Leeds pretend this is normal.

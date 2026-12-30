@@ -31,7 +31,7 @@ Las ilusiones ocurren en directo, a pocos metros del espectador. La gente entra 
 
 La primera Hermione en un escenario fue Noma Dumezweni. En Hamburgo se representó en alemán, y fue la primera versión en un idioma distinto del inglés. En noviembre de 2025 volvió Tom Felton, en Broadway. Es otra vez Draco, solo que ahora adulto y con un hijo. Dicen que, cuando entra, el público aplaude tanto que al resto del reparto le da tiempo a sentarse.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Durante diez años la versión de Londres tuvo dos partes, y había que pasar el día entero en el teatro, con pausa para comer. En otoño de 2026 se acortó a una sola tarde. Para eso se usaron unas tijeras, no un giratiempo.
 
 ## ¿Esto cuenta?

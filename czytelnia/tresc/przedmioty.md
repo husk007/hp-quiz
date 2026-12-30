@@ -41,7 +41,7 @@ Mała, damska, odgłos przy potrząśnięciu jak z magazynu. W środku namiot, b
 
 Czarną Różdżkę z czarnego bzu zostawiamy w grobowcu. Według baśni zrobiła ją Śmierć dla pewnego chwalipięty i od tamtej pory każdy kolejny właściciel źle kończył. Wisiorek ze znakiem trójkąta, koła i kreski oddano panu Lovegoodowi. Wiktor Krum chciał się o niego bić na weselu, bo pamiętał ten znak z innej, gorszej historii.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Rita Skeeter zgubiła u nas samonotujące pióro. Powiedzieliśmy „dzień dobry”. Pióro zapisało: „Złamany samotnością pracownik biura z trudem ukrywa łzy”.
 
 Do domu prosimy wracać proszkiem Fiuu. Rzuć szczyptę w ogień, wejdź i wyraźnie podaj adres. Wyraźnie! Osoby, które kichnęły, odbieramy z Nokturnu we wtorki.

@@ -37,7 +37,7 @@ En las películas la interpretaron sobre todo machos, porque son más blancos y 
 
 El fénix Fawkes vive en el despacho. Cuando envejece tiene un aspecto horrible, luego arde y vuelve a empezar de polluelo. Harry llegó justo en ese momento y durante unos segundos estuvo seguro de haber quemado sin querer la mascota del director. Cuando murió Dumbledore, Fawkes cantó sobre el castillo y se marchó volando. No volvió nunca.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El reglamento prohíbe los perros, pero en una tienda del callejón Diagon venden a niños de once años aves rapaces con garras. Para el dormitorio.
 
 ## A quién elegir

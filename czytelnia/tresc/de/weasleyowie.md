@@ -33,7 +33,7 @@ Weasleys Zauberhafte Zauberscherze sitzen in der Winkelgasse 93. Der Renner sind
 
 Im siebten Band verlor George ein Ohr und fing sofort an, darüber zu witzeln. Ein paar Monate später verlor er Fred. Darüber witzelt niemand mehr. Ihr Geburtstag ist der 1. April.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Eltern, bei denen es nicht für einen neuen Zauberstab für den Sohn reicht, nehmen ohne ein Wort noch einen Jungen am Tisch auf. Und dann seine Freundin. Und dann die halbe Widerstandsbewegung.
 
 ## Was sie haben

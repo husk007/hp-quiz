@@ -37,7 +37,7 @@ W filmach grały ją głównie samce, bo są bielsze i lżejsze. Zginęła w si�
 
 Feniks Fawkes mieszka w gabinecie. Kiedy się starzeje, wygląda okropnie, po czym staje w płomieniach i zaczyna od pisklęcia. Harry trafił akurat na ten moment i przez kilka sekund był pewien, że przypadkiem spalił dyrektorowi zwierzę. Gdy Dumbledore umarł, Fawkes zaśpiewał nad zamkiem i odleciał. Już nie wrócił.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Regulamin zabrania psów, za to w sklepie na Pokątnej sprzedaje się jedenastolatkom drapieżne ptaki ze szponami. Do sypialni.
 
 ## Kogo wybrać

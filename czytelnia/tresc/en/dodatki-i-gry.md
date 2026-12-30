@@ -29,7 +29,7 @@ The makers of “Pokémon Go” once made “Wizards Unite”. You ran around to
 
 If you’d rather sit down, there’s LEGO. The first sets reached the shops back in 2001. The big Hogwarts from 2018 has 6,020 pieces. Parents claim there are more of them in the carpet.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > On the Pottermore website you could discover your Patronus. People hoped for a lion, an eagle or a stag. Quite a few got a mole. A mole will chase off a Dementor too, it just has to find it first.
 
 ## Where to start

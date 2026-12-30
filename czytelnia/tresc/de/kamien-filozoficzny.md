@@ -29,7 +29,7 @@ Den Hund Fluffy bringt jede beliebige Melodie zum Einschlafen. Hagrid hat das ei
 
 Am Ende wartete Professor Quirrell. Unter dem Turban, am Hinterkopf, hatte er das Gesicht von Voldemort. Das erklärt vieles, zum Beispiel den Knoblauchgeruch und dass er der Klasse nie den Rücken zudrehte.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Der Spiegel Nerhegeb zeigt den tiefsten Wunsch. Harry sieht seine Eltern. Dumbledore, der mächtigste Zauberer seiner Zeit, behauptet, er sehe sich selbst mit einem Paar warmer Socken.
 
 ## Die letzten zehn Punkte

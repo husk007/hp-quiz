@@ -41,5 +41,5 @@ Harry a fait semblant d’en verser dans le jus de Ron avant un match. Ron a tou
 
 **Le Mimbulus Mimbletonia** de Neville ressemble à un cactus couvert de furoncles. Quand on le touche, il projette un jus puant. Neville en était très fier, et il avait raison : le garçon qui faisait exploser les chaudrons a fini professeur de botanique.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Dumbledore a découvert douze usages du sang de dragon. Le douzième serait un produit pour nettoyer les fours. Les recherches ont duré des années, et n’importe qui tenant une maison aurait pu lui en dire autant du vinaigre.

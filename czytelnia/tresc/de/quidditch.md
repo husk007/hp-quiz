@@ -31,7 +31,7 @@ Kapitän Oliver Wood weckte die Spieler vor Sonnenaufgang und malte ihnen Pfeile
 
 Ron ist Fan der Chudley Cannons. Ihre letzte Meisterschaft holten sie 1892. Das Vereinsmotto wurde von „Wir werden siegen“ geändert in „Drücken wir die Daumen und hoffen wir das Beste“. Die Fans der polnischen Fußballnationalmannschaft nicken jetzt verständnisvoll.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Man spielt das auch im echten Leben. Man rennt mit einem Stab zwischen den Beinen, und der Schnatz hängt an der Hose einer neutralen Person, die wegläuft. Seit 2022 heißt der Sport Quadball, hat Weltmeisterschaften und völlig ernste Schiedsrichter.
 
 ## Der Schlusspfiff

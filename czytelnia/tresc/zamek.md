@@ -39,5 +39,5 @@ Pierwszaki przypływają łódkami, prowadzi je Hagrid z latarnią. W jeziorze m
 
 Całość leży w Szkocji. Mugol zobaczy tylko ruinę z tabliczką, że wstęp grozi zawaleniem. Jeżeli kiedyś na wycieczce traficie na taką ruinę, spróbujcie chociaż połaskotać gruszkę.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Czworo najwybitniejszych czarodziejów epoki budowało szkołę dla dzieci ponad tysiąc lat temu. Pomyśleli o suficie z gwiazdami i ruchomych schodach. Jeden z nich dołożył węża w kanalizacji. Odbiór budynku przebiegł bez uwag.

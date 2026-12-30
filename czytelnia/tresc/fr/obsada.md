@@ -35,5 +35,5 @@ Cedric Diggory, c’est-à-dire **Robert Pattinson**, est devenu ensuite vampire
 
 Enfant, à une période très difficile pour elle, Evanna Lynch écrivait des lettres à Rowling. Quelques années plus tard, elle a fait la queue avec quinze mille filles et a obtenu le rôle de Luna. Les boucles d’oreilles en radis, elle les a faites elle-même. Le producteur a dit que d’autres savaient jouer Luna, mais qu’elle, elle était Luna.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Robin Williams avait très envie de jouer dans ces films. Il n’a pas pu, car la distribution devait être britannique et irlandaise. James et Oliver Phelps, bruns de nature, ont en revanche joué des roux. La couleur des cheveux, cela se change. L’accent aussi, mais personne n’a voulu prendre le risque.

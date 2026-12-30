@@ -31,7 +31,7 @@ Iluzje dzieją się na żywo, kilka metrów od widza. Ludzie wchodzą do budki t
 
 Pierwszą sceniczną Hermioną była Noma Dumezweni. W Hamburgu grano po niemiecku i była to pierwsza wersja w języku innym niż angielski. Na Broadway od listopada 2025 roku wrócił Tom Felton. Znów jest Draconem, tylko tym razem dorosłym i z synem. Podobno przy jego wejściu publiczność klaszcze tak długo, że reszta obsady ma czas usiąść.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Przez dziesięć lat londyńska wersja miała dwie części i trzeba było spędzić w teatrze cały dzień, z przerwą na obiad. Jesienią 2026 roku skrócono ją do jednego wieczoru. Użyto do tego nożyczek, a nie zmieniacza czasu.
 
 ## Czy to się liczy

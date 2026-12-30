@@ -29,7 +29,7 @@ Die jungen Schauspieler hatten jeden Tag normalen Unterricht. Morgens Mathe, nac
 
 Vor dem dritten Film bat Regisseur Alfonso Cuarón die drei, einen Aufsatz über ihre Figuren zu schreiben. Emma Watson gab sechzehn Seiten ab. Daniel Radcliffe eine. Rupert Grint nichts und erklärte, Ron hätte auch nichts abgegeben. Alle drei bekamen die Rollen, die sie schon hatten, und alle drei haben so gut geantwortet, wie es nur ging.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > In der Szene, in der alle in der Großen Halle übernachten, steckte jemand Radcliffe ein Gerät in den Schlafsack, das unfeine Geräusche macht. Die Fernbedienung hatte Alan Rickman. Ja, der Ernste. Ja, im Snape-Kostüm.
 
 ## Die Leute, die man nicht sieht

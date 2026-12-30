@@ -37,7 +37,7 @@ Harry ma zamknąć umysł przed Voldemortem i uczy go tego Snape. Dwie osoby, kt
 
 Fałszywa wizja ściąga szóstkę uczniów do Ministerstwa. Lecą na testralach, a połowa nie widzi, na czym siedzi. Szklana przepowiednia rozbija się w walce. Syriusz śmieje się z Bellatriks i sekundę później wpada za zasłonę w kamiennym łuku. Nie ma ciała ani pożegnania. Tak czasem jest i dlatego ta scena boli.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Umbridge zakazała posiadania „Żonglera” z wywiadem Harry’ego. Do wieczora przeczytali go wszyscy, łącznie z nauczycielami. Najlepszą kampanię promocyjną w historii prasy przeprowadził urząd.
 
 Tom ma w Polsce ponad dziewięćset stron. Na końcu Harry krzyczy na dyrektora i demoluje mu gabinet. Dumbledore pozwala. Mówi, że ból jest częścią bycia człowiekiem. Potem wreszcie wyjaśnia wszystko, z opóźnieniem pięciu lat.

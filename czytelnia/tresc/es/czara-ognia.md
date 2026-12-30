@@ -35,7 +35,7 @@ Un laberinto. Harry y Cedric llegan a la Copa a la vez, y ninguno quiere cogerla
 
 Aquí se acaban las bromas. Cedric muere en una sola línea y Voldemort recupera su cuerpo. A partir de esta página, la saga es para mayores. Harry vuelve con el cuerpo de su compañero, porque él se lo pidió.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Las clases de todo el curso las dio un mortífago disfrazado del hombre más desconfiado del país. Repetía «alerta permanente» y cada hora bebía una poción de su propia petaca. A nadie le pareció sospechoso, porque el que sospechaba era él.
 
 El premio, mil galeones, Harry se lo dio a los gemelos. Les pidió que abrieran una tienda de bromas, porque pronto todo el mundo las iba a necesitar mucho.

@@ -29,7 +29,7 @@ The young actors had normal lessons every day. Maths in the morning, a dragon in
 
 Before the third film the director, Alfonso Cuarón, asked the trio to write an essay about their characters. Emma Watson handed in sixteen pages. Daniel Radcliffe, one. Rupert Grint, nothing, and he explained that Ron wouldn’t have handed it in either. All three got the parts they already had, and all three gave the best answer possible.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > In the scene where everyone sleeps in the Great Hall, somebody put a machine that makes rude noises in Radcliffe’s sleeping bag. Alan Rickman had the remote. Yes, the serious one. Yes, dressed as Snape.
 
 ## The people you don’t see

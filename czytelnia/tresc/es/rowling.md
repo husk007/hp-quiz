@@ -31,7 +31,7 @@ Su profesor de química, John Nettleship, era severo y llevaba el pelo largo. Cu
 
 Hermione es la propia autora de niña, un poco exagerada: la mano siempre levantada.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Terminó el último libro en el hotel Balmoral. Escribió la fecha, 11 de enero de 2007, en un busto de mármol de la habitación. A nosotros, por dejar el cerco de una taza en la mesita del hotel, nos pasan la factura.
 
 ## Y después de Potter

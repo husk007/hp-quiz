@@ -41,7 +41,7 @@ Pequeño, de señora; al sacudirlo suena como un almacén. Dentro hay una tienda
 
 La Varita de Saúco la dejamos en la tumba. Según el cuento, la hizo la Muerte para cierto fanfarrón, y desde entonces todos sus dueños han acabado mal. El colgante con el signo del triángulo, el círculo y la raya se le devolvió al señor Lovegood. Viktor Krum quiso pelearse con él por eso en la boda, porque recordaba el signo de otra historia peor.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Rita Skeeter perdió aquí su pluma a vuelapluma. Le dijimos «buenos días». La pluma anotó: «Destrozado por la soledad, el empleado de la oficina apenas logra ocultar las lágrimas».
 
 Para volver a casa, usen polvos flu. Echa un pellizco al fuego, entra y di la dirección con claridad. ¡Con claridad! A las personas que hayan estornudado las recogemos en el callejón Knockturn los martes.

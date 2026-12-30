@@ -33,7 +33,7 @@ Dumbledore a des besoins plus simples : les sorbets au citron. Au premier chapit
 
 **Les Suçacides** peuvent percer un trou dans la langue. Ron le sait, ses frères lui en ont donné une quand il était petit. Honeydukes en vend tout à fait légalement.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le remède le plus efficace contre un monstre qui aspire la joie de vivre, c’est une tablette de chocolat. Ni sortilège, ni potion, juste du chocolat. Médecins, merci d’en tenir compte.
 
 ## À emporter

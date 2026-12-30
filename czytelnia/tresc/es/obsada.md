@@ -35,5 +35,5 @@ Cedric Diggory, es decir, **Robert Pattinson**, fue luego vampiro y Batman. **Da
 
 Evanna Lynch escribía cartas a Rowling de pequeña, en una época muy difícil para ella. Unos años después hizo cola con quince mil chicas y consiguió el papel de Luna. Los pendientes de rábano los hizo ella misma. El productor dijo que las demás sabían interpretar a Luna, pero que ella era Luna.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Robin Williams tenía muchas ganas de salir en estas películas. No pudo, porque el reparto debía ser británico e irlandés. A cambio, James y Oliver Phelps, morenos de nacimiento, hicieron de pelirrojos. El color del pelo se puede cambiar. El acento también, pero nadie quiso arriesgarse.

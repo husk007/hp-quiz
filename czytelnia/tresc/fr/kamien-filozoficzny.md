@@ -29,7 +29,7 @@ Le chien Touffu s’endort au moindre petit air. Hagrid l’a laissé échapper 
 
 À la fin attendait le professeur Quirrell. Sous son turban, à l’arrière du crâne, il avait le visage de Voldemort. Cela explique bien des choses, par exemple l’odeur d’ail et le fait qu’il ne tournait jamais le dos à la classe.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le miroir du Riséd montre le désir le plus profond. Harry voit ses parents. Dumbledore, le sorcier le plus puissant de son temps, prétend se voir avec une paire de chaussettes bien chaudes.
 
 ## Les dix derniers points

@@ -31,7 +31,7 @@ Irytka. Nakręcono go nawet, grał komik Rik Mayall. Podobno był tak śmieszny,
 
 J.K. Rowling zaproponowano, żeby zagrała Lily Potter, mamę Harry’ego. Odmówiła, bo uznała, że nie jest aktorką. Scenariusze do siedmiu z ośmiu filmów napisał Steve Kloves. Na pierwszym spotkaniu wyznał jej, że jego ulubioną postacią jest Hermiona. Podobno właśnie wtedy mu zaufała.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > W Ameryce pierwszy film nazywa się inaczej, więc każdą scenę, w której ktoś mówi „Kamień Filozoficzny”, kręcono podwójnie. Aktorzy powtarzali to samo zdanie z innym słowem, żeby nikt za oceanem nie przestraszył się filozofii.
 
 ## Który najlepszy

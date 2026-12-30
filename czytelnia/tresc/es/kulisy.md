@@ -29,7 +29,7 @@ Los jóvenes actores tenían clases normales todos los días. Por la mañana mat
 
 Antes de la tercera película, el director, Alfonso Cuarón, pidió a los tres una redacción sobre sus personajes. Emma Watson entregó dieciséis páginas. Daniel Radcliffe, una. Rupert Grint, nada, y explicó que Ron tampoco la habría entregado. Los tres obtuvieron el papel que ya tenían, y los tres respondieron de la mejor manera posible.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En la escena en que todos duermen en el Gran Comedor, alguien metió en el saco de Radcliffe una maquinita que hacía ruidos feos. El mando lo tenía Alan Rickman. Sí, el serio. Sí, vestido de Snape.
 
 ## La gente que no se ve

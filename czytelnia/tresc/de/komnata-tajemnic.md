@@ -35,7 +35,7 @@ Dahinter steckt ein Heft. Lucius Malfoy hat es Ginny in der Buchhandlung unterge
 
 Für den Kampf bekommt Harry einen Hut und einen Phönix. Das sieht nach einem schlechten Witz aus, bis aus dem Hut ein Schwert fällt und der Vogel der Bestie die Augen aushackt. Fawkes’ Tränen heilen die Giftwunde, und das Tagebuch stirbt, durchbohrt von einem Zahn.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Hagrid war fünfzig Jahre zuvor von der Schule geflogen, weil er im Schrank eine Riesenspinne aufzog. Man hielt sie für das Monster aus der Kammer. Ein Ermittlungsfehler, aber man kann nicht sagen, im Schrank sei nichts gewesen.
 
 Am Ende steckt Harry eine Socke ins Tagebuch und gibt es Malfoy. Der wirft es Dobby zu. Der Elf hat von seinem Herrn ein Kleidungsstück bekommen und ist frei. Der billigste Sieg der ganzen Reihe: eine Socke, nicht einmal ein Paar.

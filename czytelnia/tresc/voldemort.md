@@ -35,5 +35,5 @@ Lily Potter mogła uciec, a stanęła między nim a dzieckiem. Zaklęcie odbiło
 
 Voldemort uznał to za wypadek przy pracy. Przez kolejne lata lekceważył to samo w różnych postaciach: skrzata, matkę Dracona, człowieka, który kochał Lily od dziecka. Dumbledore powtarzał, że nie rozumie miłości i dlatego jej nie widzi. A co gorsza dla niego, nie zapisał sobie tego w notatkach.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Najgroźniejszy czarnoksiężnik świata przez siedemnaście lat próbował pokonać jednego chłopca. Miał armię, węża, dementorów i niezwyciężoną różdżkę. Chłopiec miał zaklęcie rozbrajające i dwoje przyjaciół.

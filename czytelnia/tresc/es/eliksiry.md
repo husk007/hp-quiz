@@ -41,5 +41,5 @@ Harry fingió que se la echaba a Ron en el zumo antes de un partido. Ron lo par�
 
 **La Mimbulus mimbletonia** de Neville parece un cactus con forúnculos. Si la tocas, lanza un jugo apestoso. Neville estaba muy orgulloso de ella, y con razón: el chico que hacía explotar calderos acabó siendo profesor de Herbología.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Dumbledore descubrió doce usos de la sangre de dragón. El duodécimo, al parecer, es limpiar hornos. Las investigaciones duraron años, y cualquiera que lleve una casa podría haberle dicho lo mismo del vinagre.

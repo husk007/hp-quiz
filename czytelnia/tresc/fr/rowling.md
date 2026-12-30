@@ -31,7 +31,7 @@ Son professeur de chimie, John Nettleship, était sévère et avait les cheveux 
 
 Hermione, c’est l’autrice elle-même enfant, un peu exagérée : la main toujours levée.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Elle a terminé le dernier tome à l’hôtel Balmoral. Elle a écrit la date, le 11 janvier 2007, sur un buste en marbre dans la chambre. Nous, pour une trace de tasse sur la table de l’hôtel, on nous envoie la facture.
 
 ## Et après Potter

@@ -39,5 +39,5 @@ Según los duendes, un objeto pertenece para siempre a quien lo hizo. El comprad
 
 **Los fantasmas** son personas que tuvieron miedo de seguir adelante. Nick Casi Decapitado se lo contó a Harry con vergüenza.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En el vestíbulo del Ministerio había una fuente dorada: un mago y, a su alrededor, un duende, un centauro y un elfo, todos mirándolo con admiración. Un centauro mirando a un humano con admiración. El escultor nunca había conocido a ninguno.

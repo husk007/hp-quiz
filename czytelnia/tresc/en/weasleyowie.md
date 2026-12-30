@@ -33,7 +33,7 @@ Weasleys’ Wizard Wheezes does business at 93 Diagon Alley. The hit is the Skiv
 
 In book seven George lost an ear and immediately started joking about it. A few months later he lost Fred. Nobody jokes about that. Their birthday is 1 April.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Parents who can’t afford a new wand for their son welcome one more boy to the table without a word. And then his friend. And then half the resistance.
 
 ## What they have

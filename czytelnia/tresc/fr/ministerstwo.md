@@ -41,5 +41,5 @@ Le Département des mystères. Y travaillent les Langues-de-plomb, qui ne disent
 
 Il n’a pas dit clairement de quoi il s’agissait. Un indice : ce ne sont pas les impôts.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le plus grand secret du monde, une intrusion de Mangemorts, un hall dévasté. Les journaux n’en ont parlé que lorsque le ministre a vu Voldemort de ses propres yeux, en pantoufles, dans son propre hall. Jusque-là, on estimait que le problème n’avait pas été déposé sur le bon formulaire.

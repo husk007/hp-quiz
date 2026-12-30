@@ -45,7 +45,7 @@ Por separado, cada uno tendría problemas. Juntos los tienen todos los años, no
 
 El reparto del trabajo es sencillo. Hermione sabe qué hay que hacer. Harry lo hace. Ron, mientras tanto, dice algo gracias a lo cual los otros dos no se vuelven locos, y solo cuando falta se ve lo importante que era. Cuando se marcha en el séptimo libro, en la tienda hay tanto silencio que se oye la lluvia.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Al principio de primero se conocían desde hacía dos meses, y Hermione mintió por ellos a una profesora diciendo que había ido sola a buscar al trol. La alumna más formal del colegio, su primera mentira y directamente una así.
 
 ## Nota final de la comisión

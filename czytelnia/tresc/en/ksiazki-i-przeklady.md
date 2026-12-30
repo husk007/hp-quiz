@@ -37,5 +37,5 @@ The last book sold about 11 million copies in its first day, counting only the U
 
 The whole series has passed 600 million. The thinnest is the first volume, seventeen chapters. The thickest is the fifth, which you can use to prop up a wardrobe.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Jim Kay illustrated five of the books and needed more and more time for each. No wonder. Just try painting every brick of Diagon Alley without going mad.

@@ -31,7 +31,7 @@ Die Illusionen passieren live, ein paar Meter vor den Zuschauern. Leute steigen 
 
 Die erste Hermine auf der Bühne war Noma Dumezweni. In Hamburg wurde auf Deutsch gespielt, das war die erste Fassung in einer anderen Sprache als Englisch. Am Broadway kehrte im November 2025 Tom Felton zurück. Er ist wieder Draco, nur diesmal erwachsen und mit Sohn. Bei seinem Auftritt klatscht das Publikum angeblich so lange, dass das übrige Ensemble Zeit hat, sich hinzusetzen.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Zehn Jahre lang hatte die Londoner Fassung zwei Teile, und man musste den ganzen Tag im Theater verbringen, mit Essenspause. Im Herbst 2026 wurde sie auf einen Abend gekürzt. Dafür benutzte man eine Schere und keinen Zeitumkehrer.
 
 ## Zählt das?

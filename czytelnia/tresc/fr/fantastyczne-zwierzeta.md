@@ -37,7 +37,7 @@ Cinq parties étaient prévues. Après la troisième, le travail s’est arrêt�
 
 Rappelons que le livre d’où tout est parti est un mince manuel décrivant des animaux. Sans intrigue. C’est comme si l’on tirait trois films d’un guide des champignons. Norbert les regarderait sans doute.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Le petit-fils de Norbert, Rolf, a épousé Luna Lovegood. Imaginez les vacances en famille : deux générations de naturalistes, des jumeaux, et personne ne sait ce qu’il y a dans la valise.
 
 ## Une leçon pour les vacances

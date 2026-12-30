@@ -29,7 +29,7 @@ Los creadores de «Pokémon Go» hicieron una vez «Wizards Unite». Se corría 
 
 Quien prefiera estar sentado tiene LEGO. Los primeros sets llegaron a las tiendas ya en 2001. El gran Hogwarts de 2018 tiene 6020 piezas. Los padres aseguran que en la alfombra hay más.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En la web Pottermore podías descubrir tu patronus. La gente esperaba un león, un águila o un ciervo. A bastantes les tocó un topo. Un topo también ahuyenta a un dementor, solo que antes tiene que encontrarlo.
 
 ## Por dónde empezar

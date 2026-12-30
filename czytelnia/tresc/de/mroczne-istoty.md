@@ -39,7 +39,7 @@ Ein Werwolf sucht sich sein Schicksal nicht aus. Wolfsbanntrank lässt einen bei
 
 Zur Entspannung der Vampir Sanguini. Er kam zu Slughorns Party, sah die Schülerinnen hungrig an, und sein Betreuer gab ihm eine Pastete und sagte, er solle brav sein. Es hat gewirkt.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Sirius entkam aus dem bestbewachten Gefängnis der Welt, weil er abgenommen und sich in einen Hund verwandelt hatte. Die Wachen spürten, dass der Gefangene irgendwie weniger kompliziert war, und nahmen an, er sei eben verrückt geworden wie alle.
 
 ## Was man einpacken sollte

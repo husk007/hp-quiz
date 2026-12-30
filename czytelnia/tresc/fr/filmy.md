@@ -31,7 +31,7 @@ Peeves. On l’a même filmé, joué par le comique Rik Mayall. Il était, para�
 
 On a proposé à J.K. Rowling de jouer Lily Potter, la mère de Harry. Elle a refusé, estimant qu’elle n’était pas actrice. Les scénarios de sept des huit films sont de Steve Kloves. À leur première rencontre, il lui a avoué que son personnage préféré était Hermione. C’est à ce moment-là, dit-on, qu’elle lui a fait confiance.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > En Amérique, le premier film porte un autre titre, si bien que chaque scène où quelqu’un parle de la « pierre philosophale » a été tournée deux fois. Les acteurs répétaient la même phrase avec un autre mot, pour que personne, outre-Atlantique, n’ait peur de la philosophie.
 
 ## Lequel est le meilleur

@@ -33,7 +33,7 @@ Die zweite Staffel wurde noch vor der Premiere der ersten bestellt und soll „D
 
 Das heißt: Kinder, die heute auf dem Schoß ihrer Eltern den Ligusterweg sehen, schauen die Schlacht um Hogwarts dann auf dem eigenen Sofa. Bei uns war es mehr oder weniger genauso.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Die Eule in der Serie ist manchmal ein Roboter. Zehn wurden gebaut, jede mit etwa sechsunddreißigtausend Federn. Jemand hat sie angeklebt. Wenn du einen schlechten Tag bei der Arbeit hast, denk an den Menschen, der gerade mit der neunten Eule anfängt.
 
 ## Tischvereinbarung

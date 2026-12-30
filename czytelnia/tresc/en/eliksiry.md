@@ -41,5 +41,5 @@ Harry pretended to slip some into Ron’s juice before a match. Ron saved everyt
 
 **Mimbulus mimbletonia**, Neville’s pride, looks like a cactus with boils. Touch it and it squirts stinking sap. Neville was very proud of it, and rightly: the boy who blew up cauldrons ended up as Professor of Herbology.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Dumbledore discovered twelve uses of dragon’s blood. The twelfth is said to be oven cleaner. The research took years, and anyone who keeps house could have told him the same about vinegar.

@@ -37,5 +37,5 @@ Harry trafia go zaklęciem z marginesu podręcznika. Sectumsempra, dopisek „na
 
 Jaskinia, jezioro pełne inferiusów, fałszywy medalion z kartką od R.A.B. Dumbledore wraca osłabiony i ginie na Wieży Astronomicznej z ręki człowieka, któremu ufał najbardziej. Dopiero tom później dowiemy się, że to była prośba.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Fenrir Greyback pogryzł w tej bitwie twarz Billa Weasleya. Pani Weasley martwi się o ślub, a Fleur pyta, czy ktoś naprawdę sądzi, że ją to zniechęci, skoro ona jest wystarczająco ładna za dwoje. W ten sposób zdobywa się teściową.

@@ -37,5 +37,5 @@ Harry trifft ihn mit einem Zauber vom Rand des Lehrbuchs. Sectumsempra, Notiz �
 
 Eine Höhle, ein See voller Inferi, ein falsches Medaillon mit einem Zettel von R.A.B. Dumbledore kommt geschwächt zurück und stirbt auf dem Astronomieturm durch die Hand des Mannes, dem er am meisten vertraute. Erst einen Band später erfahren wir, dass es eine Bitte war.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > In dieser Schlacht biss Fenrir Greyback Bill Weasley ins Gesicht. Mrs Weasley sorgt sich um die Hochzeit, und Fleur fragt, ob jemand ernsthaft glaube, das schrecke sie ab, schließlich sehe sie gut genug für beide aus. So gewinnt man eine Schwiegermutter.

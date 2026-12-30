@@ -41,5 +41,5 @@ The Department of Mysteries. The Unspeakables work here, and they don’t say wh
 
 He didn’t say outright what it was. A hint: it isn’t taxes.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The world’s greatest secret, a Death Eater break-in, a wrecked entrance hall. The newspapers only wrote about it once the minister had seen Voldemort with his own eyes, in his slippers, in his own hall. Until then it was held that the problem hadn’t been submitted on the proper form.

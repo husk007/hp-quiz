@@ -33,7 +33,7 @@ Los Potter, escondidos, necesitaban un guardián secreto, alguien que fuera el �
 
 Peter entregó a sus amigos a Voldemort, fingió su propia muerte y desapareció por una alcantarilla en forma de rata. Sirius pasó doce años en Azkaban por una culpa que no era suya. No se volvió loco, porque sabía que era inocente, y los dementores no saben quitar un pensamiento que no es alegre.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El traidor más buscado del país se escondía en el dormitorio de Ron y vivía de migas. Fred y George tenían un mapa donde se veía su nombre, y ni una sola vez le preguntaron a su hermano con quién dormía.
 
 ## Travesura realizada

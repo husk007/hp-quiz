@@ -33,7 +33,7 @@ Harry habló con la serpiente en el zoo de Londres. A la boa del libro la sustit
 
 El Refugio y la tumba de Dobby estuvieron en la playa galesa de Freshwater West. Se llevaron la casa y quedaron la arena y los guijarros con mensajes. Los fans dejaban allí también calcetines, pero los cuidadores de la playa pidieron que dejaran de hacerlo, porque dañan a los animales. Dobby seguro que lo entendería. Siempre puedes ponerle el calcetín a alguien allí mismo.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En Edimburgo, en el cementerio de Greyfriars, está enterrado Thomas Riddell. Murió en 1806 y no le hizo nada a nadie. Hoy lo visitan multitudes, porque se llama casi como Voldemort.
 
 ## El lugar donde ella no estuvo

@@ -47,5 +47,5 @@ Z boginem idzie łatwiej: Riddikulus i trzeba go wyśmiać. Autorka zaprojektowa
 
 Nie zrobi obiadu z niczego. Zabrania tego Prawo Transmutacji Elementarnej Gampa, dlatego trójka w namiocie jadła grzyby i się kłóciła. Nie obudzi też zmarłych. Nie ma na to żadnego słowa, choć szukali go najwięksi.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Szóstoklasiści uczą się czarować bez mówienia. Hogwart latami uczył ich poprawnej wymowy, a potem kazał im się zamknąć.

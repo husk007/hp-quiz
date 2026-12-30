@@ -31,7 +31,7 @@ Der Chemielehrer John Nettleship war streng und hatte lange Haare. Als er hörte
 
 Hermine ist die Autorin selbst als Kind, ein bisschen überzeichnet: die Hand immer oben.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Den letzten Band beendete sie im Hotel Balmoral. Das Datum, den 11. Januar 2007, schrieb sie auf eine Marmorbüste im Zimmer. Wir bekommen für einen Tassenrand auf dem Hoteltisch eine Rechnung.
 
 ## Und nach Potter

@@ -31,7 +31,7 @@ In Leicester Square in London there’s a statue of Harry on a broomstick, in th
 
 In New York, since 2021, there’s been a huge shop where guests are greeted by Fawkes the phoenix, the size of a small car. Technically it’s not a museum. Technically you can spend half a day there too.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Halfway round Leavesden they sell Butterbeer. Hundreds of people come out with foam moustaches, take a photo, and nobody says anything to anyone. That’s why in pictures from Hogwarts half the families look like Hagrid.
 
 ## What you won’t find

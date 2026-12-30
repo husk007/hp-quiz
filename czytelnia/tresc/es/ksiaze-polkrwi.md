@@ -37,5 +37,5 @@ Harry le da con un hechizo del margen del manual. Sectumsempra, con la nota «pa
 
 Una cueva, un lago lleno de inferi, un guardapelo falso con una nota de R.A.B. Dumbledore vuelve debilitado y muere en la torre de Astronomía a manos del hombre en quien más confiaba. Solo un tomo después sabremos que había sido un ruego.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En esa batalla Fenrir Greyback le mordió la cara a Bill Weasley. La señora Weasley se preocupa por la boda, y Fleur pregunta si alguien cree de verdad que eso la va a echar atrás, cuando ella es lo bastante guapa por los dos. Así se conquista a una suegra.

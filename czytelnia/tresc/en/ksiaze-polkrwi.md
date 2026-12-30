@@ -37,5 +37,5 @@ Harry hits him with a spell from the margin of the textbook. Sectumsempra, with 
 
 A cave, a lake full of Inferi, a fake locket with a note from R.A.B. Dumbledore comes back weakened and dies on the Astronomy Tower at the hand of the man he trusted most. Only a book later do we learn that it had been a request.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > In this battle Fenrir Greyback bit Bill Weasley’s face. Mrs Weasley worries about the wedding, and Fleur asks whether anyone really thinks that will put her off, seeing as she’s good-looking enough for both of them. That’s how you win over a mother-in-law.

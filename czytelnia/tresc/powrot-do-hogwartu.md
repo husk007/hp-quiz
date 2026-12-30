@@ -41,5 +41,5 @@ Są też koncerty: na wielkim ekranie film, a pod ekranem orkiestra, która gra 
 
 Daniel Radcliffe w 2024 roku zdobył nagrodę Tony za musical. Śpiewał, i to bardzo dobrze. Gruba Dama z obrazu powinna wziąć u niego lekcje.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Co roku 1 września tłum na King’s Cross odlicza do jedenastej i macha pociągowi, którego nie ma. Tablica odjazdów czasem pokazuje Ekspres Hogwart. Pasażerowie do Leeds udają, że to normalne.

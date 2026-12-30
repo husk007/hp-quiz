@@ -41,5 +41,5 @@ Il y a également des concerts : le film sur un écran géant et, dessous, un or
 
 En 2024, Daniel Radcliffe a reçu un Tony Award pour une comédie musicale. Il chantait, et très bien. La Grosse Dame du tableau devrait prendre des leçons avec lui.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Chaque 1er septembre, à King’s Cross, une foule compte à rebours jusqu’à onze heures et salue un train qui n’existe pas. Le tableau des départs affiche parfois le Poudlard Express. Les voyageurs pour Leeds font comme si c’était normal.

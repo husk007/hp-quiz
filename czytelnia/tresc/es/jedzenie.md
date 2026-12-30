@@ -33,7 +33,7 @@ Dumbledore tiene necesidades más sencillas: los caramelos de limón. En el prim
 
 **Los caramelos ácidos** pueden abrir un agujero en la lengua. Ron lo sabe, porque de pequeño sus hermanos le dieron uno. Honeydukes los vende legalmente.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > El remedio más eficaz contra un monstruo que absorbe la alegría de vivir es una tableta de chocolate. Ni un hechizo ni una poción, solo chocolate. Médicos, por favor, tomen nota.
 
 ## Para llevar a casa

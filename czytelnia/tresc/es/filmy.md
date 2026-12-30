@@ -31,7 +31,7 @@ Peeves. Incluso se rodó, lo interpretaba el cómico Rik Mayall. Dicen que era t
 
 A J.K. Rowling le propusieron hacer de Lily Potter, la madre de Harry. Se negó porque pensaba que no era actriz. Los guiones de siete de las ocho películas los escribió Steve Kloves. En la primera reunión le confesó que su personaje favorito era Hermione. Dicen que fue entonces cuando ella confió en él.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En Estados Unidos la primera película se titula de otra manera, así que todas las escenas en las que alguien dice «piedra filosofal» se rodaron dos veces. Los actores repetían la misma frase con otra palabra, para que nadie al otro lado del océano se asustara de la filosofía.
 
 ## Cuál es la mejor

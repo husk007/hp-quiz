@@ -37,7 +37,7 @@ Cinq pattes, un pelage roux, de l’appétit pour les humains. Il vit sur l’î
 
 **Les Chaperons rouges** se tiennent là où le sang a coulé, et ils ont des gourdins. **L’Hippogriffe** est très bien, à condition de t’incliner et de ne pas l’insulter. Malefoy le savait depuis trois minutes et n’a pas tenu.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Les Scroutts à pétard n’ont aucune note du ministère, car ils n’existaient pas auparavant. Hagrid a croisé une Manticore avec un Crabe de Feu et les a donnés en cours à des élèves de quatorze ans. Personne ne savait ce qu’ils mangeaient, ni par quel bout.
 
 ## Comment survivre

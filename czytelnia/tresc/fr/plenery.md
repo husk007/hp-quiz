@@ -33,7 +33,7 @@ C’est au zoo de Londres que Harry a parlé au serpent. Le boa du livre a été
 
 La Chaumière aux Coquillages et la tombe de Dobby se trouvaient sur la plage galloise de Freshwater West. On a enlevé la maison, il est resté du sable et des galets couverts de messages. Les fans y laissaient aussi des chaussettes, mais les gardiens de la plage ont demandé d’arrêter, car elles nuisent aux animaux. Dobby aurait sûrement compris. On peut toujours enfiler la chaussette à quelqu’un sur place.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > À Édimbourg, au cimetière de Greyfriars, repose Thomas Riddell. Il est mort en 1806 et n’a fait de mal à personne. Aujourd’hui, des foules viennent le voir, parce qu’il s’appelle presque comme Voldemort en anglais.
 
 ## L’endroit où elle n’est jamais allée

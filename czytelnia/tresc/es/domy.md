@@ -31,7 +31,7 @@ El fundador, Salazar Slytherin, se peleó con los otros tres por a quién había
 
 En honor a la verdad, no todos los villanos salieron de aquí. El traidor de los Potter llevaba la bufanda escarlata de Gryffindor.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > Los puntos se le quitan a toda la casa. Un niño de once años llega tarde a Pociones y doscientas personas se quedan con menos rubíes. Los pedagogos tienen una palabra para eso, pero no es apta para la Sección Prohibida.
 
 ## Entonces, ¿dónde estás tú?

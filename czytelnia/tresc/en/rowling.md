@@ -31,7 +31,7 @@ Her chemistry teacher, John Nettleship, was strict and had long hair. When he he
 
 Hermione is the author herself as a child, slightly exaggerated: hand always in the air.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > She finished the last book in the Balmoral Hotel. She wrote the date, 11 January 2007, on a marble bust in the room. When we leave a cup ring on a hotel table, we get a bill.
 
 ## And after Potter

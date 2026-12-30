@@ -37,7 +37,7 @@ Five legs, reddish fur, an appetite for people. It lives on the Isle of Drear, n
 
 **Red Caps** sit where blood has been spilt, and they have clubs. **The Hippogriff** is all right, provided you bow and don’t insult it. Malfoy had known that for three minutes and couldn’t hold out.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Blast-Ended Skrewts have no Ministry rating at all, because they hadn’t existed before. Hagrid crossed a manticore with a fire crab and gave them to fourteen-year-olds in class. Nobody knew what they ate or at which end.
 
 ## How to survive

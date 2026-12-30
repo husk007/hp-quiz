@@ -29,7 +29,7 @@ Fluffy the dog falls asleep to any old tune. Hagrid let that slip to a stranger 
 
 At the end Professor Quirrell was waiting. Under his turban, on the back of his head, he had Voldemort’s face. That explains a lot, for example the smell of garlic and why he never turned his back on the class.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > The Mirror of Erised shows your deepest desire. Harry sees his parents. Dumbledore, the most powerful wizard of the age, claims he sees himself with a pair of warm socks.
 
 ## The last ten points

@@ -45,7 +45,7 @@ Séparément, chacun aurait des ennuis. Ensemble, ils en ont tous les ans, en g�
 
 Le partage des tâches est simple. Hermione sait ce qu’il faut faire. Harry le fait. Pendant ce temps, Ron dit quelque chose qui empêche les deux autres de devenir fous, et c’est seulement quand il n’est plus là qu’on voit à quel point c’était important. Après son départ, dans le septième tome, il fait si silencieux sous la tente qu’on entend la pluie.
 
-> **Absurde niveau 100**
+> **Tout droit du « Chicaneur »**
 > Au début de la première année, ils se connaissaient depuis deux mois, et Hermione a menti pour eux à un professeur en disant qu’elle était allée chercher le troll toute seule. L’élève la plus sage de l’école, son premier mensonge, et tout de suite un pareil.
 
 ## Remarque finale de la commission

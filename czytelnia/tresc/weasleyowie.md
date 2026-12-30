@@ -33,7 +33,7 @@ Magiczne Dowcipy Weasleyów działają na Pokątnej 93. Hitem są Bombonierki Le
 
 W siódmym tomie George stracił ucho i natychmiast zaczął z tego żartować. Kilka miesięcy później stracił Freda. O tym nikt już nie żartuje. Ich urodziny są 1 kwietnia.
 
-> **Absurd poziomu 100**
+> **Prosto z „Żonglera”**
 > Rodzice, którym nie starcza na nową różdżkę dla syna, bez słowa przyjmują przy stole jeszcze jednego chłopca. A potem jego koleżankę. A potem połowę ruchu oporu.
 
 ## Co mają

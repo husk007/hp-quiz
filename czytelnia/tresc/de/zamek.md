@@ -39,5 +39,5 @@ Die Erstklässler kommen mit Booten an, geführt von Hagrid mit einer Laterne. I
 
 Das Ganze liegt in Schottland. Ein Muggel sieht nur eine Ruine mit einem Schild, dass Einsturzgefahr besteht. Solltet ihr auf einem Ausflug einmal auf so eine Ruine stoßen, versucht wenigstens, die Birne zu kitzeln.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Vier der größten Zauberer ihrer Zeit bauten vor über tausend Jahren eine Schule für Kinder. Sie dachten an eine Decke mit Sternen und bewegliche Treppen. Einer von ihnen fügte eine Schlange in der Kanalisation hinzu. Die Bauabnahme verlief ohne Beanstandungen.

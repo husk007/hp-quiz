@@ -33,7 +33,7 @@ El 22 de mayo de 2025 abrió en Orlando el parque Epic Universe. Tiene un París
 
 Varios millones de personas al año pagan por ver a Umbridge en apuros. Es difícil encontrar una alegría humana más pura.
 
-> **Absurdo nivel 100**
+> **Directo de «El Quisquilloso»**
 > En todo el parque hace un calor sofocante, y venden gruesas bufandas con los colores de las casas. Se venden de maravilla. La magia tiene sus límites, y el sentido común también.
 
 ## Para que quede claro

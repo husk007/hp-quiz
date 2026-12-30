@@ -31,7 +31,7 @@ The captain, Oliver Wood, woke his players before dawn and drew arrows for them 
 
 Ron supports the Chudley Cannons. They last won the league in 1892. The club’s motto was changed from “We shall conquer” to “Let’s all just keep our fingers crossed and hope for the best”. Supporters of the Polish national football team are now nodding with understanding.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > People play it in real life too. You run with a stick between your legs, and the Snitch is attached to the shorts of a neutral person who runs away. Since 2022 the sport has been called quadball, and it has world championships and perfectly serious referees.
 
 ## The final whistle

@@ -29,7 +29,7 @@ Die Macher von „Pokémon Go“ hatten einmal „Wizards Unite“. Man lief dur
 
 Wer lieber sitzt, hat LEGO. Die ersten Sets kamen schon 2001 in die Läden. Das große Hogwarts von 2018 hat 6020 Teile. Eltern behaupten, im Teppich seien es mehr.
 
-> **Absurdität Stufe 100**
+> **Frisch aus dem „Klitterer“**
 > Auf der Seite Pottermore konnte man seinen Patronus entdecken. Die Leute hofften auf Löwe, Adler oder Hirsch. Ziemlich viele bekamen einen Maulwurf. Auch ein Maulwurf vertreibt einen Dementor, er muss ihn nur erst finden.
 
 ## Womit anfangen

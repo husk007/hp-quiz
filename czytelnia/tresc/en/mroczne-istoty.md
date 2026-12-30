@@ -39,7 +39,7 @@ A werewolf doesn’t choose its fate. Wolfsbane Potion lets you keep your mind a
 
 For light relief, Sanguini the vampire. He came to Slughorn’s party, gazed hungrily at the girls, and his minder gave him a pasty and told him to behave. It worked.
 
-> **Level 100 absurdity**
+> **Straight from The Quibbler**
 > Sirius escaped from the best-guarded prison in the world because he’d got thin and turned into a dog. The guards sensed that the prisoner had become somehow less complicated and decided he’d simply gone mad like everyone else.
 
 ## What to pack
