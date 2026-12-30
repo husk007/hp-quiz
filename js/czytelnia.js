@@ -1,22 +1,28 @@
 // Mosty między quizem a Czytelnią. Mapa pytań dogrywa się dopiero wtedy, gdy jest potrzebna, a sieć gry nic o tym nie wie.
+import { ile, jezyk, t } from './i18n.js';
 import { podpis } from './podpis.js';
-import { esc, plural, store } from './ui.js';
+import { esc, store } from './ui.js';
 
 export const ILE = 40; // liczba gotowych artykułów; wpisuje ją npm run czytelnia
-export const ileArtykulow = `${ILE} ${plural(ILE, 'artykuł', 'artykuły', 'artykułów')}`;
+const JEZYKI_CZYTELNI = ['pl', 'en', 'es', 'de', 'uk', 'fr']; // te języki mają wszystkie artykuły; wpisuje je npm run czytelnia
+export const jestCzytelnia = () => ILE > 0 && JEZYKI_CZYTELNI.includes(jezyk);
+export const adresCzytelni = () => (jezyk === 'pl' ? 'czytelnia/' : `czytelnia/${jezyk}/`);
+export const ileArtykulow = ile(ILE, 'artykuly');
 
 let mapa = null; // podpis pytania -> { slug, tytul }
 export function wczytajMape(gotowe = () => {}) {
-  import('./czytelnia-mapa.js').then((m) => {
+  if (!jestCzytelnia()) return;
+  const v = new URL(import.meta.url).search;
+  Promise.all([import('./czytelnia-mapa.js'), jezyk === 'pl' ? { TYTULY: {} } : import(`./lang/${jezyk}-tytuly.js${v}`)]).then(([m, { TYTULY }]) => {
     mapa = new Map();
-    for (const [slug, tytul, podpisy] of m.MAPA) for (const p of podpisy.split(' ')) mapa.set(p, { slug, tytul });
+    for (const [slug, tytul, podpisy] of m.MAPA) for (const p of podpisy.split(' ')) mapa.set(p, { slug, tytul: TYTULY[slug] ?? tytul });
     gotowe();
   }).catch(() => { /* bez mapy gra działa normalnie, tylko bez odnośników */ });
 }
 
 export const rozdzial = (pytanie) => {
   const a = mapa?.get(podpis(pytanie));
-  return a ? `<p class="chapter">Rozdział: ${esc(a.tytul)}</p>` : '';
+  return a ? `<p class="chapter">${t`Rozdział: ${esc(a.tytul)}`}</p>` : '';
 };
 
 /** Zapamiętuje na tym telefonie, jak poszło pytanie, żeby po grze podsunąć pasujące artykuły. */
@@ -53,5 +59,5 @@ export function doPoczytania(wyniki) {
   const lista = polecane(wyniki);
   if (!lista.length) return '';
   const link = (href, tekst) => `<li><a href="${href}?z=gry" target="_blank" rel="noopener">${tekst}</a></li>`;
-  return `<section class="reads"><h2>Poczytaj po grze</h2><ul>${lista.map((a) => link(`czytelnia/${a.slug}.html`, esc(a.tytul))).join('')}${lista.length < 2 ? link('czytelnia/', 'Cała Zakazana Czytelnia') : ''}</ul><p class="hint">Otworzy się w nowej karcie. Gra poczeka w&nbsp;tej.</p></section>`;
+  return `<section class="reads"><h2>${t`Poczytaj po grze`}</h2><ul>${lista.map((a) => link(`${adresCzytelni()}${a.slug}.html`, esc(a.tytul))).join('')}${lista.length < 2 ? link(adresCzytelni(), t`Cała Zakazana Czytelnia`) : ''}</ul><p class="hint">${t`Otworzy się w nowej karcie. Gra poczeka w&nbsp;tej.`}</p></section>`;
 }

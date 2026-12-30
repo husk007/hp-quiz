@@ -1,0 +1,801 @@
+# id|question|answers in the order of the Polish base ("=" means the same as in Polish)|fun fact
+kamien-filozoficzny-01|Where did Harry sleep at the Dursleys’ before the letter from Hogwarts arrived?|In the cupboard under the stairs|In the attic|In the garage|In the cellar|The first Hogwarts letter was addressed to that very cupboard.
+kamien-filozoficzny-02|At what address in Little Whinging do the Dursleys live?|4 Privet Drive|221B Baker Street|12 Grimmauld Place|7 Magnolia Road|The number is perfectly normal, just as the Dursleys like it.
+kamien-filozoficzny-03|What does Grunnings, the firm where Uncle Vernon works, make?|Drills|Umbrellas|Lawnmowers|Suits|Vernon is a director and can talk about drills for hours.
+kamien-filozoficzny-04|How many birthday presents did Dudley count before losing his temper?|=|The year before there had been 38, so this was a serious drama.
+kamien-filozoficzny-05|Which animal did Harry talk to at the zoo without knowing it was magic?|A boa constrictor|A parrot|A gorilla|A tortoise|A moment later the glass vanished and Dudley fell in.
+kamien-filozoficzny-06|What did Hagrid conjure up on Dudley when they first met?|A pig’s tail|Donkey ears|Rabbit teeth|Horns|Hagrid meant to turn him into a whole pig, but it didn’t quite work.
+kamien-filozoficzny-07|From which Gringotts vault did Hagrid collect the Philosopher’s Stone?|=|Someone tried to rob it that same day, but it was already empty.
+kamien-filozoficzny-08|Which platform does the train to Hogwarts leave from?|=|You walk through the barrier between platforms 9 and 10.
+kamien-filozoficzny-09|How many heads does Fluffy, the dog guarding the trapdoor, have?|Three|Two|Seven|One|Hagrid bought him from a Greek chap he met in the pub.
+kamien-filozoficzny-10|What sent Fluffy to sleep?|Music|Warm milk|A scratch behind the ears|Darkness|A few notes on a flute did the trick.
+kamien-filozoficzny-11|What did Hermione, Ron and Harry defeat together in the girls’ bathroom at Halloween?|A mountain troll|A Basilisk|A werewolf|A Boggart|From that moment on they were friends.
+kamien-filozoficzny-12|What does Dumbledore claim to see in the Mirror of Erised?|Himself holding a pair of woollen socks|Himself on a throne|The Philosopher’s Stone|An empty room|He added that people will insist on giving him books for Christmas.
+kamien-filozoficzny-13|Who created the Philosopher’s Stone?|=|Flamel really lived: he was a Paris scribe who died in 1418.
+kamien-filozoficzny-14|What did Professor Quirrell hide Voldemort’s face under?|A turban|A mask|A wig|A scarf|He claimed the turban was a gift from an African prince.
+kamien-filozoficzny-15|Which piece was Ron in the giant game of wizard chess?|A knight|A rook|The king|A pawn|He sacrificed himself so that Harry could give checkmate.
+kamien-filozoficzny-16|Who earned the last 10 points from Dumbledore that won Gryffindor the House Cup?|Neville|Hermione|Ron|Seamus|For having the courage to stand up to his friends.
+kamien-filozoficzny-17|Harry caught the Golden Snitch in his first match with his mouth.|It looked as if he was about to be sick.
+kamien-filozoficzny-18|The Sorting Hat put Harry in Gryffindor at once, without hesitating.|It considered Slytherin for a long time, but Harry asked not to go there.
+kamien-filozoficzny-19|In the Forbidden Forest, Voldemort was drinking unicorn blood.|The blood saves your life but condemns you to a cursed one.
+kamien-filozoficzny-20|Harry got his first broomstick from Sirius Black.|Professor McGonagall sent him the Nimbus 2000. It was the Firebolt that came from Sirius.
+komnata-tajemnic-01|Who warned Harry not to go back to Hogwarts for his second year?|Dobby|Hedwig|Sirius|Firenze|The elf even intercepted the letters from his friends.
+komnata-tajemnic-02|How did Harry and Ron get to school at the start of their second year?|In a flying Ford Anglia|On a broomstick for two|On Hagrid’s motorbike|On the Knight Bus|The barrier to platform 9¾ had closed right in front of them.
+komnata-tajemnic-03|Which tree did Harry and Ron hit when landing at Hogwarts?|The Whomping Willow|The Writhing Oak|The Purring Pine|A rowan|The tree hit back with interest, and Ron’s wand got broken too.
+komnata-tajemnic-04|What did Ron’s mum send him after the car adventure?|A Howler|A cake|New robes|A Dungbomb|The Howler shouted across the whole Great Hall.
+komnata-tajemnic-05|Who taught Defence Against the Dark Arts in the second year?|=|Five times in a row he won the Most Charming Smile Award.
+komnata-tajemnic-06|Who was the first to be Petrified after the Chamber was opened?|Mrs Norris|Colin Creevey|Hermione|Nearly Headless Nick|Filch’s cat saw the Basilisk’s reflection in a puddle.
+komnata-tajemnic-07|What did Hermione accidentally half turn into after drinking Polyjuice Potion?|A cat|An owl|A toad|Goyle|The hair from Millicent Bulstrode’s robes turned out to be cat fur.
+komnata-tajemnic-08|Who did Harry and Ron turn into to question Malfoy?|Crabbe and Goyle|Fred and George|Flint and Zabini|Percy and Oliver|Ron was Crabbe and Harry was Goyle.
+komnata-tajemnic-09|Where was the entrance to the Chamber of Secrets?|In Moaning Myrtle’s bathroom|In the library|In Snape’s office|Under the Great Hall|The tap with a snake scratched on it had never worked.
+komnata-tajemnic-10|Whose diary possessed Ginny Weasley?|Tom Riddle’s|Draco Malfoy’s|Percy’s|Lucius Malfoy’s|Lucius Malfoy slipped it to her in the bookshop.
+komnata-tajemnic-11|What monster lived in the Chamber of Secrets?|A Basilisk|A dragon|A Hydra|An Acromantula|It moved around the school through the pipes.
+komnata-tajemnic-12|What is so special about Fawkes’s tears that they saved Harry’s life?|They heal wounds|They stop time|They make you invisible|They blind enemies|The phoenix tears neutralised the Basilisk venom.
+komnata-tajemnic-13|What did Harry pull Gryffindor’s sword out of?|The Sorting Hat|The lake|Slytherin’s statue|A vault|Dumbledore said later that only a true Gryffindor could have done it.
+komnata-tajemnic-14|What did Harry use to destroy the diary?|A Basilisk fang|The sword|Fire|The Reducto curse|The first Horcrux destroyed, though nobody knew it yet.
+komnata-tajemnic-15|What freed Dobby from serving the Malfoys?|A sock|A letter|A glove|A Galleon|Harry hid it in the diary, which Lucius then handed to the elf.
+komnata-tajemnic-16|Which anniversary of his death did Nearly Headless Nick celebrate?|The 500th|The 100th|The 250th|The 1000th|There was rotten salmon on the table and a cake shaped like a tombstone.
+komnata-tajemnic-17|Hagrid was once expelled from Hogwarts, accused of opening the Chamber.|Tom Riddle framed him, and Aragog was taken for the monster.
+komnata-tajemnic-18|Lockhart really did everything described in his books.|He took credit for other people’s deeds and wiped the real heroes’ memories.
+komnata-tajemnic-19|When a spell backfired from Ron’s broken wand, it was Ron who started vomiting slugs.|He wanted to punish Malfoy for insulting Hermione.
+komnata-tajemnic-20|Most wizards can speak Parseltongue.|It’s extremely rare, which is why the school began to fear Harry.
+wiezien-azkabanu-01|What did Harry do to Aunt Marge by accident?|Blew her up like a balloon|Turned her into a cat|Made her invisible|Took away her voice|She insulted his parents, so up to the ceiling she went.
+wiezien-azkabanu-02|What is the purple triple-decker bus for stranded wizards called?|The Knight Bus|The Night Owl|The Gallant Minstrel|The Mad Dragon|Just stick out your wand at the kerb.
+wiezien-azkabanu-03|Who escaped from Azkaban just before Harry’s third year?|Sirius Black|Lucius Malfoy|Bellatrix Lestrange|Barty Crouch Senior|He squeezed through the bars as a skinny dog.
+wiezien-azkabanu-04|What did Lupin give Harry on the train after the Dementor?|Chocolate|Butterbeer|A blanket|Pepperup Potion|It’s the simplest cure for meeting a Dementor.
+wiezien-azkabanu-05|Who gave Harry the Marauder’s Map?|Fred and George|Lupin|Dumbledore|Oliver Wood|They stole it from Filch’s drawer in their first year.
+wiezien-azkabanu-06|Which words open the Marauder’s Map?|I solemnly swear that I am up to no good|Open sesame|Show me the way to Hogsmeade|Long live the Marauders|A quick “Mischief managed” closes it.
+wiezien-azkabanu-07|Why couldn’t Harry officially visit Hogsmeade in his third year?|He had no signed permission form|He had no money|He was too young|He had detention with Snape|Uncle Vernon was going to sign it, but then Aunt Marge floated away.
+wiezien-azkabanu-08|How do you safely open The Monster Book of Monsters?|Stroke its spine|Pour water on it|Sing to it|Shake it|Hagrid was genuinely surprised that nobody had worked it out.
+wiezien-azkabanu-09|Who was sentenced to death for wounding Malfoy?|Buckbeak the Hippogriff|Fang the dog|Aragog the spider|Norbert the dragon|Malfoy insulted Buckbeak, and Buckbeak has his pride.
+wiezien-azkabanu-10|What does the Boggart show Harry, in class and later on?|A Dementor|Voldemort|A spider|Uncle Vernon|Lupin decided that what Harry fears most is fear itself.
+wiezien-azkabanu-11|Which death omen did Professor Trelawney see in Harry’s tea leaves?|The Grim|A raven|A skull|A black cat|The Grim is a giant black dog, and one really was following him.
+wiezien-azkabanu-12|How did Hermione turn back time to get to all her lessons?|With a Time-Turner|With a memory potion|With a Golden Snitch|With Merlin’s calendar|McGonagall had to write piles of letters to the Ministry about it.
+wiezien-azkabanu-13|Who was Scabbers the rat really?|Peter Pettigrew|Sirius Black|Remus Lupin|Percy Weasley|He lived with the Weasleys for twelve years, rather a long time for a rat.
+wiezien-azkabanu-14|Who guarded the entrance to Gryffindor Tower while the Fat Lady was too scared?|Sir Cadogan|Peeves|The Bloody Baron|Phineas Nigellus|He challenged students to duels and kept changing the passwords.
+wiezien-azkabanu-15|What shape does Harry’s Patronus take?|A stag|A wolf|A phoenix|A dog|The same shape his father used to change into.
+wiezien-azkabanu-16|Who turned out to be the mysterious wizard who saved Harry by the lake?|Harry himself|His father|Dumbledore|Snape|He went back in time and realised he had seen himself.
+wiezien-azkabanu-17|Voldemort doesn’t appear in person even once in this book.|It’s the only volume in which Harry doesn’t meet him in any form.
+wiezien-azkabanu-18|Hermione hit Draco Malfoy in the face.|In the book it was a hard slap, in the film a punch.
+wiezien-azkabanu-19|Sirius Black really did betray Harry’s parents.|Peter Pettigrew did. He was their Secret-Keeper.
+wiezien-azkabanu-20|Harry lost the match against Hufflepuff because of the Dementors, and his broom hit the Whomping Willow.|That was the end of the Nimbus 2000.
+czara-ognia-01|Which teams played in the Quidditch World Cup final?|Ireland and Bulgaria|England and France|Peru and Norway|Scotland and Romania|Krum caught the Snitch, but Ireland won anyway.
+czara-ognia-02|Which object was the Portkey to the World Cup for the Weasleys and Harry?|An old boot|A paint tin|A broken clock|An umbrella|Portkeys have to look like rubbish so that Muggles won’t pick them up.
+czara-ognia-03|What chose the champions for the Triwizard Tournament?|The Goblet of Fire|The Sorting Hat|The mirror|A student vote|You dropped in a slip with your name and school on it.
+czara-ognia-04|Which school was NOT officially meant to take part in the Triwizard Tournament?|Ilvermorny|Hogwarts|Durmstrang|Beauxbatons|Ilvermorny is the North American school of magic.
+czara-ognia-05|Who was the other Hogwarts champion besides Harry?|Cedric Diggory|Oliver Wood|Percy Weasley|Roger Davies|The Hufflepuffs were proud: they rarely got a hero like that.
+czara-ognia-06|What happened to Fred and George when they crossed the Age Line?|They grew long beards|They shrank|They turned into toads|They fell asleep|Madam Pomfrey had to deal with them. Dumbledore admired the effect.
+czara-ognia-07|Which dragon did Harry face in the first task?|A Hungarian Horntail|A Swedish Short-Snout|A Common Welsh Green|A Chinese Fireball|He drew the most dangerous of the four.
+czara-ognia-08|How did Harry deal with the dragon?|He summoned his broom|He put it to sleep|He turned a rock into a dog|He sang to it|He practised Accio all night with Hermione.
+czara-ognia-09|What let Harry breathe under water?|Gillyweed|The Bubble-Head Charm|Fish potion|A merman’s scale|In the book Dobby gave it to him, in the film it was Neville.
+czara-ognia-10|Who did Harry bring up from the lake besides Ron?|Gabrielle Delacour|Hermione|Cho Chang|Padma Patil|Fleur’s sister, because Fleur never made it there.
+czara-ognia-11|Who did Hermione go to the Yule Ball with?|Viktor Krum|Ron|Neville|Harry|Ron was so jealous that he spoiled the evening for both of them.
+czara-ognia-12|Who did Harry dance with at the ball?|Parvati Patil|Cho Chang|Ginny Weasley|Luna Lovegood|Her twin sister Padma went with Ron.
+czara-ognia-13|Which insect did Rita Skeeter become to eavesdrop on people?|A beetle|A fly|A wasp|A moth|She was an unregistered Animagus, and Hermione shut her in a jar.
+czara-ognia-14|Who spent the whole year pretending to be Mad-Eye Moody?|Barty Crouch Junior|Peter Pettigrew|Lucius Malfoy|Igor Karkaroff|Polyjuice Potion helped: he kept sipping it from a hip flask.
+czara-ognia-15|What happened when Harry and Cedric grabbed the Cup together?|It took them to a graveyard|The Cup cracked|They both fell asleep|Fireworks went off|The Cup was a Portkey to Little Hangleton.
+czara-ognia-16|Who did Harry give his thousand Galleons of prize money to?|Fred and George|Cedric’s parents|Ron|The hospital|That’s how the twins opened their joke shop.
+czara-ognia-17|You had to be 17 to enter the tournament.|That’s when a wizard comes of age.
+czara-ognia-18|Harry’s and Voldemort’s wands have cores from the same phoenix.|That’s why a golden thread joined them during the graveyard duel.
+czara-ognia-19|The third task of the tournament was a broomstick race.|It was a maze of hedges full of creatures and spells.
+czara-ognia-20|Hermione founded a society to defend the rights of house-elves.|S.P.E.W., the Society for the Promotion of Elfish Welfare.
+zakon-feniksa-01|Who attacked Harry and Dudley in Little Whinging?|Dementors|Death Eaters|Werewolves|Inferi|Dolores Umbridge had sent them, though nobody knew it.
+zakon-feniksa-02|Where were the headquarters of the Order of the Phoenix?|12 Grimmauld Place|The Burrow|The Shrieking Shack|The Leaky Cauldron|It’s Sirius’s family home, and he truly hated it.
+zakon-feniksa-03|What did the portrait of Sirius’s mother in the hall do?|Screamed and insulted guests|Sang carols|Gave away passwords|Wept|It couldn’t be taken down because of a Permanent Sticking Charm.
+zakon-feniksa-04|Which colour did Dolores Umbridge adore?|Pink|Green|Black|Yellow|Plus little bows and plates with kittens.
+zakon-feniksa-05|What was unusual about the quill Harry used in detention?|It wrote in his own blood|It changed the words by itself|It wrote invisibly|It screamed|The words “I must not tell lies” stayed on his hand.
+zakon-feniksa-06|What was the secret student group practising defence called?|Dumbledore’s Army|The Duelling Club|Potter’s Legion|The Phoenix Brotherhood|Cho and Ginny came up with the name, and it was the Ministry’s worst nightmare.
+zakon-feniksa-07|Where did Dumbledore’s Army meet?|In the Room of Requirement|In the Forbidden Forest|In the kitchens|In the prefects’ bathroom|Dobby told Harry about the room.
+zakon-feniksa-08|How did D.A. members learn the date of the next meeting?|From fake Galleons|By owl post|From moving portraits|From the Marauder’s Map|Hermione enchanted the coins so that they grew hot.
+zakon-feniksa-09|What did Fred and George leave in a corridor when they left school?|A Portable Swamp|A herd of gnomes|A snowdrift|A maze|Flitwick later kept a small patch of it under the window as a tribute.
+zakon-feniksa-10|What was Snape supposed to teach Harry in extra lessons?|Occlumency|Apparition|Becoming an Animagus|Flying without a broom|It’s the art of closing your mind to intruders.
+zakon-feniksa-11|Who was the first to kiss Harry?|Cho Chang|Ginny Weasley|Luna Lovegood|Hermione Granger|It was under the mistletoe in the Room of Requirement, and Cho was crying.
+zakon-feniksa-12|Which publication printed Harry’s honest interview?|The Quibbler|The Daily Prophet|Witch Weekly|The Hogsmeade Echo|Umbridge banned the magazine, so the whole school read it.
+zakon-feniksa-13|What were the Death Eaters after in the Department of Mysteries?|A prophecy|The Philosopher’s Stone|A cloak|The Elder Wand|Only the person it concerned could take it off the shelf.
+zakon-feniksa-14|Who died in the Department of Mysteries?|Sirius Black|Remus Lupin|Mad-Eye Moody|Nymphadora Tonks|He fell through the veil hanging in a stone archway.
+zakon-feniksa-15|What did the friends fly to London on?|Thestrals|Broomsticks|Hippogriffs|A carpet|Some of them couldn’t see what they were sitting on.
+zakon-feniksa-16|Who made the prophecy about Harry and Voldemort?|Sybill Trelawney|Firenze|Cassandra|Albus Dumbledore|It was at the Hog’s Head, during a job interview.
+zakon-feniksa-17|“Order of the Phoenix” is the longest book in the series.|The Polish edition has more than 900 pages.
+zakon-feniksa-18|The prophecy could have been about Neville Longbottom as well.|He was born a day before Harry, on 30 July.
+zakon-feniksa-19|The teachers elected Umbridge head of Hogwarts.|The Ministry appointed her, and the head’s office wouldn’t let her in.
+zakon-feniksa-20|Harry was tried before the Wizengamot for casting a Patronus in front of a Muggle.|Dumbledore defended him, and Mrs Figg, a Squib, was the witness.
+ksiaze-polkrwi-01|Who turned out to be the Half-Blood Prince?|Severus Snape|Tom Riddle|Sirius Black|Horace Slughorn|His mother’s maiden name was Prince.
+ksiaze-polkrwi-02|What did Slughorn turn into to avoid visitors?|An armchair|A clock|A cat|A lamp|Dumbledore poked the seat with his wand.
+ksiaze-polkrwi-03|Which potion gives the drinker extraordinary luck?|Felix Felicis|Amortentia|Veritaserum|Draught of Living Death|Harry pretended to slip some into Ron’s juice before a match.
+ksiaze-polkrwi-04|What is the vow called that kills you if you break it?|The Unbreakable Vow|Merlin’s Oath|The Blood Pact|The Vow of Silence|Snape made one to Narcissa Malfoy.
+ksiaze-polkrwi-05|What did Draco spend the whole year repairing in the Room of Requirement?|A Vanishing Cabinet|A Time-Turner|A broomstick|A mirror|Its twin stood in Borgin and Burkes.
+ksiaze-polkrwi-06|Which object put a curse on Katie Bell?|An opal necklace|A ring|A locket|A brooch|It was meant for Dumbledore.
+ksiaze-polkrwi-07|What poisoned Ron on his seventeenth birthday?|Mead|Tea|Pumpkin juice|Chocolates|A bezoar pushed down his throat by Harry saved him.
+ksiaze-polkrwi-08|Who was Ron’s girlfriend for a few months?|=|She gave him a necklace that said “My Sweetheart”.
+ksiaze-polkrwi-09|How many pieces did Voldemort plan to split his soul into?|Seven|Three|Five|Thirteen|Six Horcruxes plus the part that stays in the body.
+ksiaze-polkrwi-10|Which family heirloom did Dumbledore destroy, losing the use of his hand?|Marvolo Gaunt’s ring|Rowena Ravenclaw’s diadem|Merlin’s crown|The Blacks’ brooch|The stone in the ring was the Resurrection Stone.
+ksiaze-polkrwi-11|What guarded the lake in the cave that Harry visited with Dumbledore?|Inferi|Merpeople|Grindylows|Dementors|They are dead bodies moved by Dark magic. They fear fire.
+ksiaze-polkrwi-12|Who was behind the initials R.A.B.?|=|Sirius’s younger brother swapped the locket at the cost of his life.
+ksiaze-polkrwi-13|Where did Albus Dumbledore die?|On the Astronomy Tower|In the Great Hall|In the cave|In the Forbidden Forest|The Death Eaters got into the castle through the Vanishing Cabinet.
+ksiaze-polkrwi-14|Which spell from the Prince’s textbook did Harry use on Malfoy?|=|He didn’t know what it did, and horrified himself.
+ksiaze-polkrwi-15|What were the gatherings called to which Slughorn invited chosen students?|The Slug Club|The Eagle Club|The Golden Circle|The Master’s Table|A slug is also, well, a slug.
+ksiaze-polkrwi-16|Who was mauled by Fenrir Greyback in the battle at the tower?|Bill Weasley|Neville|Percy|Lupin|Fleur declared she was good-looking enough for both of them.
+ksiaze-polkrwi-17|In this book Snape finally gets the Defence Against the Dark Arts job.|He had been applying for it for years.
+ksiaze-polkrwi-18|Harry and Ginny got together after winning a Quidditch match.|They kissed in the middle of the common room.
+ksiaze-polkrwi-19|Merope Gaunt won the heart of Tom Riddle Senior without using magic.|She most likely gave him a love potion, and when she stopped, he left.
+ksiaze-polkrwi-20|Dumbledore was buried in Godric’s Hollow next to his family.|He lies in a white tomb in the grounds of Hogwarts.
+insygnia-smierci-01|How many fake Potters helped Harry leave Privet Drive?|Six|Three|Ten|Two|With the real one that made seven, hence the chapter title.
+insygnia-smierci-02|Who died in the escape from Privet Drive besides Hedwig?|Mad-Eye Moody|George Weasley|Remus Lupin|Kingsley Shacklebolt|George lost an ear in that fight.
+insygnia-smierci-03|At whose wedding did the news of the Ministry’s fall arrive?|Bill and Fleur’s|Lupin and Tonks’s|Percy and Audrey’s|Harry and Ginny’s|A silver lynx, Kingsley’s Patronus, brought the news.
+insygnia-smierci-04|What did Dumbledore leave Ron in his will?|The Deluminator|A Golden Snitch|A book of fairy tales|His watch|The gadget later helped him find his way back to his friends.
+insygnia-smierci-05|What was hidden in the Snitch that Harry inherited?|The Resurrection Stone|A vault key|A letter|A drop of Felix Felicis|The Snitch opened only when Harry was ready to die.
+insygnia-smierci-06|Which objects make up the Deathly Hallows?|A wand, a stone and a cloak|A sword, a hat and a cup|A crown, a sceptre and an orb|A locket, a ring and a diadem|Whoever has all three becomes the Master of Death.
+insygnia-smierci-07|What form did the Patronus take that led Harry to the sword in the forest?|A doe|A stag|A phoenix|A fox|It was Snape’s Patronus, the same as Lily’s.
+insygnia-smierci-08|Who destroyed Slytherin’s locket?|Ron|Harry|Hermione|Neville|First, though, he had to pull Harry out of icy water.
+insygnia-smierci-09|Who rescued the prisoners from Malfoy Manor and paid with his life?|Dobby|Kreacher|Griphook|Luna|On the grave Harry wrote: “Here lies Dobby, a free elf.”
+insygnia-smierci-10|How did the three friends escape from Gringotts?|On a dragon’s back|In a cart|By Portkey|On a Hippogriff|The dragon was half blind and hadn’t seen the sky for ages.
+insygnia-smierci-11|Whose ghost told Harry where to look for the diadem?|The Grey Lady’s|The Fat Friar’s|The Bloody Baron’s|Moaning Myrtle’s|Helena was Rowena Ravenclaw’s daughter and had stolen the diadem herself.
+insygnia-smierci-12|Who killed Nagini with Gryffindor’s sword?|=|He drew the sword from the burning Sorting Hat.
+insygnia-smierci-13|Who defeated Bellatrix Lestrange?|Molly Weasley|Hermione Granger|Minerva McGonagall|Luna Lovegood|Bellatrix attacked Ginny. That was a mistake.
+insygnia-smierci-14|Where did Harry talk to Dumbledore after Voldemort struck him down?|At an empty King’s Cross station|In the Great Hall|In Godric’s Hollow|In the head’s office|The station was clean, bright and completely empty.
+insygnia-smierci-15|Who was the true master of the Elder Wand before Harry?|Draco Malfoy|Severus Snape|Lucius Malfoy|Gellert Grindelwald|He disarmed Dumbledore, and then Harry disarmed him.
+insygnia-smierci-16|How many years after the battle does the epilogue take place?|=|It’s 1 September 2017 on platform 9¾.
+insygnia-smierci-17|One of the Weasley twins died in the Battle of Hogwarts.|Fred died with the ghost of his last laugh still on his face.
+insygnia-smierci-18|Ron opened the Chamber of Secrets by imitating the sounds of Parseltongue.|He remembered what Harry had said to the locket.
+insygnia-smierci-19|In the book, Harry finally snaps the Elder Wand and throws it off a bridge.|That’s the film. In the book he uses it to mend his old wand and returns it to the tomb.
+insygnia-smierci-20|While travelling around Britain, the friends lived in a tent.|It was bigger inside than outside and smelled of cats.
+trojka-01|When is Harry Potter’s birthday?|31 July|1 September|31 October|24 December|His author, J.K. Rowling, has her birthday on the same day.
+trojka-02|What shape is the scar on Harry’s forehead?|A lightning bolt|A star|A crescent|The letter H|Voldemort’s rebounding curse left it.
+trojka-03|Who does Harry get his green eyes from?|His mother|His father|His grandfather|His aunt|He hears about it for seven books, from almost everyone.
+trojka-04|What do Hermione’s parents do for a living?|They’re dentists|They’re Aurors|They run a bookshop|They’re teachers|They’re Muggles, so the letter from Hogwarts came as quite a surprise.
+trojka-05|What is Ron terrified of?|Spiders|Snakes|Heights|Ghosts|Fred once turned his teddy bear into a huge spider.
+trojka-06|Where did Hermione send her parents to hide them from Voldemort?|Australia|Canada|France|Iceland|She changed their memories and their names, to Wendell and Monica Wilkins.
+trojka-07|What is Hermione’s middle name?|=|We learn it from Dumbledore’s will.
+trojka-08|Which animal leaps from Hermione’s wand when she says “Expecto Patronum”?|An otter|A cat|An owl|A beaver|Otters are J.K. Rowling’s favourite animals.
+trojka-09|What does Ron conjure up to protect himself against Dementors?|A dog|A lion|A spider|A horse|It’s a terrier, a breed known for chasing… otters.
+trojka-10|What does Hermione like to do when a problem comes up?|Go to the library|Fly her broom|Write to a newspaper|Go to bed|“When in doubt, go to the library,” as Ron summed it up.
+trojka-11|What are Harry and Ginny’s children called?|James, Albus and Lily|Remus, Teddy and Molly|Rose and Hugo|Fred, George and Luna|Rose and Hugo are Ron and Hermione’s children.
+trojka-12|What colour were Ron’s lacy dress robes?|Maroon|Purple|Green|Navy blue|He tried to remove the lace with a spell, with poor results.
+trojka-13|What job did Harry do after the war?|Auror|Teacher|Quidditch player|Healer|He eventually ran the whole Department of Magical Law Enforcement.
+trojka-14|In which O.W.L. subject did Hermione not get an Outstanding?|Defence Against the Dark Arts|Potions|Herbology|Ancient Runes|She “only” got Exceeds Expectations, and it spoiled her mood.
+trojka-15|Who shows Harry how to get onto platform 9¾?|Molly Weasley|Hagrid|Hermione|The conductor|Hagrid had forgotten to mention it.
+trojka-16|How did Hermione correct Ron’s spell in the feather lesson?|Levi-O-sa, not Levio-SA|Stress the “win”|Louder and faster|Leave out “gardium”|The feather rose obediently. Ron was not thrilled.
+trojka-17|Ron was Gryffindor’s Keeper in his sixth year.|Slytherin fans sang a particularly nasty song about him.
+trojka-18|Hermione comes from a long line of wizards.|Her parents are Muggles, which is why Malfoy insulted her.
+trojka-19|Harry has worn glasses since childhood and has poor eyesight like his father.|James Potter wore glasses too.
+trojka-20|Ron’s middle name is Bilius.|After an uncle who supposedly died a day after seeing the Grim.
+weasleyowie-01|How many children do Molly and Arthur Weasley have?|Seven|Five|Six|Eight|Six boys and one girl, Ginny.
+weasleyowie-02|What colour hair do all the Weasleys have?|Red|Black|Blond|Brown|Malfoy recognised Ron by his hair and second-hand robes.
+weasleyowie-03|What is the Weasleys’ house called?|The Burrow|The Hideout|The Fox’s Den|The Nest|It looks as if magic is holding it up, and indeed it is.
+weasleyowie-04|What does Mrs Weasley’s special clock show?|Where each family member is|The weather at Hogwarts|When lunch will be ready|The guests’ mood|One of the positions is “mortal peril”.
+weasleyowie-05|What does Mrs Weasley make for the children every Christmas?|Hand-knitted jumpers|Cashmere scarves|Socks with names on|Slippers|Ron always gets maroon, although he can’t stand it.
+weasleyowie-06|Which shop did Fred and George open?|Weasleys’ Wizard Wheezes|Zonko’s|Flourish and Blotts|Boom Brothers|It stood at number 93, Diagon Alley.
+weasleyowie-07|Where did Charlie Weasley work?|With dragons in Romania|At a bank in Egypt|At the Ministry|At the Daily Prophet|He took Hagrid’s illegal dragon there.
+weasleyowie-08|What was Bill Weasley’s job?|Curse-breaker for Gringotts|Auror|Owl breeder|Healer|He worked in Egypt, in tombs full of curses.
+weasleyowie-09|What fascinates Arthur Weasley most?|Muggle things|Dragons|Sport|Cooking|He collected plugs and longed to find out how aeroplanes stay up.
+weasleyowie-10|Which brother fell out with the family over his Ministry career?|=|He came back just before the Battle of Hogwarts and apologised.
+weasleyowie-11|What did George lose in the seventh book?|An ear|An eye|His wand|A finger|He didn’t lose his sense of humour: he started joking about it at once.
+weasleyowie-12|Who married Bill Weasley?|Fleur Delacour|Nymphadora Tonks|Angelina Johnson|Penelope Clearwater|They moved to the seaside, to Shell Cottage.
+weasleyowie-13|Which hex is Ginny famous for?|The Bat-Bogey Hex|The Turtle-Hair Hex|The Rubber-Leg Hex|The Jelly-Legs Jinx|Winged creatures fly out of the victim’s nose.
+weasleyowie-14|What did Ron’s family give him for becoming a prefect?|A new broomstick|An owl|A watch|A wand|A Cleansweep, exactly the one he wanted.
+weasleyowie-15|What are the twins’ sweets that get you out of lessons called?|Skiving Snackboxes|Escape Beans|Truant Toffees|Freedom Chocolates|One end makes you ill, the other cures you at once.
+weasleyowie-16|Where did the Weasleys go with their Daily Prophet prize money?|Egypt|Romania|Greece|Peru|Sirius Black saw the holiday photo in the newspaper.
+weasleyowie-17|Ginny played Quidditch professionally after school.|She was with the Holyhead Harpies, an all-female team.
+weasleyowie-18|Fred and George finished school with the best results in their year.|They left before the exams, but with a bang and on broomsticks.
+weasleyowie-19|Ron is the youngest of the Weasley children.|Ginny is the youngest, a year younger than Ron.
+weasleyowie-20|Molly’s brothers were Fabian and Gideon Prewett, who died in the first war against Voldemort.|Harry was given Fabian’s watch for his seventeenth birthday.
+huncwoci-01|Who was nicknamed Padfoot?|Sirius Black|James Potter|Remus Lupin|Peter Pettigrew|He turned into a big black dog.
+huncwoci-02|Who was nicknamed Prongs?|James Potter|Sirius Black|Remus Lupin|Severus Snape|His Animagus form was a stag.
+huncwoci-03|Who was nicknamed Moony?|Remus Lupin|Peter Pettigrew|Sirius Black|James Potter|His problems began at full moon.
+huncwoci-04|Which animal did Wormtail turn into?|A rat|A frog|A snake|A mole|That let him slip past and freeze the Whomping Willow.
+huncwoci-05|Why did Lupin’s friends become Animagi?|To keep him company at full moon|To pass an exam|To run away from school|For a bet|A werewolf is dangerous to people, but not to animals.
+huncwoci-06|What nickname did the Marauders torment Snape with?|Snivellus|Snake|Bat|Cauldron|James was already calling him that on the train to school.
+huncwoci-07|How did Snape meet Lily Evans?|They lived near each other|On the Hogwarts train|In a Potions lesson|At Ollivanders|He was the one who told her she was a witch.
+huncwoci-08|With which word did Snape answer whether he still loved Lily?|Always|Never|Sometimes|Perhaps|One word, millions of tissues.
+huncwoci-09|What was Sirius Black to Harry?|His godfather|His uncle|His grandfather|His cousin|He was also James’s best friend.
+huncwoci-10|How many years did Sirius spend in Azkaban for something he didn’t do?|=|Knowing he was innocent kept him sane.
+huncwoci-11|Who was the Potters’ Secret-Keeper when they died?|Peter Pettigrew|Sirius Black|Albus Dumbledore|Remus Lupin|They switched at the last moment to fool Voldemort.
+huncwoci-12|Who bit Remus Lupin as a small boy?|Fenrir Greyback|Barty Crouch Junior|Peter Pettigrew|An unknown wolf in the forest|He was taking revenge on Remus’s father.
+huncwoci-13|Who did Remus Lupin marry?|Nymphadora Tonks|Hestia Jones|Alice Longbottom|Charity Burbage|They had a son, Teddy, a Metamorphmagus.
+huncwoci-14|What did Voldemort give Wormtail in return for the hand he sacrificed?|A silver hand|A new wand|A gold ring|A locket|That same hand later strangled him.
+huncwoci-15|Where did the secret passage under the Whomping Willow lead?|To the Shrieking Shack|To Honeydukes|To the Forbidden Forest|To a cave|The “ghosts” in the shack were Lupin howling.
+huncwoci-16|Who owned the flying motorbike on which Hagrid brought baby Harry?|Sirius Black|Arthur Weasley|Dumbledore|Mundungus Fletcher|Sirius gave it to Hagrid on the night the Potters died.
+huncwoci-17|Snape was a double agent working for Dumbledore.|Harry learned the truth only from his memories.
+huncwoci-18|James Potter was a school prefect.|Lupin was the prefect. James did become Head Boy, though.
+huncwoci-19|Lupin and his wife both died in the Battle of Hogwarts.|Teddy was raised by his grandmother, with Harry as his godfather.
+huncwoci-20|Harry inherited Sirius’s old house in Grimmauld Place.|Along with Kreacher the elf, which pleased neither of them.
+voldemort-01|What was Lord Voldemort’s real name?|=|He rearranged the letters into “I am Lord Voldemort”.
+voldemort-02|What do most wizards call Voldemort?|You-Know-Who|The Big Black One|The Bald One|The Lord of Shadow|Another version is “He Who Must Not Be Named”.
+voldemort-03|Where did little Tom Riddle grow up?|In a London orphanage|At Malfoy Manor|In Hogsmeade|In Norway|Dumbledore visited him there and set his wardrobe alight, but only for show.
+voldemort-04|What is an object with a fragment of a soul hidden in it called?|A Horcrux|A Hallow|A Portkey|An Obscurus|To make one, you have to kill somebody.
+voldemort-05|Which of these objects was NOT a Horcrux?|Gryffindor’s sword|Ravenclaw’s diadem|Slytherin’s locket|Hufflepuff’s cup|The sword, soaked in Basilisk venom, destroyed Horcruxes.
+voldemort-06|Which living creature did Voldemort deliberately make into a Horcrux?|Nagini the snake|Fawkes|The Basilisk|A raven|Harry was one too, but only by accident.
+voldemort-07|What sign appears in the sky after a Death Eater crime?|A skull with a snake|A black moon|A burning eye|A raven|The spell Morsmordre conjures it.
+voldemort-08|Where do Death Eaters wear the Dark Mark?|On the left forearm|On the neck|On the palm|On the chest|When Voldemort calls them, the Mark burns and darkens.
+voldemort-09|Who tortured Neville’s parents into madness?|Bellatrix Lestrange and her accomplices|Lucius Malfoy|Igor Karkaroff|Peter Pettigrew|Frank and Alice live permanently at St Mungo’s Hospital.
+voldemort-10|What protected baby Harry from Voldemort’s curse?|His mother’s sacrifice|The Invisibility Cloak|Dumbledore’s shield|His father’s wand|Lily gave her life for him, a magic Voldemort underestimated.
+voldemort-11|What did Wormtail use to bring Voldemort back?|Bone of the father, flesh of the servant, blood of the enemy|Phoenix tears|The Philosopher’s Stone|The blood of three unicorns|The blood of the enemy, Harry, proved a big mistake.
+voldemort-12|Which Hogwarts job did Tom Riddle apply for twice?|Defence Against the Dark Arts teacher|Librarian|Head of Slytherin|Gamekeeper|After he was refused, no teacher lasted in the job longer than a year.
+voldemort-13|Which shop did Riddle work in after school?|Borgin and Burkes|Ollivanders|Flourish and Blotts|Gringotts|He coaxed valuable magical objects out of people.
+voldemort-14|Which Malfoy lied to Voldemort that Harry was dead?|Narcissa|Draco|Lucius|Abraxas|She wanted just one thing: to find her son.
+voldemort-15|What happened when someone said Voldemort’s name in the seventh book?|Snatchers found them at once|They lost their voice|The lights went out|The Dark Mark appeared|The name was under a Taboo, so courage gave away the hiding place.
+voldemort-16|What was Voldemort’s mother’s family called?|Gaunt|Lestrange|Peverell|Carrow|Marvolo, Morfin and Merope were Slytherin’s last descendants.
+voldemort-17|Voldemort’s father was a Muggle.|It didn’t stop Voldemort preaching about pure blood.
+voldemort-18|Draco Malfoy killed Dumbledore.|He disarmed him but couldn’t kill. Snape did it, at Dumbledore’s own request.
+voldemort-19|Voldemort fears death more than anything else.|That’s why he split his soul into pieces.
+voldemort-20|Bellatrix Lestrange was Narcissa Malfoy’s sister.|The third sister was Andromeda, Tonks’s mother.
+nauczyciele-01|What does Professor McGonagall teach?|Transfiguration|Charms|Astronomy|Potions|She began her first lesson by turning her desk into a pig.
+nauczyciele-02|Which animal does Professor McGonagall turn into?|A cat|An owl|A deer|An otter|The markings round its eyes match her glasses.
+nauczyciele-03|What does Hagrid teach from the third year on?|Care of Magical Creatures|Herbology|Flying|Defence Against the Dark Arts|His predecessor retired to spend time with his remaining limbs.
+nauczyciele-04|Who teaches Herbology?|Pomona Sprout|Sybill Trelawney|Rolanda Hooch|Poppy Pomfrey|She is also Head of Hufflepuff.
+nauczyciele-05|What is special about Professor Binns, who teaches History of Magic?|He’s a ghost|He’s blind|He speaks in verse|He teaches in his sleep|He dozed off by the fire and got up for class without his body.
+nauczyciele-06|What subject does Sybill Trelawney teach?|Divination|Arithmancy|Ancient Runes|Muggle Studies|Every year she predicts the death of one of her students.
+nauczyciele-07|Who replaced Trelawney in Divination?|Firenze the centaur|Severus Snape|Professor Vector|Rita Skeeter|His lessons took place in a classroom turned into a forest.
+nauczyciele-08|Who is Head of Ravenclaw?|Filius Flitwick|Horace Slughorn|Aurora Sinistra|Severus Snape|He stands on a pile of books to see the class.
+nauczyciele-09|What are the fifth-year exams called?|O.W.L.s|N.E.W.T.s|A-levels|R.U.N.E.s|Ordinary Wizarding Levels.
+nauczyciele-10|Which exams do students sit at the end of Hogwarts?|N.E.W.T.s|O.W.L.s|Merlin Diplomas|The Great Trials|Nastily Exhausting Wizarding Tests.
+nauczyciele-11|What is the worst possible O.W.L. grade?|Troll|Dreadful|Poor|Gnome|Fred and George insisted for ages that it wasn’t a joke.
+nauczyciele-12|Who runs the hospital wing?|Madam Pomfrey|Madam Pince|Madam Hooch|Madam Sprout|She mends broken bones in seconds and bad moods with chocolate.
+nauczyciele-13|Who guards the Hogwarts library?|Madam Pince|Mrs Norris|Mrs Figg|Madam Malkin|Her reaction to chocolate among the books went down in history.
+nauczyciele-14|Who is the caretaker at Hogwarts?|=|He dreams of bringing back punishment with chains.
+nauczyciele-15|Which name is missing? Albus Percival Wulfric … Dumbledore|=|The full name was read out at Harry’s hearing.
+nauczyciele-16|Who taught Muggle Studies and died at the start of the seventh book?|=|Voldemort fed her to Nagini.
+nauczyciele-17|Argus Filch is a Squib.|He tried to learn magic from a Kwikspell correspondence course.
+nauczyciele-18|Hagrid graduated from Hogwarts with honours.|He was expelled in his third year and his wand was snapped.
+nauczyciele-19|Dumbledore defeated the Dark wizard Grindelwald in a duel.|It was in 1945, as his Chocolate Frog card tells you.
+nauczyciele-20|Snape taught Potions at Hogwarts through all seven books.|Later he taught Defence Against the Dark Arts, and in the seventh book he was headmaster.
+domy-01|Which animal is the emblem of Gryffindor?|A lion|An eagle|A snake|A badger|The house colours are scarlet and gold.
+domy-02|Who adorns the Hufflepuff crest?|A badger|A bear|A fox|A lion|A badger rarely starts a fight, but it can defend itself.
+domy-03|In the books, which animal is on the Ravenclaw crest?|An eagle|A raven|An owl|A hawk|The films swapped it for a raven, because of the name.
+domy-04|Which quality matters most to Slytherin?|Ambition|Patience|Courage|Knowledge|Plus cunning and pride in one’s ancestry.
+domy-05|What sorts students into houses?|The Sorting Hat|A mirror|The Goblet of Fire|The headmaster|A thousand years ago it belonged to Godric Gryffindor.
+domy-06|Which ghost is Hufflepuff’s ghost?|The Fat Friar|The Grey Lady|The Bloody Baron|Nearly Headless Nick|The kindest of the school ghosts, always in favour of second chances.
+domy-07|Who is even Peeves afraid of?|The Bloody Baron|The Fat Friar|Filch|The Grey Lady|Slytherin’s ghost is covered in silver blood.
+domy-08|Where is the Slytherin common room?|In the dungeons under the lake|At the top of a tower|Next to the kitchens|Behind the library|Greenish light comes in through the water.
+domy-09|What do you have to do to enter the Ravenclaw common room?|Answer a riddle|Give a password|Tap a barrel|Show your wand|If you don’t know the answer, you wait for someone cleverer.
+domy-10|What is the Hufflepuff common room next to?|The kitchens|The library|The hospital wing|The Owlery|Hufflepuffs have the shortest walk to a midnight snack.
+domy-11|What shows how many points the houses have?|Giant hourglasses|A blackboard|Candles|Flags|Instead of sand, gems trickle through them.
+domy-12|Which gems are in the Gryffindor hourglass?|Rubies|Emeralds|Sapphires|Diamonds|Slytherin has emeralds and Ravenclaw sapphires.
+domy-13|Which house is Luna Lovegood in?|=|Her classmates hid her things, and she calmly waited for them to come back.
+domy-14|Which house was Cedric Diggory in?|=|He was captain and Seeker of his team.
+domy-15|Which object belonged to Rowena Ravenclaw?|A diadem|A cup|A sword|A locket|Its inscription says wit beyond measure is man’s greatest treasure.
+domy-16|What do you call a student over whom the Hat hesitates for more than five minutes?|A Hatstall|An Undecided|A Hat-tirer|A Two-houser|McGonagall and Peter Pettigrew were both one.
+domy-17|The Hat considered putting Hermione in Ravenclaw.|In the end courage and Gryffindor won.
+domy-18|All Dark wizards came from Slytherin.|Peter Pettigrew, who betrayed the Potters, was a Gryffindor.
+domy-19|Severus Snape was Head of Ravenclaw.|He was Head of Slytherin. Ravenclaw has Flitwick.
+domy-20|Salazar Slytherin left the school after quarrelling with the other founders.|He didn’t want to admit Muggle children. He left the Chamber behind.
+zamek-01|What floats in the air above the tables in the Great Hall?|Candles|Paper lanterns|Flying carpets|Iron pumpkins|At Halloween, carved pumpkins join them.
+zamek-02|What does the enchanted ceiling of the Great Hall look like?|The sky outside|The bottom of the lake|A map of the school|A forest|Hermione read about it in “Hogwarts: A History”.
+zamek-03|How many staircases are there at Hogwarts?|=|On Fridays some of them lead somewhere completely different.
+zamek-04|Who guards the entrance to Gryffindor Tower?|The Fat Lady|A stone gargoyle|An iron knight|A willow|No password, no entry, even if you wake her in the middle of the night.
+zamek-05|What guards the entrance to the head’s office?|A stone gargoyle|A three-headed dog|A painting of fruit|A suit of armour|Dumbledore’s passwords are usually the names of sweets.
+zamek-06|What do you have to do to get into the kitchens?|Tickle the pear in the painting|Knock three times|Move a suit of armour|Say “bon appétit”|The pear giggles and turns into a door handle.
+zamek-07|What is the room called that appears when you really need it?|The Room of Requirement|The Chamber of Mirrors|The Hall of Great Needs|The Dream Room|Dumbledore once found it while looking for… a chamber pot.
+zamek-08|What can you see in the Mirror of Erised?|Your deepest desire|Your future|Your lies|Your enemy|Read the name backwards and you’ll get “desire”.
+zamek-09|What is Peeves?|A poltergeist|An elf|A portrait|The ghost of a student|Only the departing Weasley twins got a salute from him, hat in hand.
+zamek-10|Who lives in the hut at the edge of the Forbidden Forest?|Hagrid|Filch|Firenze|Professor Kettleburn|Giant pumpkins grow beside it every year.
+zamek-11|What lives in the lake by the castle and likes toast?|The giant squid|A water dragon|A Hippocampus|A giant turtle|It once helped a boy who had fallen in back into his boat.
+zamek-12|How do first-years reach the castle for the first time?|In boats across the lake|In carriages|On broomsticks|On foot through the forest|Hagrid leads them with a lantern.
+zamek-13|Who pulls the older students’ carriages?|Thestrals|Unicorns|Nobody, they move by themselves|Centaurs|Most students can’t see them.
+zamek-14|What allows a student to Disapparate from the Hogwarts grounds?|Nothing, it’s impossible there|A good wand|The head’s permission|Being a prefect|Hermione keeps repeating it because nobody has read “Hogwarts: A History”.
+zamek-15|Where is Hogwarts?|In Scotland|In Wales|In Ireland|In London|A Muggle sees only ruins with a warning sign.
+zamek-16|What does the Hogwarts motto “Draco dormiens nunquam titillandus” mean?|Never tickle a sleeping dragon|The dragon watches over knowledge|Those who learn shall fly|Wisdom before fire|Rowling simply wanted the motto to be practical.
+zamek-17|People in portraits can visit other paintings.|Phineas Nigellus commuted between Hogwarts and Grimmauld Place.
+zamek-18|Televisions and computers work at Hogwarts.|There’s too much magic in the air and electronics go haywire.
+zamek-19|Hogwarts was founded by four wizards and witches more than a thousand years ago.|Godric Gryffindor, Helga Hufflepuff, Rowena Ravenclaw and Salazar Slytherin.
+zamek-20|Boys can freely enter the girls’ dormitories in Gryffindor Tower.|The stairs turn into a slide. Ron tested it in person.
+quidditch-01|How many players are there in a Quidditch team?|Seven|Five|Eleven|Nine|Three Chasers, two Beaters, a Keeper and a Seeker.
+quidditch-02|What position does Harry play?|Seeker|Keeper|Chaser|Beater|He was the youngest Seeker in a century.
+quidditch-03|How many points do you get for catching the Golden Snitch?|=|It ends the match and usually wins it. Usually.
+quidditch-04|How many points is a goal worth?|=|You have to get the Quaffle through one of three hoops.
+quidditch-05|What is the ball used for scoring goals called?|The Quaffle|The Bludger|The Snitch|The Goblin|It’s red and the size of a football.
+quidditch-06|What do Bludgers do?|Try to knock players off their brooms|Show the score|Light up after a goal|Run away from the Seeker|The Beaters knock them towards the other team.
+quidditch-07|Which broomstick did Harry get in his first year?|A Nimbus 2000|A Firebolt|A Cleansweep Seven|A Comet 260|It came by owl post, in a parcel that was hard to hide.
+quidditch-08|Who commentated on matches with great passion and plenty of asides?|=|Professor McGonagall constantly had to call him to order.
+quidditch-09|Who was Gryffindor captain when Harry joined the team?|=|After school he joined Puddlemere United’s reserves.
+quidditch-10|Which team does Ron support?|The Chudley Cannons|The Holyhead Harpies|The Wimbourne Wasps|The Falmouth Falcons|They last won the league in 1892.
+quidditch-11|What position does Viktor Krum play for Bulgaria?|Seeker|Keeper|Beater|He’s the coach|He played in the World Cup final while still at school.
+quidditch-12|What is Krum’s deceptive dive called?|The Wronski Feint|The Bulgarian Loop|The Spiral of Death|The Hawk Attack|It’s named after Josef Wronski, a Seeker from Grodzisk in Poland.
+quidditch-13|What is the Polish team that Josef Wronski played for called?|The Grodzisk Goblins|The Kraków Dragons|The Leszno Gliders|The Warsaw Mermaids|“Quidditch Through the Ages” mentions them.
+quidditch-14|Which bird was the forerunner of the Snitch?|The Golden Snidget|The hummingbird|The Jobberknoll|The phoenix|The birds became protected, so a metal ball replaced them.
+quidditch-15|Who refereed and taught flying at Hogwarts?|Madam Hooch|Madam Pince|Professor Sinistra|Professor Vector|She has yellow eyes like a hawk.
+quidditch-16|Muggles play real quidditch too. What is the sport called now?|Quadball|Broomball|Snitch|Hoopball|It was renamed in 2022. Players hold the broom between their legs.
+quidditch-17|A Quidditch match lasts exactly 90 minutes.|It lasts until the Snitch is caught. The record is supposedly three months.
+quidditch-18|In the World Cup final Krum caught the Snitch, but Bulgaria lost.|Ireland had 170 points and Bulgaria 160.
+quidditch-19|There are as many as 700 ways to commit a foul in Quidditch.|All of them happened in the 1473 World Cup final.
+quidditch-20|Fred and George played as Chasers.|They were Beaters, and excellent ones.
+zaklecia-01|Which spell disarms an opponent?|=|It’s Harry’s trademark, though he first saw Snape use it.
+zaklecia-02|What does the spell Lumos do?|Lights up the tip of the wand|Opens doors|Starts a fire|Heals|The word Nox puts it out.
+zaklecia-03|Which spell opens locks?|=|Hermione used it in her very first year.
+zaklecia-04|Which spell makes objects float?|=|Ron knocked out a troll with it, using the troll’s own club.
+zaklecia-05|Which spell drives Dementors away?|=|You have to think of your happiest memory.
+zaklecia-06|What do you say to make an object fly to you?|=|Your summoned Nimbus or Firebolt still has to fly in from somewhere, though.
+zaklecia-07|Which spell kills?|Avada Kedavra|Crucio|Imperio|Stupefy|Only one person has survived it.
+zaklecia-08|How many Unforgivable Curses are there?|Three|One|Five|Seven|Using any of them on a human meant life in Azkaban.
+zaklecia-09|What does the Imperius Curse do?|Gives control over the victim|Causes pain|Kills|Puts you to sleep|Harry learned to resist it in the fake Moody’s class.
+zaklecia-10|Which spell makes a Boggart ridiculous?|=|But laughter matters most.
+zaklecia-11|What do you shout to stun an opponent?|Stupefy|Paralyse|Knockout|Freeze|It leaves the target unconscious.
+zaklecia-12|Which spell erases memories?|=|It’s the one thing Lockhart was really good at.
+zaklecia-13|Which spell cleans and scrubs?|Scourgify|Reducto|Incendio|Serpensortia|James Potter used it to fill Snape’s mouth with soap suds.
+zaklecia-14|Which spell makes water?|=|Harry tried to use it to give Dumbledore a drink in the cave.
+zaklecia-15|What does the spell Sonorus do?|Makes your voice louder|Plays music|Silences|Wakes people up|Thanks to it the whole stadium could hear Ludo Bagman.
+zaklecia-16|Which of Snape’s spells makes others hear nothing but buzzing?|=|Perfect for chatting in class.
+zaklecia-17|An experienced wizard can cast spells without saying them aloud.|Hogwarts teaches it in the sixth year.
+zaklecia-18|You can conjure good food out of nothing by magic.|It’s one of the five exceptions to Gamp’s Law.
+zaklecia-19|No spell can bring the dead back to life.|Even the Resurrection Stone summons only a shadow.
+zaklecia-20|Only adults can cast the Patronus Charm.|Harry mastered it at thirteen and later taught it to others.
+eliksiry-01|What does Polyjuice Potion do?|Turns you into another person|Gives you strength|Puts you to sleep|Makes you young again|It lasts an hour, and the taste is hard to get used to.
+eliksiry-02|What goes into Polyjuice Potion at the very end?|A bit of the person you’re turning into|A phoenix tear|A peppercorn|A wand|Usually it’s a hair. Cat hair won’t do.
+eliksiry-03|What is Amortentia?|The most powerful love potion|A poison|A truth potion|A cold remedy|Everyone smells in it the things they love.
+eliksiry-04|What does Veritaserum do?|Forces you to tell the truth|Heals wounds|Makes you invisible|Puts you to sleep|Three drops are enough. Snape threatened Harry with it.
+eliksiry-05|What is Skele-Gro for?|Regrowing bones|Growing hair|Straightening teeth|Washing cauldrons|Instead of mending a break, Lockhart removed the bones.
+eliksiry-06|What is a bezoar?|A stone from a goat’s stomach|A root from the marshes|A unicorn’s horn|A kind of mushroom|It saves you from most poisons.
+eliksiry-07|What does a Mandrake do when you pull it out of its pot?|It screams|It sings|It runs away|It blooms|A grown Mandrake’s scream kills, which is why you wear earmuffs.
+eliksiry-08|What were the mature Mandrakes at Hogwarts used for?|Reviving the Petrified|Sending Fluffy to sleep|Poisoning the Basilisk|Baking a cake|They were ripe once they started climbing into each other’s pots.
+eliksiry-09|What does Devil’s Snare dislike?|Light and warmth|Music|Water|Cold|For a moment Hermione forgot she was a witch and looked for matches.
+eliksiry-10|Which plant was Neville’s pride and joy in the fifth year?|Mimbulus mimbletonia|Venomous Tentacula|A Mandrake|Bouncing Bulb|It defends itself by squirting smelly sap.
+eliksiry-11|Which student blew up cauldrons most often in Snape’s classes?|=|Snape was his greatest fear, as the Boggart revealed.
+eliksiry-12|What do you get by adding powdered root of asphodel to an infusion of wormwood?|Draught of Living Death|A luck potion|Amortentia|Wolfsbane Potion|Snape opened his very first lesson with Harry with this question.
+eliksiry-13|Who did Snape brew Wolfsbane Potion for every month?|Lupin|Dumbledore|Filch|Moody|It lets a werewolf keep his mind at full moon.
+eliksiry-14|What colour is properly brewed Felix Felicis?|Molten gold|Silver|Blood red|Sky blue|Its drops leap above the cauldron like goldfish.
+eliksiry-15|Which plant heals wounds and lives in Hermione’s bag?|Dittany|Nettle|Gillyweed|Bubotuber|She used it on Ron after he Splinched himself.
+eliksiry-16|How many uses of dragon’s blood did Dumbledore discover?|=|The twelfth is said to be oven cleaner.
+eliksiry-17|Neville turned out to be brilliant at Herbology.|After the war he taught the subject at Hogwarts.
+eliksiry-18|You are allowed to drink Felix Felicis before competitions and exams.|It’s banned in sport, exams and elections.
+eliksiry-19|Hermione brewed Polyjuice Potion in her second year in a school bathroom.|It took about a month, with Myrtle living in the next cubicle.
+eliksiry-20|A love potion creates real love.|Only a strong infatuation or obsession, as Slughorn stressed.
+przedmioty-01|Who sold Harry his wand?|Garrick Ollivander|Mr Borgin|Madam Malkin|Gregorovitch|He remembers every wand he ever sold.
+przedmioty-02|What wood is Harry’s wand made of?|Holly|Oak|Yew|Willow|Voldemort’s wand is made of yew.
+przedmioty-03|What is the core of Harry’s wand?|A phoenix feather|A unicorn hair|A dragon heartstring|A Veela hair|The feather came from Fawkes, Dumbledore’s phoenix.
+przedmioty-04|According to Ollivander, who does the choosing?|The wand chooses the wizard|The wizard chooses the wand|The shopkeeper|The Hat|If your wand isn’t really yours, you can feel it.
+przedmioty-05|What did Harry get for his first Christmas at Hogwarts with an unsigned note?|An Invisibility Cloak|The Marauder’s Map|A watch|A Sneakoscope|It had belonged to his father, and Dumbledore had kept it.
+przedmioty-06|What is a Pensieve for?|Viewing memories|Learning languages|Washing your hair|Predicting the weather|A memory is a silvery thread drawn from the head with a wand.
+przedmioty-07|What does a Howler do?|Shouts out the letter|Sings serenades|Wakes you at dawn|Counts owls|If you don’t open it, it explodes, so best get it over with.
+przedmioty-08|What does a Remembrall do?|Turns red when you’ve forgotten something|Tells you what you’ve forgotten|Writes down your homework|Rings for lessons|Sadly, it won’t say what you forgot. Neville knows.
+przedmioty-09|What does a Sneakoscope do?|Warns you about someone untrustworthy|Forges signatures|Measures pressure|Shows you the way|Harry kept his in a sock, and it whistled because of Scabbers.
+przedmioty-10|What do you use to travel by fireplace?|Floo Powder|A Portkey|A broomstick|A Time-Turner|Say your destination clearly, or you’ll end up in Knockturn Alley.
+przedmioty-11|What did Rita Skeeter use in interviews?|A Quick-Quotes Quill|A voice recorder|A Sneakoscope|A Howler|The quill embellished every answer all by itself.
+przedmioty-12|In the tale of the three brothers, which tree did Death take the unbeatable wand from?|An elder|An ebony|A yew|An ash|That’s how the Elder Wand got its name.
+przedmioty-13|Who gave the three brothers the Hallows in the fairy tale?|Death|Merlin|A dragon|A king|Death was angry that the brothers had outsmarted it.
+przedmioty-14|Which symbol did Xenophilius Lovegood wear around his neck?|The sign of the Deathly Hallows|The Dark Mark|The Ravenclaw crest|An elderflower|Krum took it for Grindelwald’s mark.
+przedmioty-15|What fitted into Hermione’s little beaded bag?|A tent, books and clothes|Just a wand|A kitten|A spare Time-Turner|All thanks to an Undetectable Extension Charm.
+przedmioty-16|What are Extendable Ears for?|Eavesdropping|Flying|Talking to snakes|Listening to the radio|Fred and George’s invention came in very handy at Grimmauld Place.
+przedmioty-17|The Marauder’s Map shows where everyone at Hogwarts is.|Not even a cloak or Polyjuice Potion can fool it.
+przedmioty-18|A Time-Turner looks like a necklace with a tiny hourglass.|One turn takes you back one hour.
+przedmioty-19|A Portkey has to be shaped like a key.|It can be anything: a boot, a newspaper, a cup.
+przedmioty-20|Invisibility cloaks last for ever and never wear out.|Ordinary ones fade in time. Harry’s is the exception.
+smoki-01|What did Hagrid call his dragon?|Norbert|Fluffy|Aragog|Draco|Years later it turned out to be Norberta: females are more vicious.
+smoki-02|What breed was Hagrid’s dragon?|Norwegian Ridgeback|Hungarian Horntail|Chinese Fireball|Hebridean Black|It hatched on the table in a wooden hut.
+smoki-03|How did Hagrid get the dragon egg?|He won it at cards|He found it in the forest|He bought it in Diagon Alley|Charlie gave it to him|The hooded stranger was very keen to get rid of it.
+smoki-04|Which dragon did Fleur Delacour face in the tournament?|A Common Welsh Green|A Ukrainian Ironbelly|A Peruvian Vipertooth|A Romanian Longhorn|She put it to sleep, but a snore set her skirt on fire.
+smoki-05|Which dragon did Viktor Krum face in the tournament?|A Chinese Fireball|An Antipodean Opaleye|A Hebridean Black|A Norwegian Ridgeback|He hit it in the eye with a spell, but the dragon crushed some of the eggs.
+smoki-06|Which dragon did Cedric Diggory face in the tournament?|A Swedish Short-Snout|A Hungarian Horntail|A Common Welsh Green|A Ukrainian Ironbelly|He turned a rock into a Labrador to distract the dragon.
+smoki-07|What did the champions have to take from the dragons?|A golden egg|A scale|A tooth|A crown|Inside the egg was a clue to the second task.
+smoki-08|Which is the largest of all dragon breeds?|Ukrainian Ironbelly|Hungarian Horntail|Common Welsh Green|Peruvian Vipertooth|It weighs about six tonnes and flies slowly, but nobody laughs.
+smoki-09|Which dragon is the smallest and fastest?|Peruvian Vipertooth|Swedish Short-Snout|Antipodean Opaleye|Romanian Longhorn|It has venomous fangs and a worrying fondness for humans.
+smoki-10|What colour fire does the Swedish Short-Snout breathe?|Blue|Green|Black|Pink|Its skin is silvery-blue too, so people make gloves out of it.
+smoki-11|Where does the Antipodean Opaleye come from?|New Zealand|Peru|Iceland|Japan|Many call it the most beautiful dragon. Its eyes have no pupils.
+smoki-12|How many pure dragon breeds does Newt Scamander describe?|Ten|Three|Seven|Twenty-one|There are crossbreeds too, but rarely.
+smoki-13|Who collected Norbert from the tallest tower in the castle?|Charlie’s friends|Zookeepers|Dumbledore|A Knockturn Alley dealer|They flew in at night on broomsticks. Harry and Hermione then left the cloak on the tower.
+smoki-14|Roughly how many wizards does it take to stun a dragon?|Several at once|One is enough|A hundred|It can’t be done|Dragon hide deflects single spells.
+smoki-15|Since which year have wizards been banned from breeding dragons?|=|Ron mentions it when he sees Hagrid’s egg.
+smoki-16|Which part of a dragon does Mr Ollivander put into wands?|A heartstring|A scale|A claw|A whisker|Such wands are quick to learn spectacular spells.
+smoki-17|The dragon guarding the Gringotts vaults was trained with noise.|The goblins used Clankers, which it associated with pain.
+smoki-18|A dragon is easy to tame if you raise it from the egg.|Hagrid tried. It ended with bites and a trip up the tower.
+smoki-19|Dragons have the highest danger rating in the Ministry’s classification.|Five Xs mean: known wizard killer.
+smoki-20|The Common Welsh Green is considered one of the calmest breeds.|It prefers sheep to people and nests high in the mountains.
+niebezpieczne-01|What happens if you look a Basilisk straight in the eye?|You die|You fall asleep|You go blind|You turn into a snake|If you only see its reflection, you’re Petrified.
+niebezpieczne-02|Whose crowing is fatal to a Basilisk?|A rooster’s|A phoenix’s|An owl’s|A peacock’s|That’s why somebody strangled Hagrid’s roosters in the second book.
+niebezpieczne-03|How does legend say a Basilisk is born?|A toad hatches a chicken’s egg|A snake swallows a jewel|A dragon mates with a snake|A raven lays an egg at midnight|The first was bred by the Greek Dark wizard Herpo.
+niebezpieczne-04|Which creatures flee from a Basilisk?|Spiders|Rats|Cats|Bats|That was the clue: “follow the spiders”.
+niebezpieczne-05|What is an Acromantula?|A giant talking spider|A venomous scorpion|A three-headed snake|A carnivorous plant|Aragog could speak and was very fond of Hagrid.
+niebezpieczne-06|Why did Aragog let his children eat Harry and Ron?|They had walked into their home|They smelled of bacon|They had killed a fly|Hagrid told them to|He didn’t want to deny his children fresh meat that had wandered in by itself.
+niebezpieczne-07|How many Xs does the Ministry give to wizard killers?|Five|Three|Seven|Ten|They include the Basilisk, the Acromantula, the Chimaera and the Nundu.
+niebezpieczne-08|Which animal does the East African Nundu resemble?|A giant leopard|A crocodile|An elephant|A hyena|It moves silently, and its breath carries disease.
+niebezpieczne-09|At least how many wizards does it take to subdue a Nundu?|A hundred|Ten|Three|A thousand|Many experts consider it the most dangerous animal in the world.
+niebezpieczne-10|What does a Manticore have at the end of its tail?|A scorpion’s sting|A plume|A snake’s head|Hedgehog spines|Plus a human head and a lion’s body. It’s said to hum while eating.
+niebezpieczne-11|Which animals make up a Chimaera?|A lion, a goat and a dragon|An eagle and a horse|A snake and a cat|A bull and a human|It was defeated once, and the winner then fell off his horse.
+niebezpieczne-12|How does a Lethifold hunt?|It wraps round a sleeper like a black cloak|It jumps from trees|It lures you with song|It spits venom|All it leaves is an empty bed. A Patronus works on it.
+niebezpieczne-13|How many legs does a Quintaped have?|Five|Four|Eight|Six|It lives on a Scottish island that nobody sensible sails to.
+niebezpieczne-14|What is special about an Erumpent’s horn?|It contains an explosive fluid|It glows in the dark|It heals wounds|It’s made of gold|The Lovegoods had one in their living room. It didn’t do the room any good.
+niebezpieczne-15|Which fire-blasting creatures did Hagrid’s students raise in the fourth year?|Blast-Ended Skrewts|Flobberworms|Nifflers|Puffskeins|A cross between a Manticore and a Fire Crab. For ages nobody knew where the head was.
+niebezpieczne-16|How do you tame a Kelpie, a shape-shifting water demon?|Put a bridle on it|Give it milk|Sing it a lullaby|Hold up a mirror|According to Newt, the biggest one lives in Loch Ness.
+niebezpieczne-17|Most werewolves are dangerous only at full moon.|The exception was Fenrir Greyback, who bit whatever the moon was doing.
+niebezpieczne-18|Hagrid raised Aragog while he was still at school.|He kept him in a school cupboard.
+niebezpieczne-19|Hippogriffs attack if you bow to them.|You must bow, in fact, and wait for them to bow back.
+niebezpieczne-20|Red Caps hang around places where blood has been spilled.|They live in holes on battlefields and in dungeons.
+zwierzeta-domowe-01|What kind of owl was Hedwig?|A snowy owl|An eagle owl|A barn owl|A little owl|Harry found her name in his History of Magic textbook.
+zwierzeta-domowe-02|Who gave Harry Hedwig?|Hagrid|Sirius|Dumbledore|The Weasleys|She was a present for his eleventh birthday.
+zwierzeta-domowe-03|What is Hermione’s ginger cat called?|Crookshanks|Scabbers|Fluffy|Whiskers|He distrusted Ron’s rat from the start, and he was right.
+zwierzeta-domowe-04|Which magical animal is Crookshanks related to?|A Kneazle|A Griffin|A Demiguise|A Hippogriff|Kneazles can sense a suspicious character.
+zwierzeta-domowe-05|What kind of animal is Neville’s pet Trevor?|A toad|An owl|A tortoise|A cat|The Polish translation made him a female called Teodora. Either way, he keeps escaping.
+zwierzeta-domowe-06|What is the Weasleys’ old owl that crashes into windows called?|Errol|Hermes|Hedwig|Archimedes|Hermes belonged to Percy, a reward for his prefect’s badge.
+zwierzeta-domowe-07|What is the tiny owl Ron got from Sirius called?|Pigwidgeon|Dot|Feather|Whistle|Ginny came up with the name, and the owl then refused to answer to anything else.
+zwierzeta-domowe-08|Who owned Scabbers before Ron?|Percy|Bill|Charlie|Ginny|Percy got an owl for becoming a prefect, and the rat passed to Ron.
+zwierzeta-domowe-09|What is Hagrid’s drooling, cowardly dog called?|Fang|Fluffy|Padfoot|Rover|In the films he’s played by a Neapolitan mastiff.
+zwierzeta-domowe-10|Which pet did Ginny buy in her brothers’ shop?|Arnold the Pygmy Puff|Bob the hamster|Ben the Kneazle|Felix the Jobberknoll|Breeding miniature Puffskeins was Fred and George’s idea.
+zwierzeta-domowe-11|What was Buckbeak renamed to hide him?|Witherwings|Beaky|Thunderbolt|Greyback|He moved in with Hagrid under his new name.
+zwierzeta-domowe-12|Which pet may a first-year take to Hogwarts?|An owl, a cat or a toad|A dog|A parrot|A snake|Ron’s rat somehow slipped through.
+zwierzeta-domowe-13|What is Filch’s cat called?|Mrs Norris|Mrs Figg|Madam Pince|Mrs Skower|Rowling took the name from a Jane Austen novel.
+zwierzeta-domowe-14|What happens to a phoenix when it grows old?|It bursts into flames and is reborn from the ashes|It turns to stone|It flies south|It loses its voice|Harry thought he had just killed the headmaster’s bird.
+zwierzeta-domowe-15|Which of Harry’s neighbours had an oddly large number of cats?|Mrs Figg|Mrs Longbottom|Aunt Marge|Aunt Muriel|She was keeping an eye on him for Dumbledore.
+zwierzeta-domowe-16|What is Dumbledore’s Patronus?|A phoenix|A goat|An eagle|A unicorn|Just like his faithful Fawkes.
+zwierzeta-domowe-17|In the films Hedwig was mostly played by males.|They’re whiter and lighter than females, so easier to carry on the arm.
+zwierzeta-domowe-18|Crookshanks helped Sirius get into the castle.|He even stole the list of passwords to the tower.
+zwierzeta-domowe-19|Hedwig survived the whole series.|She died in the seventh book during the escape from Privet Drive.
+zwierzeta-domowe-20|Fawkes stayed at Hogwarts after Dumbledore’s death.|He sang a lament and flew away for ever.
+mroczne-istoty-01|Who guarded the prisoners in Azkaban?|Dementors|Trolls|Basilisks|Werewolves|They drain every happy memory out of you.
+mroczne-istoty-02|What does the Dementor’s Kiss do?|Sucks out the soul|Takes away your memory|Kills on the spot|Turns you into a ghost|The person lives on, but there’s nothing left inside.
+mroczne-istoty-03|What does a Boggart turn into?|Whatever you fear most|Your double|A ghost|A black cat|Nobody knows what it looks like when it’s alone.
+mroczne-istoty-04|Who did Neville’s Boggart turn into?|Snape|Voldemort|The headmaster|His grandmother|Neville dressed it in his gran’s clothes, with a stuffed vulture on the hat.
+mroczne-istoty-05|What did Lupin’s Boggart show?|The full moon|A wolf|A silver bullet|An empty cage|The students thought it was a crystal ball.
+mroczne-istoty-06|What did Hermione’s Boggart show in the exam?|McGonagall saying she’d failed everything|A Basilisk|A burnt-out library|Malfoy|She ran out screaming. The rest of the exam went brilliantly.
+mroczne-istoty-07|Who can see Thestrals?|Anyone who has seen death|Only teachers|Only pure-bloods|Nobody|Harry began to see them after Cedric’s death.
+mroczne-istoty-08|What do Thestrals look like?|Skeletal winged horses|Wolves with wings|Black swans|Giant bats|Ugly but gentle, and brilliant at finding their way.
+mroczne-istoty-09|What is an Inferius?|A dead body moved by Dark magic|The ghost of a drowned man|A mutant troll|A kind of Dementor|It isn’t alive, so you can’t scare it.
+mroczne-istoty-10|What are Inferi afraid of?|Fire|Water|Music|Silver|Dumbledore surrounded the boat with a ring of flames.
+mroczne-istoty-11|Why did J.K. Rowling invent Dementors?|They describe her own depression|She was afraid of policemen|She dreamed of them on a train|She saw them in a painting|That feeling that you will never be cheerful again.
+mroczne-istoty-12|What is an Obscurus?|A dark force born of suppressed magic|A mummy’s curse|A black dragon|The shadow of a ghost|It grows in a child who hides their gift out of fear.
+mroczne-istoty-13|What do Grindylows do?|Drown people with their long fingers|Set fire to hay|Steal gold|Poison milk|You have to break their grip. Lupin kept one in a tank.
+mroczne-istoty-14|How does a Hinkypunk lure travellers into bogs?|It pretends to be a flickering lantern|It sings like a siren|It calls them by name|It shows them gold|It looks like a wisp of smoke on one leg.
+mroczne-istoty-15|How do you tell a werewolf from an ordinary wolf?|By its snout, eyes and tail|By the number of paws|By its blue fur|By its third ear|The Marauders got this question in an exam. They’d had plenty of practice.
+mroczne-istoty-16|What was Sanguini, a guest at Slughorn’s party?|A vampire|A goblin|A werewolf|A ghoul|The trouble was that he took rather too much interest in the girls.
+mroczne-istoty-17|Muggles can’t see Dementors, but they can feel them.|Dudley felt that the world would never be happy again.
+mroczne-istoty-18|Laughter defeats a Boggart.|That’s why Ron put his spider on roller skates.
+mroczne-istoty-19|A werewolf bite can be cured with a potion.|Wolfsbane Potion only eases the symptoms.
+mroczne-istoty-20|Dementors are blind.|They sense emotions. Sirius escaped as a dog because his feelings were simpler.
+walizka-newta-01|What does a Niffler love?|Anything shiny|Carrots|Books|Baths|It hides treasure in the pouch on its belly, and a great deal fits in there.
+walizka-newta-02|What is the name of the Bowtruckle in Newt’s pocket?|=|He has attachment issues, so he lives in Newt’s breast pocket.
+walizka-newta-03|What do Bowtruckles guard?|Trees that wands are made from|Treasure|Wells|Dragon eggs|They look like walking twigs.
+walizka-newta-04|What can a Demiguise do?|Become invisible|Breathe fire|Speak Latin|Change its size|Invisibility cloaks are woven from its hair.
+walizka-newta-05|What does an Occamy do when the space around it changes?|Grows or shrinks to fill it|Changes colour|Starts singing|Vanishes|Newt caught one in a teapot.
+walizka-newta-06|What are Occamy eggshells made of?|Silver|Glass|Coal|Ice|That makes the eggs very tempting for thieves.
+walizka-newta-07|What was the Thunderbird Newt was taking to Arizona called?|=|He causes storms when he beats his wings.
+walizka-newta-08|Which creature picks a pure-hearted leader by bowing to them?|The Qilin|The Zouwu|The Hippogriff|The Sphinx|This being from Chinese legend plays a big part in the third film.
+walizka-newta-09|What can the Zouwu, the giant cat from the circus, do?|Travel a thousand miles in a day|Speak like a human|Read minds|Breathe under water|Newt calmed it with a cat toy.
+walizka-newta-10|What does a Mooncalf do at full moon?|Dances on its hind legs|Howls|Lays eggs|Turns into a human|It leaves patterns in the crops that puzzle Muggles.
+walizka-newta-11|When does an Augurey cry?|When rain is coming|When somebody dies|When it’s hungry|At midnight|People used to think it foretold death. It foretells the weather.
+walizka-newta-12|When does a Jobberknoll make the only sound of its life?|Just before it dies|At dawn|During a storm|When it hatches|It pours out everything it has ever heard, only backwards.
+walizka-newta-13|What did Muggles call the Diricawl, believing it extinct?|The dodo|The mammoth|The great auk|The pterodactyl|In fact it can simply vanish in a puff of feathers.
+walizka-newta-14|What colour are unicorn foals when they are born?|Gold|White|Black|Silver|They turn silver at two, and the white ones are adults.
+walizka-newta-15|What do Flobberworms, the dullest creatures in the world, eat?|Mostly lettuce|Meat|Stones|Candles|After the Buckbeak affair, Hagrid taught nothing else for months.
+walizka-newta-16|Who believes in Crumple-Horned Snorkacks?|Luna Lovegood|Hermione|Professor Binns|Percy|Hermione insisted to the end that they don’t exist.
+walizka-newta-17|Newt Scamander was a Hufflepuff.|And devoted to animals with all his heart. The school wanted to expel him.
+walizka-newta-18|Newt’s suitcase is enormous inside.|It holds whole landscapes: desert, snow and forest.
+walizka-newta-19|Puffskeins are dangerous predators.|They’re fluffy balls that love a cuddle.
+walizka-newta-20|A Fwooper’s song puts the listener in a good mood.|It drives you mad, so the bird is sold with a Silencing Charm.
+pokatna-01|What is the wizards’ shopping street in London called?|Diagon Alley|Merlin Avenue|Crooked Street|Troll Passage|Say it aloud and you get “diagonally”.
+pokatna-02|Which pub do you go through to reach Diagon Alley?|The Leaky Cauldron|The Three Broomsticks|The Hog’s Head|The Golden Snitch|Muggles look straight at it and see only the shops next door.
+pokatna-03|What opens the way into Diagon Alley?|Tapping a brick with a wand|A password|A coin|A key|Three up and two across from the dustbin.
+pokatna-04|Who runs Gringotts Bank?|Goblins|Elves|Trolls|Ministry wizards|An inscription at the entrance warns thieves in verse.
+pokatna-05|How many Sickles make one Galleon?|=|The system is easy, says Hagrid. Well, almost.
+pokatna-06|How many Knuts make one Sickle?|=|Both numbers are prime, so the change never comes out neatly.
+pokatna-07|How do you travel to the vaults in the bank?|In a cart on rails|By lift|On a broomstick|On an escalator|It makes Hagrid feel sick every time.
+pokatna-08|Where do you buy Hogwarts textbooks?|At Flourish and Blotts|At Zonko’s|At Borgin’s|At Honeydukes|Gilderoy Lockhart signed his books there.
+pokatna-09|What is the shady street next to Diagon Alley called?|Knockturn Alley|Black Road|Shadow Lane|Hangman’s Row|Harry ended up there after choking on Floo Powder.
+pokatna-10|What is the shop selling Dark objects called?|Borgin and Burkes|Flourish and Blotts|Dervish and Banges|Scrivenshaft’s|You can find a Hand of Glory and a Vanishing Cabinet there.
+pokatna-11|How much did Harry’s wand cost?|7 Galleons|1 Galleon|20 Galleons|100 Galleons|A fair price for the wand that defeated Voldemort.
+pokatna-12|Who helped Harry with his homework and treated him to ice cream?|Florean Fortescue|Tom the barman|Madam Malkin|Garrick Ollivander|He knew a lot about medieval witch burnings.
+pokatna-13|Since which year BC has the Ollivander family been making wands?|=|The date is on the shop sign.
+pokatna-14|Who did Harry meet at Madam Malkin’s while being fitted for robes?|Draco Malfoy|Neville Longbottom|Ron Weasley|Cedric Diggory|The pale boy started boasting before he had even introduced himself.
+pokatna-15|Where is the village of Hogsmeade?|Next to Hogwarts|Near London|In Wales|Next to the Burrow|It’s the only settlement in Britain with no Muggles at all.
+pokatna-16|Who ran the Leaky Cauldron after the war?|Hannah Abbott|Lavender Brown|Pansy Parkinson|Rosmerta|She married Neville Longbottom.
+pokatna-17|Harry has a fortune in the bank, left by his parents.|To the annoyance of the Dursleys, who knew nothing about it.
+pokatna-18|You can pay in pounds in Diagon Alley.|You have to change them at the bank. Arthur Weasley watched in delight.
+pokatna-19|Zonko’s Joke Shop is in Diagon Alley.|It’s in Hogsmeade. Fred and George’s shop was the one in Diagon Alley.
+pokatna-20|London guidebooks link the Leaky Cauldron with Charing Cross Road.|The street is famous for its bookshops.
+ministerstwo-01|Who was Minister for Magic when Harry started school?|Cornelius Fudge|Rufus Scrimgeour|Kingsley Shacklebolt|Arthur Weasley|He wore a lime-green bowler hat and long refused to believe Voldemort was back.
+ministerstwo-02|How do visitors enter the Ministry of Magic?|Through a telephone box|Through a manhole|Through a church|Through a mirror|You dial 62442, which spells MAGIC on the keypad.
+ministerstwo-03|Who became Minister for Magic straight after Fudge?|=|He looked like an old lion and had been head of the Aurors.
+ministerstwo-04|Who became Minister after Voldemort’s fall?|Kingsley Shacklebolt|Percy Weasley|Arthur Weasley|Minerva McGonagall|He finally got rid of the Dementors at Azkaban.
+ministerstwo-05|What is the wizard prison called?|=|It stands on an island in the North Sea.
+ministerstwo-06|What is an Auror?|A hunter of Dark wizards|A dragon breeder|A tax official|A rune translator|The training takes three years and the standards are very high.
+ministerstwo-07|How do Ministry staff send each other notes?|As paper aeroplanes|By owl|As chimney smoke|By Patronus|They gave up owls because they made a mess of the desks.
+ministerstwo-08|Which court tried Harry for casting a Patronus in front of a Muggle?|The Wizengamot|Merlin’s Assembly|The Council of Elders|The Tribunal of Wands|The name echoes the witenagemot, the old council of the Anglo-Saxon kings.
+ministerstwo-09|From what age may you Apparate in Britain?|17|14|21|11|You need a licence and have to pass a test.
+ministerstwo-10|What is it called when you leave a bit of yourself behind while Apparating?|Splinching|Splitting|Scattering|Mislaying|Ron failed his test because of half an eyebrow.
+ministerstwo-11|What did Arthur Weasley’s office deal with?|Enchanted Muggle objects|Dragons|Taxes|The national Quidditch team|He enchanted a Ford Anglia himself and found a loophole in his own law.
+ministerstwo-12|What were visitors to the Ministry given at the entrance?|A badge with their name and purpose|A cloak|A map|A potion|Harry’s said “Disciplinary Hearing”.
+ministerstwo-13|How did staff get into the Ministry in the seventh book?|They flushed themselves down a toilet|They jumped out of a window|Through a lift in the Tube|On a carpet|Dignity went down the drain with them.
+ministerstwo-14|What important report did Percy write in his first job?|On the thickness of cauldron bottoms|On an owl limit|On robe colours|On broomstick prices|Percy thought leaky cauldrons threatened world order.
+ministerstwo-15|What are the three rules of Apparition?|Destination, Determination, Deliberation|Fast, silent, smooth|Leap, spin, landing|Wand, word, gesture|So taught Wilkie Twycross. The students came up with other versions.
+ministerstwo-16|What is the law that hides wizards from Muggles called?|The Statute of Secrecy|The Cloak Act|Merlin’s Pact|Fudge’s Decree|The International Statute of Secrecy dates from the late 17th century.
+ministerstwo-17|The Muggle Prime Minister knows that wizards exist.|The Minister for Magic visits him by stepping out of the fireplace.
+ministerstwo-18|Underage wizards may do magic during the holidays.|The Ministry detects their spells and sends warnings.
+ministerstwo-19|Hermione eventually became Minister for Magic.|We learn it from “The Cursed Child”.
+ministerstwo-20|The Department of Mysteries has a locked room with a force nobody understands.|Dumbledore said it’s the power Harry has and Voldemort doesn’t.
+jedzenie-01|What do people drink at the Three Broomsticks?|Butterbeer|Beetroot juice|Dragon lemonade|Cocoa|It warms you from the inside and tastes of butterscotch.
+jedzenie-02|What comes with Chocolate Frogs?|Cards of famous witches and wizards|Stickers|Riddles|Whistles|The people on the cards sometimes walk out of the picture.
+jedzenie-03|What can you expect from Bertie Bott’s Beans?|Literally every flavour|Always strawberry|A change of hair colour|Flying|Dumbledore once got earwax.
+jedzenie-04|What is the sweet shop in Hogsmeade called?|Honeydukes|The Sugar Hut|The Sweet Dragon|Flourish and Blotts|A secret passage to Hogwarts starts in its cellar.
+jedzenie-05|Who was on the first Chocolate Frog card Harry found?|Dumbledore|Merlin|Morgana|Flamel|On the back was a clue to who Flamel was.
+jedzenie-06|What are Hagrid’s rock cakes like?|As hard as stone|Glowing|The best at Hogwarts|Spiced with chilli|Out of politeness, guests hide them in their pockets.
+jedzenie-07|What is Harry’s favourite dessert?|Treacle tart|Apple pie|Mint ice cream|A doughnut|He can smell it in Amortentia.
+jedzenie-08|Which sweets does Dumbledore love?|Sherbet lemons|Mints|Liquorice|Fudge|In the first chapter he offers one to McGonagall. She declines.
+jedzenie-09|What happened to Dudley’s tongue after the twins’ toffee?|It grew more than a metre long|It changed colour|It went numb|It vanished|A Ton-Tongue Toffee “accidentally” fell out of Fred’s pocket.
+jedzenie-10|What does the twins’ special custard cream turn you into?|A canary|A frog|A pumpkin|A rabbit|After a moment the feathers fall out and that’s that.
+jedzenie-11|Which stronger drink do adult wizards enjoy?|Firewhisky|Troll Vodka|Dragon Rum|Merlin’s Nectar|It isn’t sold to students, as they have tested many times.
+jedzenie-12|Who cooks the meals at Hogwarts?|House-elves|Ghosts|Madam Pomfrey|The cauldrons themselves|The food appears on the tables straight from the kitchens below the Great Hall.
+jedzenie-13|Who runs the Three Broomsticks?|Madam Rosmerta|Aberforth|Tom|Hannah Abbott|Ron blushes whenever he sees her.
+jedzenie-14|Who stands behind the bar at the Hog’s Head?|Aberforth Dumbledore|Mundungus Fletcher|Madam Rosmerta|Ludo Bagman|The headmaster’s brother. Very fond of goats.
+jedzenie-15|What happens when you chew Drooble’s Best Blowing Gum?|Bubbles fill the room and won’t pop for days|You start singing|Your teeth turn white|You float up|Neville’s mum used to give her son the wrappers.
+jedzenie-16|What can Acid Pops do?|Burn a hole in your tongue|Change your voice|Put you to sleep|Give you hiccups|The twins once gave one to little Ron.
+jedzenie-17|Chocolate helps after an encounter with a Dementor.|Professor Lupin always carried some.
+jedzenie-18|Real grass and vomit flavoured beans are sold in shops.|The company Jelly Belly has made them for years.
+jedzenie-19|Breakfast at Hogwarts is nothing but porridge from a cauldron.|There’s also bacon, eggs, toast, jam and pumpkin juice.
+jedzenie-20|Elves get drunk easily on Butterbeer.|Winky discovered this after losing her job.
+skrzaty-i-gobliny-01|What must an elf be given to be free?|Clothes|A letter|Money|A wand|That’s why the master hands over nothing but an old pillowcase.
+skrzaty-i-gobliny-02|What is the Black family’s elf called?|Kreacher|Winky|Dobby|Hokey|He had a Horcrux of his own that nobody knew about.
+skrzaty-i-gobliny-03|Who did Winky serve?|The Crouch family|The Malfoys|Dumbledore|Fudge|She was freed as a punishment, and it broke her heart.
+skrzaty-i-gobliny-04|At least how many elves work at Hogwarts?|Over a hundred|Ten|Three|Twenty|It’s the largest number in any one place in Britain.
+skrzaty-i-gobliny-05|How much did Dobby want to earn at Hogwarts per week?|One Galleon|Ten Galleons|A Sickle|Nothing|The headmaster offered ten, but the elf beat him down.
+skrzaty-i-gobliny-06|Which clothes does Dobby love most?|Socks|Hats|Ties|Shoes|He wears odd ones, because he thinks that’s correct.
+skrzaty-i-gobliny-07|Who led the elves in the Battle of Hogwarts?|Kreacher|Dobby|Winky|Filch|He called them to fight in the name of Regulus.
+skrzaty-i-gobliny-08|What payment did the goblin Griphook want for his help?|Gryffindor’s sword|A mountain of Galleons|A wand|A dragon|To goblins, an object belongs to its maker, not its buyer.
+skrzaty-i-gobliny-09|What do wizards forbid goblins to do?|Own wands|Enter the bank|Speak English|Count|It was behind many goblin rebellions of the past.
+skrzaty-i-gobliny-10|What is Hagrid’s half-brother Grawp?|A giant|A troll|A goblin|A centaur|He’s small for a giant, only five metres tall.
+skrzaty-i-gobliny-11|What is Hagrid by birth?|Half-giant|Half-troll|Half-goblin|An ordinary wizard|His mother was the giantess Fridwulfa.
+skrzaty-i-gobliny-12|Which headmistress is also exceptionally tall?|=|She says she just has big bones.
+skrzaty-i-gobliny-13|What do centaurs read in the planets?|The future|The weather|The price of oats|Other people’s secrets|But mostly they just say: “Mars is bright tonight.”
+skrzaty-i-gobliny-14|What was Fleur Delacour’s grandmother?|A Veela|A giantess|A goblin|A mermaid|Her grandmother’s hair is the core of her wand.
+skrzaty-i-gobliny-15|Why shouldn’t you get excited about leprechaun gold?|It vanishes after a few hours|It burns your hands|It smells of fish|It’s made of chocolate|Ludo Bagman paid the twins with it.
+skrzaty-i-gobliny-16|Who lives at the bottom of the school lake and sings?|Merpeople|Kelpies|Inferi|Veela|Dumbledore speaks their language.
+skrzaty-i-gobliny-17|Elves can Apparate inside Hogwarts, but wizards can’t.|Wizards underestimated elves and paid dearly for it.
+skrzaty-i-gobliny-18|In the films Dobby was made entirely with a puppet.|He’s a digital character, voiced by Toby Jones.
+skrzaty-i-gobliny-19|Most elves were delighted with Hermione’s idea of freedom.|The elves were offended, and only Dobby collected the hats.
+skrzaty-i-gobliny-20|The ordinary ghosts at Hogwarts are people who were afraid to move on.|Nearly Headless Nick explained it to Harry.
+obsada-01|Who played Harry Potter in the films?|=|The producer spotted him in the audience at a theatre.
+obsada-02|Who played Hermione in the films?|=|She was only ten when she was chosen.
+obsada-03|Who played Severus Snape in the films?|=|Rowling told him the character’s secret long before the last book.
+obsada-04|Who played Dumbledore in the first two films?|=|He died in October 2002, before the second film came out.
+obsada-05|Who took over as Dumbledore from the third film on?|=|He admitted he hadn’t read the books, only the scripts.
+obsada-06|Who played Lord Voldemort?|=|His nose was removed by computer.
+obsada-07|Who played Bellatrix Lestrange?|=|She replaced Helen McCrory, who later played Narcissa.
+obsada-08|Who played Sirius Black?|=|David Thewlis played his friend Lupin.
+obsada-09|Which actress played Professor McGonagall?|=|She had already worked with Radcliffe in “David Copperfield”.
+obsada-10|Who played Cedric Diggory and later the vampire in “Twilight”?|=|Later he became Batman too.
+obsada-11|Who played Dolores Umbridge?|=|She later became Queen Elizabeth II in “The Crown”.
+obsada-12|Which actor played both Professor Flitwick and Griphook the goblin?|=|In the first film Griphook was Verne Troyer, with Davis’s voice.
+obsada-13|How old was Shirley Henderson when she played teenage Moaning Myrtle?|Over 35|14|18|25|She was one of the oldest people ever to play a Hogwarts student.
+obsada-14|Which actress, a huge fan of the books, played Luna Lovegood?|=|She won an open casting call with 15,000 girls.
+obsada-15|Which relative of the actor behind Voldemort played eleven-year-old Tom Riddle in the sixth film?|=|He is Ralph Fiennes’s nephew.
+obsada-16|Who played Barty Crouch Junior as well as Doctor Who?|=|A nervous flick of the tongue gave him away.
+obsada-17|The twins James and Oliver Phelps have naturally red hair.|They’re dark-haired and had to dye it to play Fred and George.
+obsada-18|Tom Felton tried out for Harry and Ron before he was cast as Draco.|At the audition he pretended he had read the books.
+obsada-19|Robbie Coltrane was J.K. Rowling’s first choice for Hagrid.|The author didn’t hesitate for a second.
+obsada-20|Robin Williams turned down the role of Hagrid.|He was very keen, but the production stuck to British and Irish actors.
+filmy-01|How many Harry Potter films were made from the seven books?|Eight|Seven|Six|Nine|The last book was split into two parts.
+filmy-02|Who directed the first two films?|=|He had made “Home Alone” before that.
+filmy-03|Who directed “Prisoner of Azkaban”?|=|He later won two Oscars for directing: “Gravity” and “Roma”.
+filmy-04|Who directed the most Potter films?|=|Four films, and then three more about fantastic beasts.
+filmy-05|Who composed the famous Hedwig’s Theme?|=|The same composer wrote the music for “Star Wars”.
+filmy-06|In which year did the first film come out?|=|It reached Polish cinemas in January 2002.
+filmy-07|In which year did the last film come out?|=|The saga ran in cinemas for ten years.
+filmy-08|Which Potter film earned the most?|“Deathly Hallows – Part 2”|“Philosopher’s Stone”|“Goblet of Fire”|“Order of the Phoenix”|Over 1.3 billion dollars.
+filmy-09|Which film in the series is the longest?|“Chamber of Secrets”|“Order of the Phoenix”|“Goblet of Fire”|“Half-Blood Prince”|161 minutes, though the book is one of the shortest.
+filmy-10|Which Polish cinematographer shot “Order of the Phoenix”?|=|He was also nominated for an Oscar for “Black Hawk Down”.
+filmy-11|Who wrote the scripts for seven of the eight films?|=|He told the author that his favourite character was Hermione.
+filmy-12|Who produced the entire film series?|=|His assistant found the book on the low-priority shelf.
+filmy-13|Which famous director considered making Potter an animated film?|=|The studio preferred a separate live-action film for each book.
+filmy-14|Which troublemaker from the books is missing from the films, although his scenes were shot?|Peeves|Dobby|Fluffy|Buckbeak|Comedian Rik Mayall played him, but the scenes were cut.
+filmy-15|How many Oscars did the eight Harry Potter films win?|None|One|Three|Eight|They collected twelve nominations. Luck worthy of Neville.
+filmy-16|In which famous studio was the music for the final film recorded?|=|That’s where the Beatles recorded.
+filmy-17|J.K. Rowling turned down the role of Harry’s mother in the first film.|Geraldine Somerville played Lily.
+filmy-18|In the US the first film has a different title than in Britain.|Scenes mentioning the stone by name were shot twice.
+filmy-19|One man directed all the films.|There were four directors: Columbus, Cuarón, Newell and Yates.
+filmy-20|“Philosopher’s Stone” passed a billion dollars only after a re-release in China.|That was in 2020, almost two decades after the premiere.
+kulisy-01|How were the floating candles in the Great Hall first created?|Real ones were hung on wires|They were painted on the ceiling|Drones held them|They were light bulbs|The flames burned through the wires, so later they were done by computer.
+kulisy-02|What did Daniel Radcliffe get through about 60 of on set?|Wands|Broomsticks|Cloaks|Cauldrons|He used them as drumsticks.
+kulisy-03|How many pairs of Harry’s glasses were used during filming?|About 160|3|20|About 1000|In close-ups they often had no lenses, to avoid reflections.
+kulisy-04|Why doesn’t the film Harry have green eyes?|The contact lenses irritated Radcliffe|Somebody forgot|Rowling changed her mind|Green vanished on the green screen|The author agreed to blue.
+kulisy-05|Who doubled for Hagrid in scenes showing his full height?|Rugby player Martin Bayfield|A volleyball player|A sumo wrestler|A robot|He was 2.08 metres tall, in a costume padded to bursting.
+kulisy-06|What stood in for old books in Dumbledore’s office?|Rebound telephone directories|Shoeboxes|Bricks|Polystyrene|Hundreds of them were covered in fake leather and dust.
+kulisy-07|How was the exterior of Hogwarts built for the first films?|As a huge model|As a real castle|Only on a computer|From toy bricks|The 1:24 scale model now stands in the studio near London.
+kulisy-08|What prank was played on Radcliffe in the scene of sleeping in the Great Hall?|A farting machine was hidden near him|Ants were let loose|His sleeping bag was sewn shut|Water was poured on him|It was in his sleeping bag, and Alan Rickman had the remote.
+kulisy-09|Which plague struck the child actors on set?|Head lice|Chickenpox|Broken legs|An allergy to owls|There was a lot of combing to do.
+kulisy-10|Roughly how many Ford Anglias were wrecked filming the Whomping Willow scene?|=|The willow really hit them, driven by hydraulics.
+kulisy-11|What is the design duo behind the “Daily Prophet” and the Marauder’s Map called?|=|They are Miraphora Mina and Eduardo Lima.
+kulisy-12|Who designed the sets for all eight films?|=|He kept extending Hogwarts as new books came out.
+kulisy-13|Who is David Holmes, the subject of the film “The Boy Who Lived”?|Radcliffe’s stunt double|Radcliffe’s brother|An editor|A camera operator|He had a serious accident on set and uses a wheelchair.
+kulisy-14|What did the young actors do between takes?|They had normal lessons|They sewed costumes|They trained owls|They wrote the script|The studio had a real school with teachers.
+kulisy-15|How long was the essay about her character that Emma Watson gave Cuarón?|16 pages|One page|Three words|100 pages|Radcliffe handed in one page and Grint nothing, because “Ron wouldn’t have done it”.
+kulisy-16|Why was the epilogue of “Deathly Hallows” filmed twice?|The ageing make-up didn’t work|The tapes were lost|It was raining|The actors were changed|The last shots were made in December 2010.
+kulisy-17|The food on the Great Hall tables in the first film was real.|It soon began to smell under the lights.
+kulisy-18|The films were shot mostly in Hollywood.|At Leavesden Studios near London, a former aircraft factory.
+kulisy-19|Emma Watson wore false buck teeth throughout the first film.|She wore them only once, because it was hard to speak in them.
+kulisy-20|The Hogwarts letters flying into the Dursleys’ house were really printed on paper.|They were thin and light so that they fluttered properly.
+plenery-01|At which London station is there a trolley stuck in the wall?|=|The queue for a photo can be longer than for the train.
+plenery-02|What is the viaduct crossed by the film Hogwarts Express called?|=|It’s in Scotland and has 21 arches.
+plenery-03|At which castle was the first flying lesson filmed?|Alnwick|Windsor|Edinburgh|Malbork|Today you can sign up for broomstick training there.
+plenery-04|Which college lent the stairs where McGonagall greets the first-years?|Christ Church, Oxford|King’s College, Cambridge|Eton|Edinburgh University|The college dining hall was the model for the Great Hall.
+plenery-05|Which cathedral played the corridors of Hogwarts?|=|Modern locks and switches were hidden from view.
+plenery-06|Which London building played the inside of Gringotts Bank?|Australia House|The Bank of England|City Hall|The British Museum|It houses the Australian High Commission.
+plenery-07|Which London market played the area around the Leaky Cauldron?|=|The pub entrance was in Bull’s Head Passage.
+plenery-08|Which bridge do the Death Eaters destroy at the start of the sixth film?|=|In the book the bridge has another name and is made up.
+plenery-09|Which English station played Hogsmeade in the first film?|=|It’s on a heritage railway in Yorkshire.
+plenery-10|Where were Dobby’s grave and Shell Cottage filmed?|On Freshwater West beach in Wales|In Cornwall|In Brighton|In the Hebrides|Fans leave pebbles there, and once also socks.
+plenery-11|Where was the scene filmed in which Harry talks to the snake?|At London Zoo|In Chester|In a studio in Los Angeles|In Edinburgh|The book’s snake is a boa, but the film’s was a Burmese python.
+plenery-12|Which library played the Hogwarts library?|The Bodleian in Oxford|The British Library in London|The Jagiellonian Library|Trinity College, Dublin|For centuries nobody has been allowed to borrow its books, not even a king.
+plenery-13|Which village “played” Godric’s Hollow?|=|It has crooked medieval houses.
+plenery-14|What is the engine that plays the Hogwarts Express called?|=|You can see it in the studio near London.
+plenery-15|In which city is the grave of Thomas Riddell, which draws fans?|Edinburgh|London|Dublin|Porto|In Greyfriars Kirkyard, near the cafés where the author wrote.
+plenery-16|The Dursleys’ house in the first film was a real house in Berkshire.|For later films the estate was built in the studio.
+plenery-17|The Lello bookshop in Porto inspired Hogwarts.|Rowling denied it: she lived in Porto but never went in.
+plenery-18|At King’s Cross, platform 9¾ was filmed between platforms 4 and 5.|Platforms 9 and 10 looked too ordinary.
+plenery-19|The outside shots of the station in the second film show neighbouring St Pancras.|It simply looks more like a fairy tale.
+plenery-20|Hogwarts really exists and you can visit it in Scotland.|The castle is made up of many places, a model and a computer.
+rowling-01|Who wrote the Harry Potter books?|=|Joanne Rowling. Her friends call her Jo.
+rowling-02|Where did Rowling get the idea for Harry?|On a delayed train|On a beach|At school|On a plane|It was 1990, and the train from Manchester was four hours late.
+rowling-03|How many publishers rejected the first book?|Twelve|Three|Two|Fifty|They probably still sleep badly.
+rowling-04|In which city did Rowling finish the first book?|Edinburgh|Paris|Porto|Bristol|She wrote in cafés, among them Nicolson’s.
+rowling-05|Under which pen name does Rowling write crime novels?|Robert Galbraith|Newt Scamander|Agatha Lane|John Black|The hero is detective Cormoran Strike.
+rowling-06|Where does the K in J.K. Rowling come from?|Her grandmother Kathleen’s name|From “Kreacher”|From her husband|From her maiden name|She had no middle name. The publisher suggested initials.
+rowling-07|In which country did Rowling teach English?|Portugal|Spain|Greece|Poland|She wrote the first chapters there.
+rowling-08|Which relative of the head of Bloomsbury talked him into publishing the book?|His eight-year-old daughter|His wife|His mother-in-law|His student son|She read the first chapter and demanded the next one.
+rowling-09|Who was John Nettleship, thought to be the model for Snape?|Rowling’s chemistry teacher|A university rector|A dentist|A tennis coach|He was quite taken aback when he found out.
+rowling-10|Which character, says the author, is a caricature of herself as a child?|Hermione|Luna|Ginny|Moaning Myrtle|She always had her hand up too.
+rowling-11|Which human rights organisation did Rowling work for?|Amnesty International|Greenpeace|UNICEF|The Red Cross|She worked on French-speaking Africa.
+rowling-12|What is Rowling’s foundation helping children in orphanages called?|=|Named, of course, after the spell that gives light.
+rowling-13|In which hotel did Rowling finish the seventh book?|The Balmoral in Edinburgh|The Ritz in London|The Plaza in New York|The Savoy in London|She wrote the date, 11 January 2007, on a marble bust in the room.
+rowling-14|Which novel for adults came out after Potter under Rowling’s own name?|The Casual Vacancy|The Cuckoo’s Calling|The Rebel|Twilight|It’s about small-town elections, without a grain of magic.
+rowling-15|What is Rowling’s fairy tale illustrated by children called?|The Ickabog|The Gruffalo|A Dragon’s Tale|Coraline|It appeared online during the 2020 pandemic.
+rowling-16|What car did Rowling’s school friend Sean Harris drive?|A turquoise Ford Anglia|A red Mini|A yellow Beetle|A black cab|That’s how the Weasleys’ car got into the book.
+rowling-17|The first book was published in 1997.|On 26 June, to be exact, by Bloomsbury.
+rowling-18|After school Rowling got into Oxford and graduated in physics.|Oxford turned her down. She studied French and Classics at Exeter.
+rowling-19|Rowling’s parents met on a train leaving King’s Cross.|No wonder the Hogwarts Express departs from there.
+rowling-20|Rowling wrote her first story when she was six.|It was about a rabbit who caught measles.
+ksiazki-i-przeklady-01|How many volumes are there in the main series?|Seven|Five|Eight|Nine|Seven is the most magical number.
+ksiazki-i-przeklady-02|Who translated the series into Polish?|=|He invented many beloved Polish names, such as Zgredek for Dobby.
+ksiazki-i-przeklady-03|Which Polish publisher brings out Harry Potter?|=|A publishing house from Poznań.
+ksiazki-i-przeklady-04|In which year did the first book come out in Polish?|=|Three years after the British premiere.
+ksiazki-i-przeklady-05|Into roughly how many languages has the series been translated?|Over 80|12|About 30|Over 300|There are even Latin and Ancient Greek versions.
+ksiazki-i-przeklady-06|Roughly how many copies have been sold worldwide?|Over 600 million|50 million|6 billion|10 million|It’s the best-selling book series in history.
+ksiazki-i-przeklady-07|How many hardback copies were there in the first edition?|About 500|About 50,000|10|A million|Many went to libraries, so surviving copies are priceless.
+ksiazki-i-przeklady-08|How much was a first edition of the first book sold for in 2021?|Over 470,000 dollars|5,000 dollars|20 million dollars|300 dollars|A record for a modern novel. So check your attic.
+ksiazki-i-przeklady-09|Who painted the cover of the first British edition?|=|The original watercolour sold in 2024 for 1.9 million dollars.
+ksiazki-i-przeklady-10|Who created the illustrated editions with their painterly scenes?|=|He illustrated the first five books, the last with help from Neil Packer.
+ksiazki-i-przeklady-11|What is Hogwarts called in the French translation?|=|It means, more or less, bacon louse.
+ksiazki-i-przeklady-12|What is Tom Riddle’s middle name in the French version?|=|“Tom Elvis Jedusor” is an anagram of “Je suis Voldemort”.
+ksiazki-i-przeklady-13|Who read the first Polish audiobooks of the series?|=|For many Poles this actor is the true voice of Hogwarts.
+ksiazki-i-przeklady-14|Under what title was the first book published in the US?|=|The publisher feared the word “philosopher” would put children off.
+ksiazki-i-przeklady-15|Who voices Dumbledore in the new full-cast audiobooks?|=|The series launched in November 2025 with more than 200 actors.
+ksiazki-i-przeklady-16|How many copies of “Deathly Hallows” were sold on the first day in the US and UK?|About 11 million|About 100,000|About a million|About 100 million|People in cloaks queued outside bookshops all night.
+ksiazki-i-przeklady-17|Stephen Fry read the English audiobooks in Britain.|In the US it was Jim Dale, who created over 100 voices.
+ksiazki-i-przeklady-18|The Polish translation of the series was made by seven different translators.|Andrzej Polkowski translated the whole main series.
+ksiazki-i-przeklady-19|The shortest book in the series is the first.|“Philosopher’s Stone” has 17 chapters.
+ksiazki-i-przeklady-20|In the first edition, the school shopping list mentions the wand twice by mistake.|Today that slip is one of the signs of a valuable copy.
+fantastyczne-zwierzeta-01|Who is the main hero of “Fantastic Beasts”?|Newt Scamander|Albus Dumbledore|Jacob Kowalski|Rubeus Hagrid|The author of the textbook Harry used at school.
+fantastyczne-zwierzeta-02|Who played Newt Scamander?|=|He had already won an Oscar as Stephen Hawking.
+fantastyczne-zwierzeta-03|In which city is the first film about Newt set?|New York|London|Paris|Chicago|The year is 1926.
+fantastyczne-zwierzeta-04|Where does Newt go in “The Crimes of Grindelwald”?|To Paris|To Rome|To Berlin|To Rio de Janeiro|Newt looks for Credence and Tina there.
+fantastyczne-zwierzeta-05|What does Jacob Kowalski want to be?|A baker|An Auror|A boxer|A banker|He dreamed of making doughnuts to his Polish grandmother’s recipe.
+fantastyczne-zwierzeta-06|What is the American counterpart of the Ministry of Magic called?|MACUSA|The FBI|The Wizengamot|Hogsmeade|The Magical Congress of the United States of America.
+fantastyczne-zwierzeta-07|What do American wizards call a person without magic?|A No-Maj|A Muggle|A Squib|A Plainman|It’s short for “no magic”.
+fantastyczne-zwierzeta-08|Who played Dumbledore in “Fantastic Beasts”?|=|Dumbledore still teaches Defence Against the Dark Arts there.
+fantastyczne-zwierzeta-09|Who played Grindelwald in the third film?|=|He’s the third actor in the role, after Farrell and Depp.
+fantastyczne-zwierzeta-10|Why couldn’t Dumbledore fight Grindelwald?|They were bound by a blood pact|He was afraid of dragons|He had no wand|He had promised his mother|They made it as young dreamers in love with each other.
+fantastyczne-zwierzeta-11|Who is Queenie Goldstein?|A Legilimens who reads minds|The Minister for Magic|A dragon breeder|A Hogwarts student|She fell in love with a No-Maj, although the law forbade it.
+fantastyczne-zwierzeta-12|What escapes from Newt into a bank at the start of the first film?|A Niffler|A dragon|A Zouwu|A Hippogriff|A bank full of gold is Niffler heaven.
+fantastyczne-zwierzeta-13|What did the first film win an Oscar for?|Costumes|Music|Effects|Screenplay|The first and only Oscar for the whole wizarding film world. The designer was Colleen Atwood.
+fantastyczne-zwierzeta-14|What did Nagini use to be, according to the second film?|A woman under a curse|The queen of snakes|Voldemort’s sister|A dragon|In time the curse turned her into a snake for good.
+fantastyczne-zwierzeta-15|How many “Fantastic Beasts” films have been made?|Three|Two|Five|Seven|Five were planned, but work stopped after the third.
+fantastyczne-zwierzeta-16|What is the American school of magic attended by the Goldstein sisters called?|=|It stands on Mount Greylock and also has four houses.
+fantastyczne-zwierzeta-17|The films are set many years before Harry was born.|They begin in 1926.
+fantastyczne-zwierzeta-18|Newt Scamander married Tina Goldstein.|Their grandson Rolf married Luna Lovegood.
+fantastyczne-zwierzeta-19|“Fantastic Beasts” is based on a novel about Newt’s adventures.|The book is a textbook about creatures, and the adventures were written straight for the screen.
+fantastyczne-zwierzeta-20|The finale of the third film takes place in Bhutan.|There the Qilin is to point out the wizards’ new leader.
+przeklete-dziecko-01|What is “Harry Potter and the Cursed Child”?|A stage play|An eighth novel|A board game|A musical on ice|What bookshops sell is the script, not a novel.
+przeklete-dziecko-02|Who is the main character of the play besides Harry?|His son Albus|His daughter Lily|Ron’s son Hugo|Teddy Lupin|Albus Severus Potter has a heavy surname and even heavier first names.
+przeklete-dziecko-03|Who becomes Albus’s best friend?|=|Draco’s son is a bookworm and a master of dry jokes.
+przeklete-dziecko-04|Which house is Albus sorted into?|Slytherin|Gryffindor|Ravenclaw|Hufflepuff|His father told him on the platform that it was nothing to fear.
+przeklete-dziecko-05|What do the boys steal to change the past?|A Time-Turner|The Elder Wand|A Pensieve|The Marauder’s Map|Most Time-Turners were destroyed in the fifth book, but not all.
+przeklete-dziecko-06|Who do Albus and Scorpius want to save?|Cedric Diggory|Sirius Black|Fred Weasley|Dumbledore|Old and ailing Amos Diggory asks for it.
+przeklete-dziecko-07|Who does Delphi turn out to be?|Voldemort’s daughter|Cedric’s sister|Slughorn’s granddaughter|An Auror|Her mother is Bellatrix Lestrange.
+przeklete-dziecko-08|In which London theatre is the play staged?|=|It opened in the summer of 2016.
+przeklete-dziecko-09|How many Olivier Awards did the play win in 2017?|Nine|Two|One|Twenty|A record in the history of the awards.
+przeklete-dziecko-10|Which member of the film cast returned to his role on Broadway?|=|Since November 2025 he has played Draco again, this time grown up.
+przeklete-dziecko-11|What is the audience asked to do after the show?|Keep the plot a secret|Record a review|Return the cloak|Stay silent for an hour|The campaign’s slogan is #KeepTheSecrets.
+przeklete-dziecko-12|Who wrote the text of the play?|Jack Thorne|Tom Stoppard|J.K. Rowling alone|Steve Kloves|He devised the story with Rowling and John Tiffany.
+przeklete-dziecko-13|What changed in the London show in autumn 2026?|Two parts were cut down to one|Songs were added|It moved to a cinema|It is now set in Poland|You used to have to come twice or spend a whole day at the theatre.
+przeklete-dziecko-14|Which actress was the first to play the adult Hermione on stage?|=|She won an Olivier Award for the role.
+przeklete-dziecko-15|Which character sells sweets on the train and turns out to be very dangerous?|The Trolley Witch|Madame Maxime|Madam Pomfrey|Stan Shunpike|Her Pumpkin Pasties can explode.
+przeklete-dziecko-16|What is Hermione’s job in the play?|Minister for Magic|Headmistress of Hogwarts|Librarian|Healer|Harry works for her.
+przeklete-dziecko-17|The story begins where the epilogue of the seventh book ends.|On platform 9¾, nineteen years after the battle.
+przeklete-dziecko-18|The show uses no illusions, only film.|Live illusions are its trademark. Audiences still argue about how they work.
+przeklete-dziecko-19|In Hamburg the play was performed in German.|It was the first version in a language other than English.
+przeklete-dziecko-20|In the play Ron became a Potions teacher.|He runs the joke shop with George.
+serial-01|Which network is behind the new Harry Potter series?|=|The same network made “Game of Thrones”.
+serial-02|When did the HBO series premiere?|At Christmas 2026|At Halloween 2025|On 1 September 2024|On New Year’s Day 2022|The first two episodes appeared on 25 December.
+serial-03|Who plays Harry in the series?|=|He was chosen from tens of thousands of children.
+serial-04|Who plays Hermione in the series?|=|She had appeared on stage in “Matilda the Musical”.
+serial-05|Who plays Ron in the series?|=|You could see him earlier in a potato advert.
+serial-06|Who plays Dumbledore in the series?|=|An American, which is unusual in a British cast.
+serial-07|Who plays Hagrid in the series?|=|Known from the comedy “Shaun of the Dead”.
+serial-08|Who plays Snape in the series?|=|His earlier work includes “Gangs of London”.
+serial-09|Who plays Professor McGonagall in the series?|=|She has two Oscar nominations.
+serial-10|Which film actor returned to the same role in the series?|=|He is Professor Flitwick once more.
+serial-11|How many episodes does the first season of the HBO series have?|Eight|Six|Ten|Twelve|The last is scheduled for early February 2027.
+serial-12|Which book does the first season tell?|Philosopher’s Stone|Chamber of Secrets|The whole series|The story of Harry’s parents|The second season is to tell “Chamber of Secrets”.
+serial-13|Who is the series’ head writer and showrunner?|=|She had worked on “Succession”.
+serial-14|Roughly how many young actors applied for the lead roles?|40,000|400|5,000|2 million|They were looking for children from Britain and Ireland.
+serial-15|Who is in charge of the music for the series?|=|Together with his team, Bleeding Fingers.
+serial-16|Who voices Harry in the Polish dub of the series?|=|Peralta speaks as Ron.
+serial-17|The series was shot at the same studio as the films.|At Leavesden, where a new Hogwarts was built from scratch.
+serial-18|In the series Ron is played by the same actor as in the films.|Rupert Grint is over 35 now. He’d struggle to pass for a first-year.
+serial-19|The actress playing Ginny will change in the second season.|Bonnie Hill takes over from Gracie Cochrane.
+serial-20|The series is set in the present day, with smartphones.|It’s the early nineties, just as in the books.
+powrot-do-hogwartu-01|Which anniversary of the first film did “Return to Hogwarts” celebrate?|The 20th|The 10th|The 15th|The 30th|Harry, Ron and Hermione sat together in the common room again.
+powrot-do-hogwartu-02|When was “Return to Hogwarts” shown?|1 January 2022|31 July 2020|25 December 2026|1 September 2017|The perfect programme for a New Year’s Day sofa.
+powrot-do-hogwartu-03|Who said in the programme: “I’ll not be here, sadly, but Hagrid will”?|=|He died a few months later, in October 2022.
+powrot-do-hogwartu-04|Who did young Emma Watson have a crush on during filming?|Tom Felton|Rupert Grint|Robert Pattinson|Daniel Radcliffe|They both talked about it. They stayed friends.
+powrot-do-hogwartu-05|What photo mix-up did the programme’s makers commit?|They showed Emma Roberts instead of Watson|They confused Hogwarts with Malbork|They showed a cat instead of an owl|They captioned Snape as Sirius|The Phelps twins were captioned the wrong way round too. It was quickly fixed.
+powrot-do-hogwartu-06|Before which film did Emma Watson consider leaving the series?|“Order of the Phoenix”|“Chamber of Secrets”|“Philosopher’s Stone”|The last one|Fame overwhelmed her. Rupert Grint had similar doubts.
+powrot-do-hogwartu-07|Who hosted the TV quiz “Hogwarts Tournament of Houses”?|=|The four houses competed for the cup in 2021.
+powrot-do-hogwartu-08|Which house won “Hogwarts Tournament of Houses”?|=|Hufflepuffs had waited years for that.
+powrot-do-hogwartu-09|Who hosted the baking contest “Wizards of Baking”?|The Phelps twins|Daniel Radcliffe|Gordon Ramsay|Bonnie Wright|The contestants baked on the real film sets.
+powrot-do-hogwartu-10|What is Tom Felton’s memoir called?|Beyond the Wand|Always a Slytherin|My Broomstick and I|Draco’s Life|He writes about both pranks and hard times.
+powrot-do-hogwartu-11|Which theatre award did Daniel Radcliffe win in 2024?|A Tony|An Oscar|A Grammy|An Emmy|For his role in the musical “Merrily We Roll Along”.
+powrot-do-hogwartu-12|Whose diaries were published posthumously in 2022?|Alan Rickman’s|Richard Harris’s|Maggie Smith’s|John Hurt’s|Among other things, he explained why he didn’t give up playing Snape.
+powrot-do-hogwartu-13|What do fans do at King’s Cross on 1 September?|Count down to the 11 a.m. departure|Hand out owls|Paint the platforms|Play chess|It’s the “Back to Hogwarts” celebration.
+powrot-do-hogwartu-14|Which documentary about Radcliffe’s stunt double came out in 2023?|“The Boy Who Lived”|“Falling off the Broomstick”|“Harry’s Other Face”|“The Stuntman”|Radcliffe was its producer.
+powrot-do-hogwartu-15|What does the orchestra do at “Harry Potter in Concert”?|Plays the film’s music live|Sings spells|Dances in costume|Teaches the audience to conduct|The film runs on a big screen with the dialogue left in.
+powrot-do-hogwartu-16|What is the eight-part series about the making of the HBO show called?|=|Before it, in April 2026, came the film “Finding Harry”.
+powrot-do-hogwartu-17|J.K. Rowling appeared in “Return to Hogwarts” only in archive footage.|It adds up to less than half a minute.
+powrot-do-hogwartu-18|“Return to Hogwarts” was filmed in Los Angeles.|It was made on the original sets near London.
+powrot-do-hogwartu-19|Maggie Smith and Michael Gambon died after the anniversary programme aired.|Gambon passed away in 2023 and Smith in 2024.
+powrot-do-hogwartu-20|Radcliffe wrote a letter to his young successor in the series.|He wished him an even better time than he’d had.
+dodatki-i-gry-01|Which collection of tales did Dumbledore leave Hermione in his will?|The Tales of Beedle the Bard|Granny Weasley’s Tales|The Legends of Merlin|Stories from Godric’s Hollow|It really was published, in 2008.
+dodatki-i-gry-02|How many brothers met Death in Beedle’s most famous tale?|Three|Two|Seven|Four|They’re the Peverell brothers, owners of the Hallows.
+dodatki-i-gry-03|How many handwritten copies of the “Tales” did Rowling make?|Seven|A hundred|One|Thirteen|One was sold at a charity auction for almost 2 million pounds.
+dodatki-i-gry-04|Who is the fictional author of “Quidditch Through the Ages”?|Kennilworthy Whisp|Newt Scamander|Bathilda Bagshot|Gilderoy Lockhart|Hermione borrowed a copy from the school library.
+dodatki-i-gry-05|Where did the profits from the “Fantastic Beasts” and “Quidditch Through the Ages” books go?|To charity|To building a castle|To a new series|To owl conservation|The little books came out in 2001 for Comic Relief.
+dodatki-i-gry-06|In which decade is “Hogwarts Legacy” set?|The 1890s|The 1990s|The 1920s|The Middle Ages|That’s a hundred years before Harry.
+dodatki-i-gry-07|Who is headmaster in “Hogwarts Legacy”?|=|The least popular headmaster in the school’s history.
+dodatki-i-gry-08|In which year did the game “Hogwarts Legacy” come out?|=|By the end of 2025 it had sold 40 million copies.
+dodatki-i-gry-09|Which major Hogwarts attraction is missing from “Hogwarts Legacy”?|Quidditch matches|Dungeons|Hogsmeade|Broomsticks|The headmaster cancelled the season after an accident. Quidditch later got its own game.
+dodatki-i-gry-10|Which game lets you play nothing but broomstick matches?|Harry Potter: Quidditch Champions|Hogwarts Mystery|Wizards Unite|LEGO Harry Potter|It came out in September 2024.
+dodatki-i-gry-11|Which studio made “Wizards Unite”, a game played outdoors?|=|They’re the makers of “Pokémon Go”. The game was shut down in 2022.
+dodatki-i-gry-12|Roughly how many pieces are in the big LEGO Hogwarts from 2018?|About 6,000|About 500|About 50,000|About 1,500|6,020, to be exact. The figures are tiny.
+dodatki-i-gry-13|Which Rowling website sorted fans into houses?|Pottermore|Hogwarts Online|MuggleBook|Hat.net|It was later replaced by harrypotter.com.
+dodatki-i-gry-14|Apart from your house, what could a special test on that site reveal?|Your Patronus|The date of your death|Your potion|Your dragon|Lots of people got something not very warlike, such as a mole.
+dodatki-i-gry-15|What is the Japanese school of magic where robes change colour called?|=|The more you know, the closer they get to gold.
+dodatki-i-gry-16|Where is the Castelobruxo school of magic?|In Brazil|In Portugal|In Russia|In Italy|It’s hidden in the rainforest, and its students excel at Herbology.
+dodatki-i-gry-17|In “Hogwarts Legacy” the player joins the school in the fifth year.|The character also develops a rare gift for ancient magic.
+dodatki-i-gry-18|The first Harry Potter LEGO sets appeared only after the last film.|They were in the shops as early as 2001.
+dodatki-i-gry-19|Hermione Granger translated “The Tales of Beedle the Bard” from the runes.|At least that’s what the title page says.
+dodatki-i-gry-20|There are only three schools of magic in this universe.|Rowling also described Ilvermorny, Uagadou, Mahoutokoro and Castelobruxo, and there are eleven in all.
+parki-01|In which US city was the first park with Hogwarts built?|Orlando|Las Vegas|New York|Los Angeles|It opened on 18 June 2010.
+parki-02|Which company runs the Harry Potter theme parks?|=|There were talks with Disney too, but nothing came of them.
+parki-03|What is the Harry Potter area in these parks called?|=|Magic Kingdom is a Disney park.
+parki-04|In which Japanese city is there a Hogwarts?|Osaka|Kyoto|Sapporo|Hiroshima|They even have a lake that reflects the castle.
+parki-05|What runs between the two parks in Orlando?|The Hogwarts Express|The Knight Bus|A Ford Anglia|The Gringotts metro|The view from the window is different in each direction.
+parki-06|Who sits on the roof of Gringotts in Orlando breathing fire?|A dragon|A phoenix|A gargoyle|A Dementor|You can really feel the flame on your face.
+parki-07|Which roller coaster takes guests on Hagrid’s motorbike?|=|You can sit on the bike or in the sidecar. Fluffy is waiting on the way.
+parki-08|What is the new Orlando park with the Ministry of Magic called?|=|It opened on 22 May 2025.
+parki-09|Which city of the 1920s was recreated at Epic Universe?|Paris|New York|London|Berlin|The Métro-Floo carries guests to the Ministry in London.
+parki-10|Who is on trial in the ride “Battle at the Ministry”?|Dolores Umbridge|Lucius Malfoy|Rita Skeeter|Voldemort|Naturally, she tries to escape.
+parki-11|Which drink from the books became a hit in the parks?|Butterbeer|Pumpkin juice|Firewhisky|Luck potion|It’s alcohol-free. You can also get it frozen or hot.
+parki-12|What do interactive wands do in the parks?|Trigger effects in the shop windows|Open lockers|Pay bills|Call the staff|A medallion in the ground shows which gesture to make.
+parki-13|In which Chinese city did a park with Hogsmeade open in 2021?|Beijing|Hong Kong|Shanghai|Guangzhou|It’s Universal Studios Beijing.
+parki-14|Which ride in the castle takes you flying over Hogwarts?|=|The benches are moved by an arm like a car factory robot’s.
+parki-15|What is the weather like on the roofs of Hogsmeade in Florida?|There’s always snow|It’s always raining|It’s always foggy|It’s always windy|Artificial snow: at 35 degrees there’s no other way.
+parki-16|In which year did Hogsmeade open in Hollywood?|=|The versions in Florida and Japan came first.
+parki-17|You can walk into Diagon Alley at the park in Orlando.|The entrance is hidden, just as in the book.
+parki-18|Disneyland Paris also has its own Hogwarts park.|Universal bought the park rights.
+parki-19|In the park shops, a wand chooses its wizard during a short show.|Ollivander picks one person from the group.
+parki-20|The studio near London is an amusement park with roller coasters.|It’s an exhibition of original sets, costumes and props.
+muzea-01|What can you see at Leavesden Studios near London?|Real film sets|Only posters|A royal castle|An owl zoo|The Great Hall, Diagon Alley and Hagrid’s hut stand there permanently.
+muzea-02|In which year did the studio near London open to visitors?|=|A year after the last film came out.
+muzea-03|What was at Leavesden before the studio?|An airfield and aircraft factory|A castle|A sugar refinery|A monastery|Bombers and fighters were built there during the war.
+muzea-04|Which film hero was at Leavesden before Harry?|=|In 1994 it was turned into a studio for “GoldenEye”.
+muzea-05|In which Asian city did a second studio open in 2023?|Tokyo|Shanghai|Singapore|Seoul|It was built on the site of the old Toshimaen amusement park.
+muzea-06|Where has another studio been announced for 2027?|Shanghai|Warsaw|Paris|Dubai|It will be the third of its kind, after London and Tokyo.
+muzea-07|Where in Poland was “Harry Potter: The Exhibition” shown in 2025?|Alvernia Planet near Kraków|Wawel Castle|Malbork|The Spodek arena in Katowice|The silver domes of the former studio look like magic themselves.
+muzea-08|Which library staged the exhibition “A History of Magic” in 2017?|The British Library|The Vatican Library|The National Library in Warsaw|The US Library of Congress|Rowling’s sketches hung next to real books of magic.
+muzea-09|Whose real tombstone was in that exhibition?|Nicolas Flamel’s|Merlin’s|Nostradamus’s|Copernicus’s|For a while it served in Paris as a chopping board.
+muzea-10|What is Nicolas Flamel’s house in Paris today?|A restaurant|A Harry Potter museum|A hotel|A bank|It’s one of the city’s oldest houses, dating from 1407.
+muzea-11|Where in London is there a statue of Harry on a broomstick?|In Leicester Square|Outside Buckingham Palace|On Tower Bridge|In Hyde Park|The film premieres took place in this square.
+muzea-12|In which city did a huge Harry Potter shop open in 2021?|New York|Tokyo|Berlin|Sydney|A giant Fawkes the phoenix welcomes you.
+muzea-13|What can you drink on the studio tour?|Butterbeer|Polyjuice Potion|Firewhisky|Mandrake juice|Half the visitors leave with a foam moustache.
+muzea-14|What is the most famous exhibit at the end of the tour near London?|The model of Hogwarts|Harry’s broomstick|Voldemort’s throne|Hedwig’s cage|The light around it changes from day to night.
+muzea-15|What is the London gallery of the film props’ graphic designers called?|=|You can see the “Prophet” and wanted posters up close.
+muzea-16|Which interior was added to the studio in 2019?|Gringotts Bank|The kitchen of the Burrow|Azkaban|The prefects’ bathroom|With marble columns and a dragon underground.
+muzea-17|A studio tour takes a few hours on average.|The organisers say about three and a half.
+muzea-18|The engine used in the films stands in the studio.|Along with a carriage and platform 9¾.
+muzea-19|You can always buy a ticket for the studio near London at the door.|You have to book ahead, often by several weeks.
+muzea-20|“Harry Potter: The Exhibition” is a touring show.|Besides Poland it has visited Hungary and the Czech Republic, among other places.
