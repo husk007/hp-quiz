@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,11 +11,11 @@
 <meta property="og:locale" content="pl_PL">
 <title>Trójka, która sama się nie prosiła | Zakazana Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=6">
-<link rel="stylesheet" href="czytelnia.css?v=6">
+<link rel="stylesheet" href="../css/style.css?v=7">
+<link rel="stylesheet" href="czytelnia.css?v=7">
 <script async src="https://husk-labs.com/assets/tag.js"></script>
-<script type="module" src="czytelnia.js?v=6"></script>
-<script type="module" src="sluchaj.js?v=6"></script>
+<script type="module" src="czytelnia.js?v=7"></script>
+<script type="module" src="sluchaj.js?v=7"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -26,7 +26,7 @@
 <h1>Trójka, która sama się nie prosiła</h1>
 <p class="lead">Harry, Ron i Hermiona: bohater z przypadku, mistrz szachów i jedyna osoba z planem.</p>
 <p class="meta">3 min czytania · Łączy 20 pytań z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#harry-james-potter">Harry James Potter</a></li><li><a href="#ronald-bilius-weasley">Ronald Bilius Weasley</a></li><li><a href="#hermiona-jean-granger">Hermiona Jean Granger</a></li><li><a href="#razem">Razem</a></li><li><a href="#uwaga-koncowa-komisji">Uwaga końcowa komisji</a></li></ol></details>
 <article>
@@ -61,6 +61,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="zaklecia.html"><small>Poprzedni</small>Machnij i smyrgnij, czyli słownik dla początkujących</a><a class="next" rel="next" href="dodatki-i-gry.html"><small>Następny</small>Półka z dodatkami: baśnie, klocki i smoki na konsoli</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/trojka.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/trojka.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/trojka.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/trojka.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/trojka.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

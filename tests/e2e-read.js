@@ -3,11 +3,11 @@
 import assert from 'node:assert/strict';
 import { QUESTIONS } from '../js/questions.js';
 import { ARTYKULY } from '../czytelnia/dane.js';
-import { jestTresc } from './make-czytelnia.js';
+import { GOTOWE, jestTresc } from './make-czytelnia.js';
 import { serve } from './server.js';
 import { BY_TEXT, device, errors, extra, noFold, noOverflow, play, shot } from './stage.js';
 
-const gotowe = ARTYKULY.filter(jestTresc);
+const gotowe = ARTYKULY.filter((a) => jestTresc(a));
 const port = (+process.env.PORT || 8090) + 2;
 const serwer = await serve(port, '/hp-quiz/');
 const base = `http://localhost:${port}/hp-quiz/`;
@@ -111,6 +111,53 @@ await play(async () => {
   await s.keyboard.press('Tab');
   assert.equal(await s.locator('.skok:focus').count(), 1); // klawiaturą najpierw „Przejdź do treści”
   console.log('✓ „Posłuchaj”: kolejność, pauza, tempo i brak polskiego głosu');
+
+  // Pozostałe języki: ze strony głównej do spisu, szukanie, wszystkie artykuły na małym ekranie, głos i zmiana języka
+  const KODY = { en: 'en-GB', es: 'es-MX', de: 'de-DE', uk: 'uk-UA', fr: 'fr-FR' };
+  assert.deepEqual([...GOTOWE].sort(), ['pl', ...Object.keys(KODY)].sort());
+  await Promise.all(Object.entries(KODY).map(async ([k, kod]) => {
+    const { ART, KAT, NAPISY } = await import(`../czytelnia/lang/${k}.js`);
+    const x = await device(`Czytelnik ${k}`, SMALL, true, kod), nieMa = [];
+    x.on('response', (r) => { if (r.status() >= 400) nieMa.push(r.url()); });
+    await x.addInitScript(glosnik, kod);
+    await x.goto(base);
+    await x.click('#czytelnia');
+    await x.waitForURL(`**/hp-quiz/czytelnia/${k}/`);
+    assert.equal(await x.locator('html').getAttribute('lang'), k);
+    await noOverflow(x, `${k}: spis treści`);
+    await shot(x, `czyt-${k}-spis`);
+    const widoczne = x.locator('.karty li:visible');
+    assert.equal(await widoczne.count(), gotowe.length);
+    await x.click(`.kat button[data-kat="${KAT.Stworzenia}"]`);
+    assert.equal(await widoczne.count(), gotowe.filter((a) => a.kategoria === 'Stworzenia').length);
+    await x.click('.kat button[data-kat=""]');
+    await x.fill('#szukaj', ART.smoki[0]);
+    assert.equal(await widoczne.locator('a[href="smoki.html"]').count(), 1);
+    for (const a of gotowe) {
+      await x.goto(`${base}czytelnia/${k}/${a.slug}.html`);
+      assert.equal(await x.locator('.artykul h1').textContent(), ART[a.slug][0]);
+      await noOverflow(x, `${k}: ${a.slug}`);
+    }
+    await x.goto(`${base}czytelnia/${k}/smoki.html`);
+    await shot(x, `czyt-${k}-artykul`);
+    await x.click('#graj');
+    assert.ok(ART.smoki[0].startsWith(await x.evaluate(() => speechSynthesis.log[0].t)));
+    assert.equal(await x.evaluate(() => speechSynthesis.mowi.lang), kod);
+    const dlugosci = await x.evaluate(() => {
+      while (speechSynthesis.mowi) speechSynthesis.dalej();
+      return speechSynthesis.log.map((w) => w.t.length);
+    });
+    assert.ok(Math.max(...dlugosci) < 400, `${k}: za długi kawałek: ${Math.max(...dlugosci)}`);
+    assert.ok((await x.locator('#graj').textContent()).includes(NAPISY.posluchaj));
+    // przełącznik prowadzi do tego samego artykułu, a wybór obowiązuje też w grze
+    await x.click('.jezyki [data-jezyk="pl"]');
+    await x.locator('.artykul h1', { hasText: 'Smok na stole kuchennym' }).waitFor();
+    await x.click('#powrot');
+    await x.locator('h1', { hasText: 'Quiz o Harrym Potterze' }).waitFor();
+    assert.deepEqual(nieMa, []);
+    await x.context().close();
+  }));
+  console.log('✓ Czytelnia w pięciu pozostałych językach');
 
   // Gra z ręcznie wybranymi pytaniami: rozdział przy ciekawostce i artykuły na koniec
   const [dobry, zly] = ['parki', 'smoki'].map((s) => ARTYKULY.find((a) => a.slug === s));
